@@ -1,4 +1,4 @@
-В этой заметке я делюсь своим методом установки и настройки браузера Google Chrome.
+В этой заметке я делюсь своим методом установки и настройки браузера [Google Chrome](https://www.google.com/chrome/).
 
 ## Установка
 `winget install --id=Google.Chrome  -e` либо `choco install googlechrome`
@@ -7,7 +7,7 @@
 `reg add "HKLM\Software\Policies\Google\Chrome" /v SuppressUnsupportedOSWarning /t REG_DWORD /d 1 /f`
 
 ## Настройка
-По желанию. Единственное, синхронизирую я не все, а только: закладки, расширения, настройки и тему.
+По желанию.
 
 ## Скриншот всей страницы
 Для PDF жмем `Ctrl+P` и выбираем `Сохранить как PDF`. Если нужно в PNG, то жмем `F12`, затем `Ctrl+Shift+P` и пишем _screenshot_ для выбора нужного варианта.
@@ -32,7 +32,7 @@
 [Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha). Использую для подсветки последний открытой ссылки. Это удобно, когда после открытия ссылки в новой вкладке нужно вернутся и не искать глазами уже посещенную.
 `a:focus {background-color: #ffff006b !important;}`
 
-[Always Clear Downloads in Chrome](https://chrome.google.com/webstore/detail/always-clear-downloads-in/efoelbbfbknfhpmgclpcdbkoieedkkai). Скрывает панель загруженных файлов через заданный интервал времени. Саму панель в версии 107 и выше нужно включить в [chrome://flags](chrome://flags) параметром `Download bubble`.
+[Always Clear Downloads in Chrome](https://chrome.google.com/webstore/detail/always-clear-downloads-in/efoelbbfbknfhpmgclpcdbkoieedkkai). Скрывает панель загруженных файлов через заданный интервал времени. Саму панель в версии 107 и выше нужно включить в `chrome://flags` параметром `Download bubble`.
 
 [Don't add custom search engines](https://chrome.google.com/webstore/detail/dont-add-custom-search-en/dnodlcololidkjgbpeoleabmkocdhacc). Запрещает самопроизвольное добавление поисковых систем.
 
