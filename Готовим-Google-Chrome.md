@@ -1,0 +1,39 @@
+В этой заметке я делюсь своим методом установки и настройки браузера Google Chrome.
+
+## Установка
+`winget install --id=Google.Chrome  -e` либо `choco install googlechrome`
+
+Для Windows 7 последняя рабочая версия 109, билд который периодически обновляется. Получить прямую ссылку на скачивание не самая простая задача, поэтому, я набросал небольшой [скрипт](https://gist.github.com/wincmd64/38a0cdf5c8a2174d63cc49e8251a9689). Убрать предупреждение об устаревшей версии можно так:
+`reg add "HKLM\Software\Policies\Google\Chrome" /v SuppressUnsupportedOSWarning /t REG_DWORD /d 1 /f`
+
+## Настройка
+По желанию. Единственное, синхронизирую я не все, а только: закладки, расширения, настройки и тему.
+
+## Скриншот всей страницы
+Для PDF жмем `Ctrl+P` и выбираем `Сохранить как PDF`. Если нужно в PNG, то жмем `F12`, затем `Ctrl+Shift+P` и пишем _screenshot_ для выбора нужного варианта.
+
+## Расширения
+[Bitwarden](https://chrome.google.com/webstore/detail/bitwarden-free-password-m/nngceckbapebfimnlniiiahkandclblb). Менеджер паролей.
+
+[uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm). Популярный блокировщик рекламы. Включаем также фильтр `AdGuard Annoyances` для подавления запросов использования cookie.
+
+[Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe). Быстрый поиск через контекстное меню. Удобно назначить на СКМ.
+
+[Erinome RSS Detector](https://chrome.google.com/webstore/detail/erinome-rss-detector/ebopppnmnflknmniiaggblaekaahmohl). Определяет, поддерживает ли сайт RSS.
+
+[Return YouTube Dislike](https://chrome.google.com/webstore/detail/return-youtube-dislike/gebbhagfogifgggkldgodflihgfeippi). Название говорит само за себя.
+
+[Youtube Playback Speed Control](https://chrome.google.com/webstore/detail/youtube-playback-speed-co/hdannnflhlmdablckfkjpleikpphncik). Добавляет кнопку управления скоростью воспроизведения.
+
+[Copy Tab Info](https://chrome.google.com/webstore/detail/copy-tab-info/lppcgkhgnfalmlnhkjgdfmkhhgdilfdd). Позволяет скопировать адреса всех открытых вкладок. Удобно при переносе данных.
+
+[Copy Unicode URLs](https://chrome.google.com/webstore/detail/copy-unicode-urls/fnbbfiapefhkicjhecnoepbijhanpkjp). Юникодные ссылки копируются в читабельном виде.
+
+[Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha). Использую для подсветки последний открытой ссылки. Это удобно, когда после открытия ссылки в новой вкладке нужно вернутся и не искать глазами уже посещенную.
+`a:focus {background-color: #ffff006b !important;}`
+
+[Always Clear Downloads in Chrome](https://chrome.google.com/webstore/detail/always-clear-downloads-in/efoelbbfbknfhpmgclpcdbkoieedkkai). Скрывает панель загруженных файлов через заданный интервал времени. Саму панель в версии 107 и выше нужно включить в [chrome://flags](chrome://flags) параметром `Download bubble`.
+
+[Don't add custom search engines](https://chrome.google.com/webstore/detail/dont-add-custom-search-en/dnodlcololidkjgbpeoleabmkocdhacc). Запрещает самопроизвольное добавление поисковых систем.
+
+[Material Dark](https://chrome.google.com/webstore/detail/material-dark/npadhaijchjemiifipabpmeebeelbmpd). Неплохая тема оформления.
