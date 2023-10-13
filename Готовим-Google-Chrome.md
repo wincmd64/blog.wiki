@@ -20,7 +20,7 @@
 
 [Erinome RSS Detector](https://chrome.google.com/webstore/detail/erinome-rss-detector/ebopppnmnflknmniiaggblaekaahmohl). Определяет, поддерживает ли сайт RSS.
 
-[Return YouTube Dislike](https://chrome.google.com/webstore/detail/return-youtube-dislike/gebbhagfogifgggkldgodflihgfeippi). Название говорит само за себя.
+[Dislikes in YouTube](https://chrome.google.com/webstore/detail/dislikes-in-youtube/eceopaelphbfmnnfgopkggjlkiflihjf). Название говорит само за себя.
 
 [Youtube Playback Speed Control](https://chrome.google.com/webstore/detail/youtube-playback-speed-co/hdannnflhlmdablckfkjpleikpphncik). Добавляет кнопку управления скоростью воспроизведения.
 
