@@ -1,7 +1,9 @@
 В этой заметке я делюсь своим методом установки и настройки браузера [Google Chrome](https://www.google.com/chrome/).
 
 ## Установка
-`winget install --id=Google.Chrome  -e` либо `choco install googlechrome`
+**Автоматически:** `winget install --id=Google.Chrome  -e` либо `choco install googlechrome`
+
+**Портативно:** последнюю версию [от сюда](http://viewver.coolpage.biz/chrome_win_stable_64bit.php) разархивируем и подкидываем [version.dll](https://github.com/Bush2021/chrome_plus)
 
 ## Windows 7
 Последняя рабочая версия для legacy-систем - 109, билд который периодически обновляется. Получить прямую ссылку на скачивание не самая простая задача, поэтому, я набросал небольшой [скрипт](https://gist.github.com/wincmd64/38a0cdf5c8a2174d63cc49e8251a9689). Убрать предупреждение об устаревшей версии можно так:
