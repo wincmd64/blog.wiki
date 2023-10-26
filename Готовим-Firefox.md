@@ -1,9 +1,13 @@
 В этой заметке я делюсь своим методом установки и настройки браузера [Mozilla Firefox](https://www.mozilla.org/firefox/all/).
 
 ## Установка
-`winget install --id=Mozilla.Firefox.ESR -e` либо `choco install firefoxesr`
+**Автоматически:** `winget install --id=Mozilla.Firefox.ESR -e` либо `choco install firefoxesr`
 
-Еще вариант, использовать прямую ссылку из этого [README](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt). Причем, сам браузер можно не устанавливать, а просто распаковать. Назначить по-умолчанию и авто обновление при этом, будут работать.
+**Ручками:** получить прямую ссылку на скачивание последней версии можно из этого [README](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt)
+
+**Портативно:** сам браузер можно не устанавливать, а просто распаковать - назначить по-умолчанию и авто обновление при этом, будут работать. После этого, параметром [ком. строки](https://wiki.mozilla.org/Firefox/CommandLineOptions#-profile_.22profile_path.22) можно указать папку с профилем.
+
+Еще вариант, воспользоваться [portableXX.dll](https://forum.ru-board.com/topic.cgi?forum=5&topic=50823&start=3497&limit=1&m=1#1) 
 
 ## Настройка
 Для начала, найдем папку нашего профиля. Для этого, в адресной строке переходим в `about:profiles` и жмем на первую кнопку `Открыть папку`.
@@ -14,6 +18,7 @@ user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 user_pref("browser.aboutConfig.showWarning", false);
 user_pref("browser.tabs.loadBookmarksInBackground", true);
 user_pref("browser.urlbar.decodeURLsOnCopy", true);
+user_pref("browser.tabs.tabmanager.enabled", false);
 ```
 Это будет быстрее чем построчное изменение в `about:config`. Подробнее узнать о этих параметрах можно в [firefox.js](https://searchfox.org/mozilla-release/source/browser/app/profile/firefox.js) и [all.js](https://searchfox.org/mozilla-release/source/modules/libpref/init/all.js).
 
