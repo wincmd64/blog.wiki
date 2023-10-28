@@ -12,15 +12,7 @@
 ## Настройка
 Для начала, найдем папку нашего профиля. Для этого, в адресной строке переходим в `about:profiles` и жмем на первую кнопку `Открыть папку`.
 ### user.js
-Создаем тут файл `user.js` с таким содержанием:
-```
-user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
-user_pref("browser.aboutConfig.showWarning", false);
-user_pref("browser.tabs.loadBookmarksInBackground", true);
-user_pref("browser.urlbar.decodeURLsOnCopy", true);
-user_pref("browser.tabs.tabmanager.enabled", false);
-```
-Это будет быстрее чем построчное изменение в `about:config`. Подробнее узнать о этих параметрах можно в [firefox.js](https://searchfox.org/mozilla-release/source/browser/app/profile/firefox.js) и [all.js](https://searchfox.org/mozilla-release/source/modules/libpref/init/all.js).
+Создаем тут файл `user.js` с [таким содержанием](https://gist.github.com/wincmd64/57d2812e4d5b5c6ccd14520b48249e11). Это будет быстрее чем построчное изменение в `about:config`. Подробнее узнать о этих параметрах можно в [firefox.js](https://searchfox.org/mozilla-release/source/browser/app/profile/firefox.js) и [all.js](https://searchfox.org/mozilla-release/source/modules/libpref/init/all.js).
 
 Далее, создаем там же каталог `chrome`. В нем помещаем файл `userChrome.css`, который уменьшит неприлично большое меню закладок и `userContent.css`, который работает по аналогии расширения `Stylebot` (подсветка последний открытой ссылки).
 
