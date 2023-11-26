@@ -32,7 +32,7 @@
 ## TV
 Для android-ТВ (или просто hdmi-стика) я использую не так много приложений, поэтому, приведу полный список.
 
-**LazyMedia Deluxe** ([link](https://strannikmodz.me/xfsearch/Совместимо%20с%20Android%20TV/)). Смотрим фильмы и сериалы выбрав любимый сервис, к примеру, hdrezka.
+**LazyMedia Deluxe** либо **Kino HD** ([link](https://strannikmodz.me/xfsearch/Совместимо%20с%20Android%20TV/)). Смотрим фильмы и сериалы выбрав любимый сервис.
 
 **SmartTubeNext** ([t.me](https://t.me/s/SmartTubeNewsEN)). Смотрим youtube. Удобный клиент, с кучей полезных фишек вроде быстрой смены скорости воспроизведения и прочих.
 
