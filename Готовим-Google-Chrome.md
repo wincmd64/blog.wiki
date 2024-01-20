@@ -25,10 +25,6 @@
 
 [Erinome RSS Detector](https://chrome.google.com/webstore/detail/erinome-rss-detector/ebopppnmnflknmniiaggblaekaahmohl). Определяет, поддерживает ли сайт RSS.
 
-[Dislikes in YouTube](https://chrome.google.com/webstore/detail/dislikes-in-youtube/eceopaelphbfmnnfgopkggjlkiflihjf). Название говорит само за себя.
-
-[Youtube Playback Speed Control](https://chrome.google.com/webstore/detail/youtube-playback-speed-co/hdannnflhlmdablckfkjpleikpphncik). Добавляет кнопку управления скоростью воспроизведения.
-
 [Copy Tab Info](https://chrome.google.com/webstore/detail/copy-tab-info/lppcgkhgnfalmlnhkjgdfmkhhgdilfdd). Позволяет скопировать адреса всех открытых вкладок. Удобно при переносе данных.
 
 [Copy Unicode URLs](https://chrome.google.com/webstore/detail/copy-unicode-urls/fnbbfiapefhkicjhecnoepbijhanpkjp). Юникодные ссылки копируются в читабельном виде.
@@ -36,8 +32,18 @@
 [Custom Stylesheet & Script](https://chrome.google.com/webstore/detail/custom-stylesheet-script/hojkciooaohipljgobfikbkjcehockld). Использую для подсветки последний открытой ссылки. Это удобно, когда после открытия ссылки в новой вкладке нужно вернутся и не искать глазами уже посещенную.
 `a:focus {outline: 1px dashed #cc33ff; background-image: none !important;}`
 
+### только Google Chrome
+
 [Always Clear Downloads in Chrome](https://chrome.google.com/webstore/detail/always-clear-downloads-in/efoelbbfbknfhpmgclpcdbkoieedkkai). Скрывает панель загруженных файлов через заданный интервал времени. Саму панель нужно предварительно активировать: `reg add "HKLM\Software\Policies\Google\Chrome" /v DownloadBubbleEnabled /t REG_DWORD /d 0 /f`
 
 [Don't add custom search engines](https://chrome.google.com/webstore/detail/dont-add-custom-search-en/dnodlcololidkjgbpeoleabmkocdhacc). Запрещает самопроизвольное добавление поисковых систем.
 
 [Aura Theme](https://chromewebstore.google.com/detail/aura-theme/ddipnaombfnagpagnpdkdinoekfhfjoh). Неплохая тема оформления.
+
+### для YouTube
+
+[SponsorBlock](https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone). Пропускает спонсорские вставки.
+
+[Return YouTube Dislike](https://chromewebstore.google.com/detail/return-youtube-dislike/gebbhagfogifgggkldgodflihgfeippi). Название говорит само за себя.
+
+[Youtube Playback Speed Control](https://chrome.google.com/webstore/detail/youtube-playback-speed-co/hdannnflhlmdablckfkjpleikpphncik). Добавляет кнопку управления скоростью воспроизведения.
