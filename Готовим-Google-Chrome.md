@@ -25,8 +25,6 @@
 
 [Erinome RSS Detector](https://chrome.google.com/webstore/detail/erinome-rss-detector/ebopppnmnflknmniiaggblaekaahmohl). Определяет, поддерживает ли сайт RSS.
 
-[Copy Tab Info](https://chrome.google.com/webstore/detail/copy-tab-info/lppcgkhgnfalmlnhkjgdfmkhhgdilfdd). Позволяет скопировать адреса всех открытых вкладок. Удобно при переносе данных.
-
 [Copy Unicode URLs](https://chrome.google.com/webstore/detail/copy-unicode-urls/fnbbfiapefhkicjhecnoepbijhanpkjp). Юникодные ссылки копируются в читабельном виде.
 
 [Custom Stylesheet & Script](https://chrome.google.com/webstore/detail/custom-stylesheet-script/hojkciooaohipljgobfikbkjcehockld). Использую для подсветки последний открытой ссылки. Это удобно, когда после открытия ссылки в новой вкладке нужно вернутся и не искать глазами уже посещенную.
