@@ -1,9 +1,7 @@
 ⚠️ Перед тем, как что-то (пере)устанавливать, стоит позаботится о сохранении данных. Обратите внимание на папки `%USERPROFILE%` (рабочий стол, сохраненки игр, etc), `%APPDATA%` (настройки программ), возможно `shell:startup`.
 
 ## Где скачать iso-образы системы?
-На сайте [files.rg-adguard.net](https://files.rg-adguard.net/category) либо [торрентах](https://nnmclub.to/forum/viewforum.php?f=504) (если под рукой нет программы для закачки, пользуйтесь [webtor.io](https://webtor.io/)). Берите билды с интегрированными обновлениями. Ченжлог для [10](https://pureinfotech.com/windows-10-update-history-tracker/) и [11](https://pureinfotech.com/windows-11-update-history-tracker/).
-
-Кроме образов системы, может также пригодится [Acronis Disk Director](https://nnmclub.to/forum/tracker.php?f=515&nm=Acronis), для конвертации gpt\mbr либо самостоятельной разбивки диска.
+На сайте [massgrave.dev](https://massgrave.dev/genuine-installation-media.html). Кроме Windows, там же можно взять и офис.
 
 ## Переустановка без флешки
 Если на ПК уже установлена ОС и Вы понимаете что "время пришло" - просто выполните команду `systemreset` (может занять длительное время).
