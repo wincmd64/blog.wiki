@@ -28,7 +28,7 @@
 
 **GetContact** ([4pda](https://4pda.to/forum/index.php?showtopic=891621&st=4060#entry120387000)). Я использую именно МОДом у которого "перекрыт кислород" ко многим разрешениям, а узнать кто звонил можно просто скопировав номер.
 
-**PictureThis** ([4pda](https://4pda.to/forum/index.php?showtopic=919618&st=320)). Забавное приложение, которое поможет быстро идентифицировать растение по фотке. Работает точнее чем Google Lens. Также есть варианты [Mushroom](https://4pda.to/forum/index.php?showtopic=1057859), [Bird](https://4pda.to/forum/index.php?showtopic=1059844) и [Fish](https://4pda.to/forum/index.php?showtopic=1059818).
+**PictureThis** ([4pda](https://4pda.to/forum/index.php?showtopic=919618&st=320)). Забавное приложение, которое поможет быстро идентифицировать растение по фотке. Работает точнее чем Google Lens. Также есть варианты [Mushroom](https://4pda.to/forum/index.php?showtopic=1057859), [Bird](https://4pda.to/forum/index.php?showtopic=1059844), [Fish](https://4pda.to/forum/index.php?showtopic=1059818), [Coin](https://4pda.to/forum/index.php?showtopic=1060408) и [Rock](https://4pda.to/forum/index.php?showtopic=1060409).
 
 **Smart Tools** ([4pda](https://4pda.to/forum/index.php?showtopic=209799&st=980)). Набор различных измерительных инструментов.
 
