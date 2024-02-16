@@ -5,12 +5,6 @@
 
 **Портативно:** последнюю версию [от сюда](https://chrome.noki.eu.org/) разархивируем и подкидываем [version.dll](https://github.com/Bush2021/chrome_plus)
 
-## Windows 7
-Последняя рабочая версия для legacy-систем - 109, билд который периодически обновляется. Получить прямую ссылку на скачивание не самая простая задача, поэтому, я набросал небольшой [скрипт](https://gist.github.com/wincmd64/38a0cdf5c8a2174d63cc49e8251a9689). Убрать предупреждение об устаревшей версии можно так:
-`reg add "HKLM\Software\Policies\Google\Chrome" /v SuppressUnsupportedOSWarning /t REG_DWORD /d 1 /f`
-
-Еще вариант, использовать браузер [supermium](https://github.com/win32ss/supermium/releases).
-
 ## Как сделать скриншот всей страницы
 Для PDF жмем `Ctrl+P` и выбираем `Сохранить как PDF`. Если нужно в PNG, то жмем `F12`, затем `Ctrl+Shift+P` и пишем _screenshot_ для выбора нужного варианта.
 
