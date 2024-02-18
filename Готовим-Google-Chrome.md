@@ -6,7 +6,9 @@
 **Портативно:** последнюю версию [от сюда](https://chrome.noki.eu.org/) разархивируем и подкидываем [version.dll](https://github.com/Bush2021/chrome_plus)
 
 ## Как сделать скриншот всей страницы
-Для PDF жмем `Ctrl+P` и выбираем `Сохранить как PDF`. Если нужно в PNG, то жмем `F12`, затем `Ctrl+Shift+P` и пишем _screenshot_ для выбора нужного варианта.
+Для PDF жмем `Ctrl+P` и выбираем `Сохранить как PDF`.
+
+Для PNG - удерживая `Ctrl+Shift` жмем последовательно `p`, затем `i`. Пишем `cfu` > предложит команду `Capture full size screenshot`.
 
 ## Расширения
 [Bitwarden](https://chrome.google.com/webstore/detail/bitwarden-free-password-m/nngceckbapebfimnlniiiahkandclblb). Менеджер паролей.
