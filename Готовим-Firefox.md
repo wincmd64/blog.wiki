@@ -1,7 +1,7 @@
 В этой заметке я делюсь своим методом установки и настройки браузера [Mozilla Firefox](https://www.mozilla.org/firefox/all/).
 
 ## Установка
-**Автоматически:** `winget install --id=Mozilla.Firefox.ESR -e` либо `choco install firefoxesr`
+**Автоматически:** `winget install --id=Mozilla.Firefox.ESR -e`
 
 **Ручками:** получить прямую ссылку на скачивание последней версии можно из этого [README](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt)
 
