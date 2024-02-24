@@ -1,9 +1,7 @@
 В этой заметке я делюсь своим методом установки и настройки браузера [Google Chrome](https://www.google.com/chrome/).
 
 ## Установка
-**Автоматически:** `winget install --id=Google.Chrome  -e` либо `choco install googlechrome`
-
-**Портативно:** последнюю версию [от сюда](https://chrome.noki.eu.org/) разархивируем и подкидываем [version.dll](https://github.com/Bush2021/chrome_plus)
+**Автоматически:** `winget install --id=Google.Chrome  -e`
 
 ## Как сделать скриншот всей страницы
 Для PDF жмем `Ctrl+P` и выбираем `Сохранить как PDF`.
