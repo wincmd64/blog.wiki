@@ -9,7 +9,7 @@
 Для PNG - удерживая `Ctrl+Shift` жмем последовательно `p`, затем `i`. Пишем `cfu` > предложит команду `Capture full size screenshot`.
 
 ## Расширения
-Кроме [общего списка](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров), так же будет полезны:
+Кроме [общего списка](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров), также будут полезны:
 
 [Copy Unicode URLs](https://chrome.google.com/webstore/detail/copy-unicode-urls/fnbbfiapefhkicjhecnoepbijhanpkjp). Юникодные ссылки копируются в читабельном виде.
 
