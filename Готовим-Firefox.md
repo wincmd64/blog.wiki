@@ -12,7 +12,7 @@
 ### user.js
 Создаем тут файл `user.js` с [таким содержанием](https://gist.github.com/wincmd64/57d2812e4d5b5c6ccd14520b48249e11). Это будет быстрее чем построчное изменение в `about:config`. Подробнее узнать о этих параметрах можно в [firefox.js](https://searchfox.org/mozilla-release/source/browser/app/profile/firefox.js) и [all.js](https://searchfox.org/mozilla-release/source/modules/libpref/init/all.js).
 
-Далее, создаем там же каталог `chrome`. В нем помещаем файл `userChrome.css`, который уменьшит неприлично большое меню закладок и `userContent.css`, который работает по аналогии расширения `Stylebot` (подсветка последний открытой ссылки).
+Далее, создаем там же каталог `chrome`. В нем помещаем файл `userChrome.css`, который уменьшит неприлично большое меню закладок и `userContent.css`, который работает по аналогии расширения `Custom Stylesheet & Script` (подсветка последний открытой ссылки).
 
 ### chrome\userChrome.css
 ```
