@@ -20,6 +20,3 @@ button.vivaldi { display: none; }
 ```
 
 Кто сильно скучает по папке `Все закладки` справа, как в Chrome, то это тоже [можно сделать](https://forum.vivaldi.net/topic/88400/chromium-style-other-bookmarks-bookmark-bar-folder).
-
-## Расширения
-Большинство перекликается с [Google Chrome](https://github.com/wincmd64/blog/wiki/Готовим-Google-Chrome)
