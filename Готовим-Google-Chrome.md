@@ -9,33 +9,16 @@
 Для PNG - удерживая `Ctrl+Shift` жмем последовательно `p`, затем `i`. Пишем `cfu` > предложит команду `Capture full size screenshot`.
 
 ## Расширения
-[Bitwarden](https://chrome.google.com/webstore/detail/bitwarden-free-password-m/nngceckbapebfimnlniiiahkandclblb). Менеджер паролей.
-
-[uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm). Популярный блокировщик рекламы. Включаем также фильтр `AdGuard Annoyances` для подавления запросов использования cookie.
-
-[Selection Search](https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe). Быстрый поиск через контекстное меню. Удобно назначить на СКМ.
-
-[Сохранить изображение как](https://chrome.google.com/webstore/detail/save-image-as-type/gabfmnliflodkdafenbcpjdlppllnemd). Сохраняем изображение в нужном формате сразу из контекстного меню. Удобно для .webp
-
-[Erinome RSS Detector](https://chrome.google.com/webstore/detail/erinome-rss-detector/ebopppnmnflknmniiaggblaekaahmohl). Определяет, поддерживает ли сайт RSS.
+Кроме [общего списка](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров), так же будет полезны:
 
 [Copy Unicode URLs](https://chrome.google.com/webstore/detail/copy-unicode-urls/fnbbfiapefhkicjhecnoepbijhanpkjp). Юникодные ссылки копируются в читабельном виде.
 
 [Custom Stylesheet & Script](https://chrome.google.com/webstore/detail/custom-stylesheet-script/hojkciooaohipljgobfikbkjcehockld). Использую для подсветки последний открытой ссылки. Это удобно, когда после открытия ссылки в новой вкладке нужно вернутся и не искать глазами уже посещенную.
 `a:focus {outline: 1px dashed #cc33ff; background-image: none !important;}`
 
-### только Google Chrome
-
 [Always Clear Downloads in Chrome](https://chrome.google.com/webstore/detail/always-clear-downloads-in/efoelbbfbknfhpmgclpcdbkoieedkkai). Скрывает панель загруженных файлов через заданный интервал времени. Саму панель нужно предварительно активировать: `reg add "HKLM\Software\Policies\Google\Chrome" /v DownloadBubbleEnabled /t REG_DWORD /d 0 /f`
 
 [Don't add custom search engines](https://chrome.google.com/webstore/detail/dont-add-custom-search-en/dnodlcololidkjgbpeoleabmkocdhacc). Запрещает самопроизвольное добавление поисковых систем.
 
-[Aura Theme](https://chromewebstore.google.com/detail/aura-theme/ddipnaombfnagpagnpdkdinoekfhfjoh). Неплохая тема оформления.
 
-### для YouTube
 
-[SponsorBlock](https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone). Пропускает спонсорские вставки.
-
-[Return YouTube Dislike](https://chromewebstore.google.com/detail/return-youtube-dislike/gebbhagfogifgggkldgodflihgfeippi). Название говорит само за себя.
-
-[Youtube Playback Speed Control](https://chrome.google.com/webstore/detail/youtube-playback-speed-co/hdannnflhlmdablckfkjpleikpphncik). Добавляет кнопку управления скоростью воспроизведения.
