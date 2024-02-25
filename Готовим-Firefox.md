@@ -30,22 +30,4 @@
 ```
 
 ## Расширения
-[Bitwarden](https://addons.mozilla.org/firefox/addon/bitwarden-password-manager/). Менеджер паролей.
-
-[uBlock Origin](https://addons.mozilla.org/firefox/addon/ublock-origin/). Популярный блокировщик рекламы. Включаем также фильтр AdGuard Annoyances для подавления запросов использования cookie.
-
-[Selection Search](https://addons.mozilla.org/firefox/addon/selection-search-ff/). Быстрый поиск через контекстное меню. Удобно назначить на СКМ.
-
-[Awesome RSS](https://addons.mozilla.org/firefox/addon/awesome-rss/). Определяет, поддерживает ли сайт RSS.
-
-[Return YouTube Dislike](https://addons.mozilla.org/firefox/addon/return-youtube-dislikes/). Название говорит само за себя.
-
-[Youtube Playback Speed Control](https://addons.mozilla.org/firefox/addon/youtube-speed-control/). Добавляет кнопку управления скоростью воспроизведения.
-
-[Copy All Tabs](https://addons.mozilla.org/firefox/addon/copy-all-tabs/). Позволяет скопировать адреса всех открытых вкладок. Удобно при переносе данных.
-
-[WX Download Status Bar](https://addons.mozilla.org/firefox/addon/wx-download-status-bar/). Та самая полоса загрузки.
-
-[Link Properties Plus WE](https://addons.mozilla.org/firefox/addon/link-properties-plus/). В перовую очередь, чтобы иметь возможность узнать дату файла на сервере. То, чего сильно не хватает в Хроме.
-
-[Dark space](https://addons.mozilla.org/firefox/addon/nicothin-space/). Шикарная динамическая тема.
+Кроме [общего списка](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров), так же будет полезен и [Link Properties Plus WE](https://addons.mozilla.org/firefox/addon/link-properties-plus/). В перовую очередь, чтобы иметь возможность узнать дату файла на сервере.
