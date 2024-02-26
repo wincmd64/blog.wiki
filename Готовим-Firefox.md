@@ -8,14 +8,14 @@
 **Портативно:** сам браузер можно не устанавливать, а просто распаковать - назначить по-умолчанию и авто обновление при этом, будут работать. После этого, параметром [ком. строки](https://wiki.mozilla.org/Firefox/CommandLineOptions#-profile_.22profile_path.22) можно указать папку с профилем.
 
 ## Настройка
-Для начала, найдем папку нашего профиля. Для этого, в адресной строке переходим в `about:profiles` и жмем на первую кнопку `Открыть папку`.
+Далее, все операции будем производить в папке нашего профиля. Если не указали его явно, как это сказано выше, то найти её расположение по-уолчанию можно так: в адресной строке переходим в `about:profiles` и жмем на первую кнопку `Открыть папку`.
 ### user.js
 Создаем тут файл `user.js` с [таким содержанием](https://gist.github.com/wincmd64/57d2812e4d5b5c6ccd14520b48249e11). Это будет быстрее чем построчное изменение в `about:config`. Подробнее узнать о этих параметрах можно в [firefox.js](https://searchfox.org/mozilla-release/source/browser/app/profile/firefox.js) и [all.js](https://searchfox.org/mozilla-release/source/modules/libpref/init/all.js).
 
 Далее, создаем там же каталог `chrome`. В нем помещаем файл `userChrome.css`, который уменьшит неприлично большое меню закладок и `userContent.css`, который работает по аналогии расширения `Custom Stylesheet & Script` (подсветка последний открытой ссылки).
 
 ### chrome\userChrome.css
-```
+```css
 #PlacesToolbar menuitem, #PlacesToolbar menu {
   appearance: none !important;
   min-height: 18px !important;
@@ -23,10 +23,8 @@
 }
 ```
 ### chrome\userContent.css
-```
-:any-link:focus {
-    background-color: #ffff006b !important;
-}
+```css
+:any-link:focus { background-color: #ffff006b !important; }
 ```
 
 ## Расширения
