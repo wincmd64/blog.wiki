@@ -18,21 +18,15 @@ _Стабильные версии браузера выпускают в ред
 ```js
 user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 ```
+Вы можете расширить данный файл под свои нужды. К примеру, можно создать копию `prefs.js`, настроить браузер по своему вкусу, затем сравнить `prefs.js` с копией и перенести нужные строки в `user.js`. Таким образом, при последующих переустановках, Вы сможете подкидывать файл в профиль и сразу получить настроенный браузер.
 
 ## Моддинг
-Теперь, создадим в папке профиля каталог `chrome`, а в нем еще два текстовых файла `userChrome.css` и `userContent.css`. Первый служит для модификации элементов интерфейса окна браузера, а второй - внешнего вида веб-страниц.
+Идем дальше! Создадим в папке профиля каталог `chrome`, а в нем еще два текстовых файла `userChrome.css` и `userContent.css`. Первый служит для модификации элементов интерфейса окна браузера, а второй - внешнего вида веб-страниц.
 
-### chrome\userChrome.css
+Здесь открывается большое поле для творчества. Существует [немало сайтов](https://github.com/Aris-t2/CustomCSSforFx) с коллекциями всевозможных кастомных css. Если решите поэкспериментировать, то рекомендую не вставлять код в эти файлы напрямую, а создавать каждый раз рядом новые .css. В самих же `userChrome.css` и\или `userContent.css` только указывать путь:
 ```css
-#PlacesToolbar menuitem, #PlacesToolbar menu {
-  appearance: none !important;
-  min-height: 18px !important;
-  padding: 2px !important;
-}
-```
-### chrome\userContent.css
-```css
-:any-link:focus { background-color: #ffff006b !important; }
+@import url(my_menu.css);
+@import url(example1.css);
 ```
 
 ## Расширения
