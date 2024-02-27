@@ -1,7 +1,7 @@
 В этой заметке поговорим про методы установки и настройки браузера [Mozilla Firefox](https://www.mozilla.org/firefox/all/).
 
 ## Установка
-_Браузер существует (опуская различные варианты бета-версий) в стандартной и [ESR](https://support.mozilla.org/kb/perehod-na-firefox-extended-support-release-esr-dl) версии, нацеленной на корпоративное использование. Какую выбрать - решать Вам, я лично остановился на ESR._
+_Стабильные версии браузера выпускают в редакциях Latest (стандартная) и [ESR](https://support.mozilla.org/kb/perehod-na-firefox-extended-support-release-esr-dl) (нацелена на корпоративное использование). Какую выбрать - решать Вам, я лично остановился на ESR._
 
 **Автоматически:** `winget install --id=Mozilla.Firefox.ESR -e`
 
