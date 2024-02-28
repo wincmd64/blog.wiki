@@ -16,8 +16,6 @@
 [Custom Stylesheet & Script](https://chrome.google.com/webstore/detail/custom-stylesheet-script/hojkciooaohipljgobfikbkjcehockld). Использую для подсветки последний открытой ссылки. Это удобно, когда после открытия ссылки в новой вкладке нужно вернутся и не искать глазами уже посещенную.
 `a:focus {outline: 1px dashed #cc33ff; background-image: none !important;}`
 
-[Always Clear Downloads in Chrome](https://chrome.google.com/webstore/detail/always-clear-downloads-in/efoelbbfbknfhpmgclpcdbkoieedkkai). Скрывает панель загруженных файлов через заданный интервал времени. Саму панель нужно предварительно активировать: `reg add "HKLM\Software\Policies\Google\Chrome" /v DownloadBubbleEnabled /t REG_DWORD /d 0 /f`
-
 [Don't add custom search engines](https://chrome.google.com/webstore/detail/dont-add-custom-search-en/dnodlcololidkjgbpeoleabmkocdhacc). Запрещает самопроизвольное добавление поисковых систем.
 
 
