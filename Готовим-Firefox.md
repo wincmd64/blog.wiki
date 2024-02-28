@@ -5,9 +5,9 @@ _Стабильные версии браузера выпускают в ред
 
 **Автоматически:** `winget install --id=Mozilla.Firefox.ESR -e`
 
-**Ручками:** как получить прямую ссылку на скачивание последней версии можно узнать из этого [README](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt)
+**Ручками:** можно скачивать по прямой [постоянной](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt) ссылке последнюю версию. К примеру: https://download.mozilla.org/?product=firefox-esr-latest&os=win64&lang=en-US
 
-**Портативно:** сам браузер можно не устанавливать, а просто распаковать - назначить по-умолчанию и авто обновление при этом, будут работать. После этого, параметром [ком. строки](https://wiki.mozilla.org/Firefox/CommandLineOptions#-profile_.22profile_path.22) можно указать папку с профилем.
+**Портативно:** сам браузер можно не устанавливать, а просто распаковать - назначить по-умолчанию и авто обновление при этом, будут работать. После этого, параметром [ком. строки](https://wiki.mozilla.org/Firefox/CommandLineOptions#-profile_.22profile_path.22) можно указать папку с профилем. Относительные пути поддерживаются: `firefox.exe -profile .\portable`
 
 ## Настройка
 Все настройки браузера хранятся в папке профиля. Узнать её расположение можно открыв `about:support` > поле `Папка профиля`.
