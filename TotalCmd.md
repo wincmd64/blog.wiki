@@ -141,3 +141,11 @@ In this case, the utils that are mentioned above overlap Windows associations.
 If you click on that button it become red and TotalCmd will use OS associations.
 
 </details>
+
+<details>
+  <summary>How can I backup my data before installing new version?</summary>
+
+It's not recommended to install new versions over the old one. But you can transfer your data manually.
+To do this, run `MakeBackup.bat` it TotalCmd root folder.
+
+</details>
