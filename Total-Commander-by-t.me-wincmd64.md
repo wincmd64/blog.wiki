@@ -81,13 +81,45 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 </details>
 
 ### Hot Keys
+<details>
+  <summary>added for build-in commands</summary>
+
 | key | action |
 | :---  | :--- |
-| Esc * | Reread source window |
+| _Esc_ | Reread source window |
+| _F2_ | Rename files in the same directory |
+| F11  | Copy filenames to clipboard |
+| F12 | Copy names with full path |
+| _Shift+F2_ | Compare dirs, also mark subdirs not present in other dir |
+| Alt+1..4 | Switch to drive C: ... F: |
+| Alt+A | Change attributes |
+| Alt+P | Conf: Color |
+| Alt+UP | Edit path field above file list |
+| Ctrl+Alt+O | Open command prompt window |
+| Alt+С | File comparison with WinMerge |
+| Ctrl+Num/ | Temporarily save selection |
+| Ctrl+H | Turn hidden/system files on and off |
+
+</details>
+
+<details>
+  <summary>for user commands</summary>
+
+| key | action |
+| :---  | :--- |
+| _F9_ | Unpack files to subdir |
+| _F10_ | Unpack files to current dir |
+| Alt+G | Ping Google public DNS |
+| Alt+R | Restart TotalCmd |
+| Alt+O | Open command prompt window with administrator rights |
+| Alt+S | Open PowerShell with administrator rights |
+| Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
+
+</details>
 
 ### FAQ
 <details>
-  <summary>Actions using middle mouse button (wheel) in the file panel</summary>
+  <summary>Actions for middle mouse button (wheel) in the file panel</summary>
 
 | type | action |
 | :---  | :--- |
@@ -96,5 +128,13 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 | .ps1 | PowerShell menu |
 | .iso .img ... | WinCDEmu menu |
 | .wim | TBWinPE menu |
+
+</details>
+
+<details>
+  <summary>Using internal associations switcher (TCASwitcher)</summary>
+
+Green button on a toolbar means that internal associations is ON (by default).
+In this case, the utils that are mentioned above overlap Windows associations.
 
 </details>
