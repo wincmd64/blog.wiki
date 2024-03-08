@@ -1,6 +1,8 @@
 ## About
 Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
+👉 [**DOWNLOAD**](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
+
 ### Core
 | name | version | type |
 | :---  | ---: | ---: |
@@ -39,20 +41,37 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 ### Utils
 | name | version | hot key | internal |
 | :---  | ---: | ---: | :---: |
-| 7-Zip | [23.01](https://www.7-zip.org/) | - | - |
-| WinRAR | [7.0](https://www.rarlab.com/download.htm) | Alt+F3 | - |
-| Notepad++ | [8.6.2](https://notepad-plus-plus.org/news/) | F4 | + |
+| 7-Zip | [23.01](https://www.7-zip.org/) |  |  |
+| WinRAR | [7.0](https://www.rarlab.com/download.htm) | Alt+F3 |  |
+| Notepad++ | [8.6.2](https://notepad-plus-plus.org/news/) | F4 | ✔ |
 | WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) | Alt+C | - |
+| SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) | (Ctrl+)Alt+V | ✔ |
+| LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | Alt+L | ✔ |
+| mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | Alt+F3 |  |
+| SumatraPDF | [3.5.2](https://www.sumatrapdfreader.org/docs/Version-history) |  | ✔ |
+| IrfanView | [4.66](https://www.irfanview.com/main_history.htm) | Alt+F3 | ✔ |
+| MPC-HC | [2.1.4](https://github.com/clsid2/mpc-hc/releases) | Alt+F3 | ✔ |
+| .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | Alt+F3 | ✔ |
 |  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+<details>
+  <summary><b>Click to see full list of standalone utils</b></summary>
+</details>
 
 ### Hot Keys
 | key | action |
 | :---  | :--- |
 | Esc * | Reread source window |
+
+### FAQ
+<details>
+  <summary>Actions using middle mouse button (wheel) in the file panel</summary>
+
+| type | action |
+| :---  | :--- |
+| folders | open in a new tab |
+| .exe .bat .cmd .lnk | run as administrator |
+| .ps1 | PowerShell menu |
+| .iso .img ... | WinCDEmu menu |
+| .wim | TBWinPE menu |
+
+</details>
