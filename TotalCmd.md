@@ -138,4 +138,6 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 Green button on a toolbar means that internal associations is ON (by default).
 In this case, the utils that are mentioned above overlap Windows associations.
 
+If you click on that button it become red and TotalCmd will use OS associations.
+
 </details>
