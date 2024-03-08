@@ -17,6 +17,7 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 | :---  | ---: | ---: |
 | Total7zip | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX WLX WDX |
 | TCTorrent | [2.1.3](https://totalcmd.net/plugring/tctorrent.html) | WCX WlX |
+| DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) | WFX  |
 | Secure FTP | [3.05](https://www.ghisler.com/plugins.htm) | WFX |
 | CertView | [2.9](https://totalcmd.net/plugring/CertView.html) | WLX |
@@ -44,9 +45,9 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 | 7-Zip | [23.01](https://www.7-zip.org/) |  |  |  |
 | WinRAR | [7.0](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
 | Notepad++ | [8.6.2](https://notepad-plus-plus.org/news/) | ✔ | F4 | ✔ |
-| WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) | ✔ | Alt+C | - |
-| SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |  | (Ctrl+)Alt+V | ✔ |
-| LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | ✔ | Alt+L | ✔ |
+| WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) | ✔ | Alt+C |  |
+| SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |  | (Ctrl+)Alt+V |  |
+| LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | ✔ | Alt+L |  |
 | mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | ✔ | Alt+F3 |  |
 | SumatraPDF | [3.5.2](https://www.sumatrapdfreader.org/docs/Version-history) | ✔ |  | ✔ |
 | IrfanView | [4.66](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
