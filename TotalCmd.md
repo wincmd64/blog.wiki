@@ -40,7 +40,7 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 </details>
 
 ### Utils
-| name | version | portable | hot key | internal |
+| name | version | portable | hotkey | 🟢 |
 | :---  | ---: | :---: | ---: | :---: |
 | 7-Zip | [23.01](https://www.7-zip.org/) |  |  |  |
 | WinRAR | [7.0](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
@@ -135,7 +135,7 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 </details>
 
 <details>
-  <summary>Using internal associations switcher (TCASwitcher)</summary>
+  <summary>Using internal associations switcher 🟢</summary>
 
 Green button on a toolbar means that internal associations is ON (by default).
 In this case, the utils that are mentioned above overlap Windows associations.
