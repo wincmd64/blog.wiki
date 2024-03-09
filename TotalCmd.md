@@ -87,20 +87,21 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 
 | key | action |
 | :---  | :--- |
-| _Esc_ | Reread source window |
-| _F2_ | Rename files in the same directory |
+| Esc ❕ | Reread source window |
+| F2 ❕ | Rename files in the same directory |
 | F11  | Copy filenames to clipboard |
 | F12 | Copy names with full path |
-| _Shift+F2_ | Compare dirs, also mark subdirs not present in other dir |
+| Shift+F2 ❕ | Compare dirs, also mark subdirs not present in other dir |
 | Alt+1..4 | Switch to drive C: ... F: |
 | Alt+A | Change attributes |
 | Alt+P | Conf: Color |
 | Alt+UP | Edit path field above file list |
-| Ctrl+Alt+O | Open command prompt window |
 | Alt+С | File comparison with WinMerge |
+| Ctrl+~ | Open command prompt window |
 | Ctrl+Num/ | Temporarily save selection |
 | Ctrl+H | Turn hidden/system files on and off |
 
+❕ default behavior was changed
 </details>
 
 <details>
@@ -108,14 +109,15 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 
 | key | action |
 | :---  | :--- |
-| _F9_ | Unpack files to subdir |
-| _F10_ | Unpack files to current dir |
+| F9 ❕ | Unpack files to subdir |
+| F10 ❕ | Unpack files to current dir |
 | Alt+G | Ping Google public DNS |
 | Alt+R | Restart TotalCmd |
-| Alt+O | Open command prompt window with administrator rights |
-| Alt+S | Open PowerShell with administrator rights |
+| Alt+~ | Open PowerShell with administrator rights |
+| Ctrl+Shift+~ | Open command prompt window with administrator rights |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 
+❕ default behavior was changed
 </details>
 
 ### FAQ
