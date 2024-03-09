@@ -36,7 +36,7 @@ Pre-configured file manager ([screenshot](https://ibb.co/R2QgFQk)). Check update
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) | WDX |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) | WDX |
-| xPDFSearch | [1.40](https://totalcmd.net/plugring/xpdfsearch.html) | WDX |
+| xPDFSearch | [1.41](https://totalcmd.net/plugring/xpdfsearch.html) | WDX |
 </details>
 
 ### Utils
