@@ -1,5 +1,5 @@
 ## About
-Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincmd64)
+Pre-configured file manager ([screenshot](https://ibb.co/R2QgFQk)). Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
 👉 [**DOWNLOAD**](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
