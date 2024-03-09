@@ -7,7 +7,7 @@ Pre-configured file manager ([screenshot](https://ibb.co/R2QgFQk)). Check update
 | name | version | type |
 | :---  | ---: | :---: |
 | Total Commander | [11.03](https://www.ghisler.com/download.htm) | 💾 |
-| TCASwitcher | [1.1.5](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | EXE |
+| TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | EXE |
 | Everything | [1.4.1.1024](https://www.voidtools.com/) | EXE |
 | NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | EXE |
 <details>
