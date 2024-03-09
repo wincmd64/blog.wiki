@@ -81,7 +81,7 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 
 </details>
 
-### Hot Keys
+### Hotkeys
 <details>
   <summary>added for build-in commands</summary>
 
