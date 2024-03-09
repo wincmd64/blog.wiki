@@ -11,7 +11,7 @@ Pre-configured file manager ([screenshot](https://ibb.co/R2QgFQk)). Check update
 | Everything | [1.4.1.1024](https://www.voidtools.com/) | EXE |
 | NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | EXE |
 <details>
-  <summary><b>Click to see full plugin list</b></summary>
+  <summary><b>Click to see plugin list</b></summary>
   
 | name | version | type |
 | :---  | ---: | ---: |
@@ -59,7 +59,7 @@ Pre-configured file manager ([screenshot](https://ibb.co/R2QgFQk)). Check update
 | WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |  | 🖱 |
 | TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |  | 🖱 |
 <details>
-  <summary><b>Click to see full list of standalone utils</b></summary>
+  <summary><b>Click to see list of standalone utils</b></summary>
 
 | name | version | portable |
 | :---  | ---: | :---: |
