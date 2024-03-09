@@ -55,7 +55,7 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | ✔ | Alt+F3 | ✔ |
 | qBittorrent | [4.4.5](https://www.qbittorrent.org/news.php) | ✔ | Alt+F3 | ✔ |
 | foobar2000 | [2.1.1](https://www.foobar2000.org/) | ✔ |  | ✔ |
-| KeePass | [2.56](https://keepass.info/) | ✔ |  | ✔ |
+| KeePass | [2.56](https://keepass.info/) | ✔ | Alt+F3 | ✔ |
 | WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |  | 🖱 |
 | TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |  | 🖱 |
 <details>
