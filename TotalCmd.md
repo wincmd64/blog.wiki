@@ -77,7 +77,7 @@ Pre-configured file manager. Check updates at [t.me/wincmd64](https://t.me/wincm
 | BlueScreenView | [1.55](https://www.nirsoft.net/utils/blue_screen_view.html) | ✔ |
 | LatencyMon | [7.31](https://www.resplendence.com/latencymon_whatsnew) |  |
 | Recuva `x32` | [1.53](https://www.ccleaner.com/recuva/version-history) | ✔ |
-| MobaXterm | [23.6](https://mobaxterm.mobatek.net/download-home-edition.html) | ✔ |
+| MobaXterm | [24](https://mobaxterm.mobatek.net/download-home-edition.html) | ✔ |
 
 </details>
 
