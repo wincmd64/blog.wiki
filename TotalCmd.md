@@ -39,7 +39,7 @@
 </details>
 
 <details>
-  <summary><b>Utils list</b></summary>
+  <summary><b>Util list</b></summary>
 
 | name | version | portable | hotkey | 🟢 |
 | :---  | ---: | :---: | ---: | :---: |
@@ -81,7 +81,7 @@
 </details>
 
 <details>
-  <summary><b>Hotkeys list</b></summary>
+  <summary><b>Hotkey list</b></summary>
 
 | key | action (build-in commands) |
 | :---  | :--- |
