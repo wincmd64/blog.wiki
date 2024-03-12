@@ -1,8 +1,8 @@
-💾 **Pre-configured Total Commander based on [11.03](https://www.ghisler.com/download.htm) version**
+**Pre-configured Total Commander based on [11.03](https://www.ghisler.com/download.htm) version**. See [screenshot](https://ibb.co/R2QgFQk).
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-[**DOWNLOAD**](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
+💾 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
 ### Contents
 <details>
@@ -86,7 +86,7 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 </details>
 
 #### Config
-[screenshot](https://ibb.co/R2QgFQk)
+
 <details>
   <summary>Hotkey list</summary>
 
