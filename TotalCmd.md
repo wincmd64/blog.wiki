@@ -146,3 +146,12 @@ It's not recommended to install new versions over the old one. But you can trans
 To do this, run `MakeBackup.bat` it TotalCmd root folder.
 
 </details>
+
+<details>
+  <summary>Title says "NOT REGISTERED" ?</summary>
+
+Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
+
+А registered program and an unregistered have only ONE difference - a nag-screen at startup. Special plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
+
+</details>
