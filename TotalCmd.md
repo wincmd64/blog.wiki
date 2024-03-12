@@ -60,9 +60,8 @@
 | WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |  | 🖱 |
 | TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |  | 🖱 |
 
-Using internal associations switcher.
-
-🟢 Green button on a toolbar means that internal associations is ON (by default).
+> Using internal associations switcher:
+> 🟢 Green button on a toolbar means that internal associations is ON (by default).
 In this case, the utils that are mentioned above overlap Windows associations. If you click on that button it become 🔴 red and TotalCmd will use OS associations.
 
 | name | version | portable |
