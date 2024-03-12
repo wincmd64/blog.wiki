@@ -6,9 +6,9 @@
 
 👉 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
-### Contains
+### Contents
 <details>
-  <summary><b>Plugin list</b></summary>
+  <summary><b>Plugins</b></summary>
   
 | name | version | type |
 | :---  | ---: | ---: |
@@ -41,7 +41,7 @@
 </details>
 
 <details>
-  <summary><b>Util list</b></summary>
+  <summary><b>Utils</b></summary>
 
 | name | version | portable | hotkey | 🟢 |
 | :---  | ---: | :---: | ---: | :---: |
