@@ -4,15 +4,9 @@ Pre-configured 💾 Total Commander v[11.03](https://www.ghisler.com/download.ht
 
 👉 [**DOWNLOAD**](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
-### Core
-| name | version | type |
-| :---  | ---: | :---: |
-| Total Commander | [11.03](https://www.ghisler.com/download.htm) | 💾 |
-| TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | EXE |
-| Everything | [1.4.1.1024](https://www.voidtools.com/) | EXE |
-| NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | EXE |
+### Contains
 <details>
-  <summary><b>Click to see plugin list</b></summary>
+  <summary><b>Plugin list</b></summary>
   
 | name | version | type |
 | :---  | ---: | ---: |
@@ -38,9 +32,15 @@ Pre-configured 💾 Total Commander v[11.03](https://www.ghisler.com/download.ht
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) | WDX |
 | xPDFSearch | [1.41](https://totalcmd.net/plugring/xpdfsearch.html) | WDX |
+| TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | EXE |
+| Everything | [1.4.1.1024](https://www.voidtools.com/) | EXE |
+| NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | EXE |
+
 </details>
 
-### Utils
+<details>
+  <summary><b>Utils list</b></summary>
+
 | name | version | portable | hotkey | 🟢 |
 | :---  | ---: | :---: | ---: | :---: |
 | 7-Zip | [23.01](https://www.7-zip.org/) |  |  |  |
@@ -59,8 +59,6 @@ Pre-configured 💾 Total Commander v[11.03](https://www.ghisler.com/download.ht
 | KeePass | [2.56](https://keepass.info/) | ✔ | Alt+F3 | ✔ |
 | WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |  | 🖱 |
 | TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |  | 🖱 |
-<details>
-  <summary><b>Click to see list of standalone utils</b></summary>
 
 | name | version | portable |
 | :---  | ---: | :---: |
@@ -82,11 +80,10 @@ Pre-configured 💾 Total Commander v[11.03](https://www.ghisler.com/download.ht
 
 </details>
 
-### Hotkeys
 <details>
-  <summary>added for build-in commands</summary>
+  <summary><b>Hotkeys list</b></summary>
 
-| key | action |
+| key | action (build-in commands) |
 | :---  | :--- |
 | Esc ❕ | Reread source window |
 | F2 ❕ | Rename files in the same directory |
@@ -102,13 +99,7 @@ Pre-configured 💾 Total Commander v[11.03](https://www.ghisler.com/download.ht
 | Ctrl+Num/ | Temporarily save selection |
 | Ctrl+H | Turn hidden/system files on and off |
 
-❕ default behavior was changed
-</details>
-
-<details>
-  <summary>for user commands</summary>
-
-| key | action |
+| key | action (user commands) |
 | :---  | :--- |
 | F9 ❕ | Unpack files to subdir |
 | F10 ❕ | Unpack files to current dir |
@@ -119,6 +110,7 @@ Pre-configured 💾 Total Commander v[11.03](https://www.ghisler.com/download.ht
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 
 ❕ default behavior was changed
+
 </details>
 
 ### FAQ
