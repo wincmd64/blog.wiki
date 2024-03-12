@@ -2,7 +2,7 @@
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-[DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
+[**DOWNLOAD**](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
 ### Contents
 <details>
