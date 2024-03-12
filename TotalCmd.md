@@ -60,6 +60,11 @@
 | WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |  | 🖱 |
 | TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |  | 🖱 |
 
+Using internal associations switcher.
+
+🟢 Green button on a toolbar means that internal associations is ON (by default).
+In this case, the utils that are mentioned above overlap Windows associations. If you click on that button it become 🔴 red and TotalCmd will use OS associations.
+
 | name | version | portable |
 | :---  | ---: | :---: |
 | AnyDesk `x32` | [8.0.8](https://anydesk.com/en/changelog/windows) |  |
@@ -129,16 +134,6 @@
 </details>
 
 ### FAQ
-
-<details>
-  <summary>Using internal associations switcher 🟢</summary>
-
-Green button on a toolbar means that internal associations is ON (by default).
-In this case, the utils that are mentioned above overlap Windows associations.
-
-If you click on that button it become red and TotalCmd will use OS associations.
-
-</details>
 
 <details>
   <summary>How can I backup my data before installing new version?</summary>
