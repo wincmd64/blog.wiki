@@ -2,13 +2,11 @@
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-🎞 [screenshot](https://ibb.co/R2QgFQk)
-
-👉 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
+[DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
 ### Contents
 <details>
-  <summary><b>Plugins</b></summary>
+  <summary>Plugins</summary>
   
 | name | version | type |
 | :---  | ---: | ---: |
@@ -41,7 +39,7 @@
 </details>
 
 <details>
-  <summary><b>Utils</b></summary>
+  <summary>Utils</summary>
 
 | name | version | portable | hotkey | 🟢 |
 | :---  | ---: | :---: | ---: | :---: |
@@ -82,8 +80,10 @@
 
 </details>
 
+#### Config
+[screenshot](https://ibb.co/R2QgFQk)
 <details>
-  <summary><b>Hotkey list</b></summary>
+  <summary>Hotkey list</summary>
 
 | key | action (build-in commands) |
 | :---  | :--- |
@@ -115,7 +115,6 @@
 
 </details>
 
-### FAQ
 <details>
   <summary>Actions for middle mouse button (wheel) in the file panel</summary>
 
@@ -128,6 +127,8 @@
 | .wim | TBWinPE menu |
 
 </details>
+
+### FAQ
 
 <details>
   <summary>Using internal associations switcher 🟢</summary>
