@@ -1,4 +1,4 @@
-💾 **Pre-configured Total Commander v[11.03](https://www.ghisler.com/download.htm)**
+💾 **Pre-configured Total Commander based on [11.03](https://www.ghisler.com/download.htm) version**
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
