@@ -1,5 +1,6 @@
-## About
-Pre-configured file manager ([screenshot](https://ibb.co/R2QgFQk)). Check updates at [t.me/wincmd64](https://t.me/wincmd64)
+Pre-configured 💾 Total Commander v[11.03](https://www.ghisler.com/download.htm). Check updates at [t.me/wincmd64](https://t.me/wincmd64)
+
+🎞 [screenshot](https://ibb.co/R2QgFQk)
 
 👉 [**DOWNLOAD**](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
