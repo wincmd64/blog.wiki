@@ -4,7 +4,7 @@
 
 🎞 [screenshot](https://ibb.co/R2QgFQk)
 
-👉 [**DOWNLOAD**](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
+👉 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
 ### Contains
 <details>
