@@ -90,7 +90,7 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 <details>
   <summary>Hotkey list</summary>
 
-| key | action (build-in commands) |
+| key | action |
 | :---  | :--- |
 | Esc ❕ | Reread source window |
 | F2 ❕ | Rename files in the same directory |
