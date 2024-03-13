@@ -94,6 +94,8 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 | :---  | :--- |
 | Esc ❕ | Reread source window |
 | F2 ❕ | Rename files in the same directory |
+| F9 ❕ | Unpack files to subdir |
+| F10 ❕ | Unpack files to current dir |
 | F11  | Copy filenames to clipboard |
 | F12 | Copy names with full path |
 | Shift+F2 ❕ | Compare dirs, also mark subdirs not present in other dir |
@@ -102,17 +104,12 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 | Alt+P | Conf: Color |
 | Alt+UP | Edit path field above file list |
 | Alt+С | File comparison with WinMerge |
-| Ctrl+~ | Open command prompt window |
-| Ctrl+Num/ | Temporarily save selection |
-| Ctrl+H | Turn hidden/system files on and off |
-
-| key | action (user commands) |
-| :---  | :--- |
-| F9 ❕ | Unpack files to subdir |
-| F10 ❕ | Unpack files to current dir |
 | Alt+G | Ping Google public DNS |
 | Alt+R | Restart TotalCmd |
 | Alt+~ | Open PowerShell with administrator rights |
+| Ctrl+~ | Open command prompt window |
+| Ctrl+Num/ | Temporarily save selection |
+| Ctrl+H | Turn hidden/system files on and off |
 | Ctrl+Shift+~ | Open command prompt window with administrator rights |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 
