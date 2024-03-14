@@ -17,7 +17,7 @@
 | Secure FTP | [3.05](https://www.ghisler.com/plugins.htm) |  | WFX |  |  |
 | CertView | [2.9](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [1.5](https://totalcmd.net/plugring/imagine.html) | WCX |  | WLX | |
+| Imagine | [1.5](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | XML Review | [3.7.1](https://totalcmd.net/plugring/xmlreview1.0.html) |  |  | WLX |  |
