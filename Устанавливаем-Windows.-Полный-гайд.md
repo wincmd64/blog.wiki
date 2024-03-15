@@ -8,7 +8,7 @@
 > Скачать iso-образы системы можно на сайте [massgrave.dev](https://massgrave.dev/genuine-installation-media.html). Кроме Windows, там же можно взять и офис.
 
 ## Установка через флешку
-⚠️ Перед тем как загрузится с флешки, Вы должны [выяснить](https://www.disk-image.com/faq-bootmenu.htm) какая клавиша открывает boot menu на вашем ПК.
+💡 Перед тем как загрузится с флешки, Вы должны [выяснить](https://www.disk-image.com/faq-bootmenu.htm) какая клавиша открывает boot menu на вашем ПК.
 
 Самый простой способ - официальный [Media Creation Tool](https://microsoft.com/software-download/). Автоматом качает образ и делает флешку загрузочной.
 
