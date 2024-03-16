@@ -148,3 +148,10 @@ Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 А registered program VS unregistered have only ONE difference - a nag-screen at startup. Special plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
 
 </details>
+
+<details>
+  <summary>Windows Defender detects "virus" when downloading installer</summary>
+
+Wacatac.B!ml is a false positive. There are no viruses, pack is completely safe to use.
+
+</details>
