@@ -1,14 +1,14 @@
-В этой заметке я делюсь своим методом установки и настройки браузера [Google Chrome](https://www.google.com/chrome/).
+Неочевидные моменты настройки и особенности браузера [Google Chrome](https://www.google.com/chrome/).
 
-## Установка
-**Автоматически:** `winget install --id=Google.Chrome  -e`
+### Как отключить "новый" интерфейс
+Для версии 123+ установить параметру `chrome://flags/#customize-chrome-side-panel` значение `disabled`
 
-## Как сделать скриншот всей страницы
+### Как сделать скриншот всей страницы
 Для PDF жмем `Ctrl+P` и выбираем `Сохранить как PDF`.
 
 Для PNG: `F12` > `Ctrl+Shift+P` и пишем `cfu` > предложит команду `Capture full size screenshot`.
 
-## Расширения
+### Расширения
 Кроме [общего списка](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров), также будут полезны:
 
 [Copy Unicode URLs](https://chrome.google.com/webstore/detail/copy-unicode-urls/fnbbfiapefhkicjhecnoepbijhanpkjp). Юникодные ссылки копируются в читабельном виде.
