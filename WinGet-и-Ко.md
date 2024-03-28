@@ -17,3 +17,5 @@ Notepad Next dail8859.NotepadNext 0.7    Tag: notepad++ winget
 winget install Notepad++.Notepad++ clsid2.mpc-hc Microsoft.VCRedist.2015+.x64
 ```
 Также, одной командой, можно обновить махом все установленные программы до актуальных версий: `winget upgrade --all`
+
+Ну и просто погулять по репозиторию программ и подобрать наглядно что-то полезное для себя можно на сайте https://winstall.app
