@@ -12,7 +12,7 @@ Notepad Next dail8859.NotepadNext 0.7    Tag: notepad++ winget
 ```
 Теперь устанавливаем подставляя значение из колонки `ИД`: `winget install Notepad++.Notepad++` 
 
-Таким образом, Вы можете сформировать список всего нужного Вам софта и установить все одной командой. В примере: Notepad++, медиа плеер MPC-HC и библиотеки VC Redist:
+Таким образом, Вы можете сформировать список нужного Вам софта и установить все одной командой. В примере: Notepad++, медиа плеер MPC-HC и библиотеки VC Redist:
 ```
 winget install Notepad++.Notepad++ clsid2.mpc-hc Microsoft.VCRedist.2015+.x64
 ```
