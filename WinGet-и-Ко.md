@@ -19,3 +19,11 @@ winget install Notepad++.Notepad++ clsid2.mpc-hc Microsoft.VCRedist.2015+.x64
 Также, одной командой, можно обновить махом все установленные программы до актуальных версий: `winget upgrade --all`
 
 Ну а просто погулять по репозиторию и в наглядном виде поискать что-то полезное для себя поможет сайт [winstall.app](https://winstall.app)
+
+## Сторонние менеджеры
+Не winget-ом едины! К примеру, установить [chocolatey](https://chocolatey.org) можно [одной командой](https://chocolatey.org/install). Далее все почти тоже самое. Есть и `search` и `install`: `choco install googlechrome`.
+
+Также, можно использовать [scoop](https://scoop.sh/) с очень похожем функционалом.
+
+## А через GUI?
+Если вместо консоли хотите использовать графический интерфейс - то в этом поможет [WingetUI](https://github.com/marticliment/WingetUI/). Причем, он умеет искать и устанавливать ПО сразу со всех перечисленных выше репозиториях и даже больше!
