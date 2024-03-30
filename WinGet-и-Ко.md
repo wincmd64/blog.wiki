@@ -2,7 +2,7 @@
 
 ## winget
 Консольная утилита [winget](https://learn.microsoft.com/ru-ru/windows/package-manager/winget/) встроена в Windows ≥10 и крайне проста в использовании. Давайте сразу на примере найдем и установим текстовый редактор [Notepad++](https://notepad-plus-plus.org/). Открываем консоль и пишем: `winget search Notepad++` Примерный вывод работы команды:
-```
+```powershell
 Имя          ИД                   Версия Совпадение     Источник
 ----------------------------------------------------------------
 Notepad++    Notepad++.Notepad++  8.6.4                 winget
