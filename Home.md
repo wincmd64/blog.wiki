@@ -11,8 +11,9 @@
 - [Изучаем инсталляторы](https://github.com/wincmd64/blog/wiki/Изучаем-инсталляторы)
 - [Готовим Avast](https://github.com/wincmd64/blog/wiki/Готовим-Avast)
 
-Разное
+Windows
 - [Устанавливаем Windows. Полный гайд](https://github.com/wincmd64/blog/wiki/Устанавливаем-Windows.-Полный-гайд)
+- [WinGet и Ко](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко)
 
 Железо
 - [Готовим android](https://github.com/wincmd64/blog/wiki/Готовим-android)
