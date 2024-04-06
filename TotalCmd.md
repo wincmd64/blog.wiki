@@ -41,7 +41,6 @@
 | name | version | portable | hotkey | TCAS |
 | :---  | ---: | :---: | ---: | :---: |
 | TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | ✔ |  | 🟢 |
-| Everything | [1.4.1.1024](https://www.voidtools.com/) | ✔ |  |  |
 | NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | ✔ |  |  |
 | 7-Zip | [24.03b](https://www.7-zip.org/) |  |  |  |
 | WinRAR | [7.0](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
@@ -54,7 +53,6 @@
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
 | MPC-HC | [2.1.4](https://github.com/clsid2/mpc-hc/releases) | ✔ | Alt+F3 | ✔ |
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | ✔ | Alt+F3 | ✔ |
-| qBittorrent | [4.4.5](https://www.qbittorrent.org/news.php) | ✔ | Alt+F3 | ✔ |
 | foobar2000 | [2.1.1](https://www.foobar2000.org/) | ✔ |  | ✔ |
 | KeePass | [2.56](https://keepass.info/) | ✔ | Alt+F3 | ✔ |
 | WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |  |  |
