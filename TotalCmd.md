@@ -43,7 +43,7 @@
 | TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | ✔ |  | 🟢 |
 | Everything | [1.4.1.1024](https://www.voidtools.com/) | ✔ |  |  |
 | NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | ✔ |  |  |
-| 7-Zip | [23.01](https://www.7-zip.org/) |  |  |  |
+| 7-Zip | [24.03b](https://www.7-zip.org/) |  |  |  |
 | WinRAR | [7.0](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
 | Notepad++ | [8.6.2](https://notepad-plus-plus.org/news/) | ✔ | F4 | ✔ |
 | WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) | ✔ | Alt+C |  |
@@ -51,7 +51,7 @@
 | LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | ✔ | Alt+L |  |
 | mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | ✔ | Alt+F3 |  |
 | SumatraPDF | [3.5.2](https://www.sumatrapdfreader.org/docs/Version-history) | ✔ |  | ✔ |
-| IrfanView | [4.66](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
+| IrfanView | [4.67](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
 | MPC-HC | [2.1.4](https://github.com/clsid2/mpc-hc/releases) | ✔ | Alt+F3 | ✔ |
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | ✔ | Alt+F3 | ✔ |
 | qBittorrent | [4.4.5](https://www.qbittorrent.org/news.php) | ✔ | Alt+F3 | ✔ |
@@ -73,7 +73,7 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 | O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |  |
 | Autoruns | [14.11](https://learn.microsoft.com/sysinternals/downloads/autoruns) |  |
 | Process Explorer | [17.05](https://learn.microsoft.com/sysinternals/downloads/process-explorer) |  |
-| HWiNFO | [7.68](https://www.hwinfo.com/version-history/) | ✔ |
+| HWiNFO | [8.0](https://www.hwinfo.com/version-history/) | ✔ |
 | HWMonitor | [1.53](https://www.cpuid.com/softwares/hwmonitor.html) | ✔ |
 | Bluetooth Ver Finder | [1.4](https://www.sordum.org/10772/bluetooth-version-finder-v1-4/) | ✔ |
 | Victoria `x32` | [5.37](https://hdd.by/victoria/) | ✔ |
