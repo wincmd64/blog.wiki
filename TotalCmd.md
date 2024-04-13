@@ -54,7 +54,7 @@
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
 | MPC-HC | [2.2](https://github.com/clsid2/mpc-hc/releases) | ✔ | Alt+F3 | ✔ |
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | ✔ | Alt+F3 | ✔ |
-| foobar2000 | [2.1.1](https://www.foobar2000.org/) | ✔ |  | ✔ |
+| foobar2000 | [2.1.4](https://www.foobar2000.org/) | ✔ |  | ✔ |
 | KeePass | [2.56](https://keepass.info/) | ✔ | Alt+F3 | ✔ |
 | WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |  |  |
 | TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |  |  |
