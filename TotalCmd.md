@@ -21,7 +21,7 @@
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | XML Review | [3.7.1](https://totalcmd.net/plugring/xmlreview1.0.html) |  |  | WLX |  |
-| PE Viewer | [3.0.12](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
+| PE Viewer | [3.0.13](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.7](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
@@ -43,16 +43,16 @@
 | :---  | ---: | :---: | ---: | :---: |
 | TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | ✔ |  | 🟢 |
 | NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | ✔ |  |  |
-| 7-Zip | [24.03b](https://www.7-zip.org/) |  |  |  |
+| 7-Zip | [24.04b](https://www.7-zip.org/) |  |  |  |
 | WinRAR | [7.0](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
-| Notepad++ | [8.6.2](https://notepad-plus-plus.org/news/) | ✔ | F4 | ✔ |
+| Notepad++ | [8.6.5](https://notepad-plus-plus.org/news/) | ✔ | F4 | ✔ |
 | WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) | ✔ | Alt+C |  |
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |  | (Ctrl+)Alt+V |  |
 | LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | ✔ | Alt+L |  |
 | mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | ✔ | Alt+F3 |  |
 | SumatraPDF | [3.5.2](https://www.sumatrapdfreader.org/docs/Version-history) | ✔ |  | ✔ |
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
-| MPC-HC | [2.1.4](https://github.com/clsid2/mpc-hc/releases) | ✔ | Alt+F3 | ✔ |
+| MPC-HC | [2.2](https://github.com/clsid2/mpc-hc/releases) | ✔ | Alt+F3 | ✔ |
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | ✔ | Alt+F3 | ✔ |
 | foobar2000 | [2.1.1](https://www.foobar2000.org/) | ✔ |  | ✔ |
 | KeePass | [2.56](https://keepass.info/) | ✔ | Alt+F3 | ✔ |
