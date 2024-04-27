@@ -44,9 +44,10 @@
 | :---  | ---: | :---: | ---: | :---: |
 | TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | ✔ |  | 🟢 |
 | NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | ✔ |  |  |
-| 7-Zip | [24.04b](https://www.7-zip.org/) |  |  |  |
+| 7-Zip | [24.04b](https://www.7-zip.org/) |  | Alt+F3 |  |
 | WinRAR | [7.0](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
 | Notepad++ | [8.6.5](https://notepad-plus-plus.org/news/) | ✔ | F4 | ✔ |
+| DBF Viewer Plus `x32` | [1.74](http://www.alexnolan.net/software/dbf.htm) | ✔ | (in Lister) F4 |  |
 | WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) | ✔ | Alt+C |  |
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |  | (Ctrl+)Alt+V |  |
 | LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | ✔ | Alt+L |  |
