@@ -66,9 +66,9 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 
 | name | version | portable |
 | :---  | ---: | :---: |
+| Speedtest CLI | [1.2](https://www.speedtest.net/apps/cli) | ✔ |
 | AnyDesk `x32` | [8.0.8](https://anydesk.com/en/changelog/windows) |  |
 | HTTP Downloader | [1.0.5.5](https://erickutcher.github.io/#HTTP_Downloader) | ✔ |
-| Speedtest CLI | [1.2](https://www.speedtest.net/apps/cli) | ✔ |
 | Geek Uninstaller | [1.5.2](https://geekuninstaller.com/download) |  |
 | O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |  |
 | Autoruns | [14.11](https://learn.microsoft.com/sysinternals/downloads/autoruns) |  |
@@ -82,6 +82,7 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 | LatencyMon | [7.31](https://www.resplendence.com/latencymon_whatsnew) |  |
 | Recuva `x32` | [1.53](https://www.ccleaner.com/recuva/version-history) | ✔ |
 | MobaXterm | [24](https://mobaxterm.mobatek.net/download-home-edition.html) | ✔ |
+| RIOT | [24.1](https://riot-optimizer.com/download/) | ✔ |
 
 </details>
 
