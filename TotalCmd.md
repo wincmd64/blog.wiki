@@ -30,6 +30,7 @@
 | TCMediaInfo | [1.0.7](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
+| TrID_Identifier | [1.0](https://totalcmd.net/plugring/trid_identifier.html) |  |  |  | WDX |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
 | xPDFSearch | [1.41](https://totalcmd.net/plugring/xpdfsearch.html) |  |  |  | WDX |
