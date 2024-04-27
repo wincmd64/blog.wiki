@@ -47,10 +47,11 @@
 | 7-Zip | [24.04b](https://www.7-zip.org/) |  | Alt+F3 |  |
 | WinRAR | [7.0](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
 | Notepad++ | [8.6.5](https://notepad-plus-plus.org/news/) | ✔ | F4 | ✔ |
-| DBF Viewer Plus `x32` | [1.74](http://www.alexnolan.net/software/dbf.htm) | ✔ | (in Lister) F4 |  |
+| HxD | [2.5](https://mh-nexus.de/en/hxd/) | ✔ | (in Lister) F4 |  |
 | WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) | ✔ | Alt+C |  |
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |  | (Ctrl+)Alt+V |  |
 | LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | ✔ | Alt+L |  |
+| DBF Viewer Plus `x32` | [1.74](http://www.alexnolan.net/software/dbf.htm) | ✔ | Alt+F3 |  |
 | mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | ✔ | Alt+F3 |  |
 | SumatraPDF | [3.5.2](https://www.sumatrapdfreader.org/docs/Version-history) | ✔ |  | ✔ |
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
