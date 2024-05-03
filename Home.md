@@ -4,7 +4,6 @@
 - [Топ полезных расширений для браузеров](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров)
 - [Готовим Google Chrome](https://github.com/wincmd64/blog/wiki/Готовим-Google-Chrome)
 - [Готовим Firefox](https://github.com/wincmd64/blog/wiki/Готовим-Firefox)
-- [Готовим Vivaldi](https://github.com/wincmd64/blog/wiki/Готовим-Vivaldi)
 
 Кибербезопасность
 - [Базовая безопасность личного ПК](https://github.com/wincmd64/blog/wiki/Базовая-безопасность-личного-ПК)
