@@ -16,6 +16,7 @@
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | Secure FTP | [3.05](https://www.ghisler.com/plugins.htm) |  | WFX |  |  |
 | CertView | [2.9.1](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
+| Code Viewer | [1.1](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
 | Imagine | [1.5](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
@@ -70,21 +71,10 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 | name | version | portable |
 | :---  | ---: | :---: |
 | Speedtest CLI | [1.2](https://www.speedtest.net/apps/cli) | ✔ |
-| AnyDesk `x32` | [8.0.8](https://anydesk.com/en/changelog/windows) |  |
 | HTTP Downloader | [1.0.5.5](https://erickutcher.github.io/#HTTP_Downloader) | ✔ |
 | Geek Uninstaller | [1.5.2](https://geekuninstaller.com/download) |  |
 | O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |  |
-| Autoruns | [14.11](https://learn.microsoft.com/sysinternals/downloads/autoruns) |  |
-| Process Explorer | [17.05](https://learn.microsoft.com/sysinternals/downloads/process-explorer) |  |
-| HWiNFO | [8.0](https://www.hwinfo.com/version-history/) | ✔ |
-| HWMonitor | [1.53](https://www.cpuid.com/softwares/hwmonitor.html) | ✔ |
 | Bluetooth Ver Finder | [1.4](https://www.sordum.org/10772/bluetooth-version-finder-v1-4/) | ✔ |
-| Victoria `x32` | [5.37](https://hdd.by/victoria/) | ✔ |
-| CrystalDiskMark | [8.0.5](https://crystalmark.info/en/software/crystaldiskmark/) | ✔ |
-| BlueScreenView | [1.55](https://www.nirsoft.net/utils/blue_screen_view.html) | ✔ |
-| LatencyMon | [7.31](https://www.resplendence.com/latencymon_whatsnew) |  |
-| Recuva `x32` | [1.53](https://www.ccleaner.com/recuva/version-history) | ✔ |
-| MobaXterm | [24](https://mobaxterm.mobatek.net/download-home-edition.html) | ✔ |
 | RIOT | [24.1](https://riot-optimizer.com/download/) | ✔ |
 
 </details>
