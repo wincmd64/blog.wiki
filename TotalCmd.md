@@ -44,7 +44,6 @@
 | name | version | portable | hotkey | TCAS |
 | :---  | ---: | :---: | ---: | :---: |
 | TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | ✔ |  | 🟢 |
-| NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | ✔ |  |  |
 | 7-Zip | [24.04b](https://www.7-zip.org/) |  | Alt+F3 |  |
 | WinRAR | [7.0](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
 | Notepad++ | [8.6.5](https://notepad-plus-plus.org/news/) | ✔ | F4 | ✔ |
@@ -60,8 +59,6 @@
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | ✔ | Alt+F3 | ✔ |
 | foobar2000 | [2.1.4](https://www.foobar2000.org/) | ✔ |  | ✔ |
 | KeePass | [2.56](https://keepass.info/) | ✔ | Alt+F3 | ✔ |
-| WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |  |  |
-| TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |  |  |
 
 > Using internal associations switcher.
 >
@@ -70,12 +67,15 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 
 | name | version | portable |
 | :---  | ---: | :---: |
+| NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | ✔ |
 | Speedtest CLI | [1.2](https://www.speedtest.net/apps/cli) | ✔ |
 | HTTP Downloader | [1.0.5.5](https://erickutcher.github.io/#HTTP_Downloader) | ✔ |
 | Geek Uninstaller | [1.5.2](https://geekuninstaller.com/download) |  |
 | O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |  |
 | Bluetooth Ver Finder | [1.4](https://www.sordum.org/10772/bluetooth-version-finder-v1-4/) | ✔ |
 | RIOT | [24.1](https://riot-optimizer.com/download/) | ✔ |
+| WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |
+| TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |
 
 </details>
 
