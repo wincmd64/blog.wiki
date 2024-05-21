@@ -1,11 +1,9 @@
 В этой заметке поговорим про методы установки и настройки браузера [Mozilla Firefox](https://www.mozilla.org/firefox/all/).
 
 ## Установка
-_Стабильные версии браузера выпускают в редакциях Latest (стандартная) и [ESR](https://support.mozilla.org/kb/perehod-na-firefox-extended-support-release-esr-dl) (нацелена на корпоративное использование). Какую выбрать - решать Вам, я лично остановился на ESR._
+> Стабильные версии браузера выпускают в редакциях Latest (стандартная) и [ESR](https://support.mozilla.org/kb/perehod-na-firefox-extended-support-release-esr-dl) (нацелена на корпоративное использование). Какую выбрать - решать Вам, я лично остановился на ESR.
 
-**Автоматически:** `winget install --id=Mozilla.Firefox.ESR -e`
-
-**Ручками:** можно скачивать по прямой [постоянной](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt) ссылке последнюю версию. К примеру: https://download.mozilla.org/?product=firefox-esr-latest&os=win64&lang=en-US
+Можно скачать по прямой [постоянной](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt) ссылке последнюю версию. К примеру: https://download.mozilla.org/?product=firefox-esr-latest&os=win64&lang=en-US. Либо через [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко).
 
 **Портативно** (ну почти): сам браузер можно не устанавливать, а просто распаковать - назначить по-умолчанию и авто обновление при этом, будут работать. При первом запуске используйте [ключ](https://wiki.mozilla.org/Firefox/CommandLineOptions#-P_.22profile_name.22) `-p` 
 чтобы указать свой путь к папке профиля.
