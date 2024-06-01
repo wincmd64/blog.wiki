@@ -73,7 +73,7 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 | O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |  |
 | Bluetooth Ver Finder | [1.4](https://www.sordum.org/10772/bluetooth-version-finder-v1-4/) | ✔ |
 | RIOT | [24.1](https://riot-optimizer.com/download/) | ✔ |
-| 1by1 | [2.09](https://mpesch3.de/1by1.html) | ✔ |
+| 1by1 `x32` | [2.09](https://mpesch3.de/1by1.html) | ✔ |
 | WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |
 | TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |
 
