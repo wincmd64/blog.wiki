@@ -117,6 +117,7 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 | type | action |
 | :---  | :--- |
 | folders | open in a new tab |
+| files | view in Lister |
 | empty space | directory hotlist |
 | .exe .bat .cmd .lnk | run as administrator |
 | .ps1 | PowerShell menu |
