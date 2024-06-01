@@ -16,15 +16,15 @@
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | Secure FTP | [3.05](https://www.ghisler.com/plugins.htm) |  | WFX |  |  |
 | CertView | [2.9.1](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
-| Code Viewer | [1.1](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
+| Code Viewer | [1.3](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
 | Imagine | [1.5.3](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
 | FlashPlayer | [1.2](https://totalcmd.net/plugring/TCFlashPlayer.html) |  |  | WLX |  |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | XML Review | [3.7.2](https://totalcmd.net/plugring/xmlreview1.0.html) |  |  | WLX |  |
-| PE Viewer | [3.0.13](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
-| TCSumatraPDF | [1.7](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
+| PE Viewer | [3.0.14](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
+| TCSumatraPDF | [1.10](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | Autorun (+ClockTC) | [2.2.10 β](https://totalcmd.net/plugring/autorun.html) |  |  |  | WDX |
@@ -54,7 +54,6 @@
 | LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | ✔ | Alt+L |  |
 | DBF Viewer Plus `x32` | [1.74](http://www.alexnolan.net/software/dbf.htm) | ✔ | Alt+F3 |  |
 | mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | ✔ | Alt+F3 |  |
-| SumatraPDF | [3.5.2](https://www.sumatrapdfreader.org/docs/Version-history) | ✔ |  | ✔ |
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
 | MPC-HC | [2.2](https://github.com/clsid2/mpc-hc/releases) | ✔ | Alt+F3 | ✔ |
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | ✔ | Alt+F3 | ✔ |
@@ -70,7 +69,7 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 | :---  | ---: | :---: |
 | NirCmd | [2.86](https://www.nirsoft.net/utils/nircmd.html) | ✔ |
 | Speedtest CLI | [1.2](https://www.speedtest.net/apps/cli) | ✔ |
-| HTTP Downloader | [1.0.5.5](https://erickutcher.github.io/#HTTP_Downloader) | ✔ |
+| HTTP Downloader | [1.0.5.8](https://erickutcher.github.io/#HTTP_Downloader) | ✔ |
 | Geek Uninstaller | [1.5.2](https://geekuninstaller.com/download) |  |
 | O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |  |
 | Bluetooth Ver Finder | [1.4](https://www.sordum.org/10772/bluetooth-version-finder-v1-4/) | ✔ |
