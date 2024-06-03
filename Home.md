@@ -2,7 +2,6 @@
 
 Браузеры
 - [Топ полезных расширений для браузеров](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров)
-- [Готовим Google Chrome](https://github.com/wincmd64/blog/wiki/Готовим-Google-Chrome)
 - [Готовим Firefox](https://github.com/wincmd64/blog/wiki/Готовим-Firefox)
 
 Кибербезопасность
