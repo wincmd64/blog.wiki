@@ -1,4 +1,7 @@
-#### 💾 Pre-configured [Total Commander](https://github.com/wincmd64/blog/wiki/TotalCmd)
+
+Мои сборки
+- 💾 Pre-configured [Total Commander](https://github.com/wincmd64/blog/wiki/TotalCmd)
+- [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro)
 
 Браузеры
 - [Топ полезных расширений для браузеров](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров)
