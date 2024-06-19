@@ -1,6 +1,6 @@
 
 Мои сборки
-- 💾 Pre-configured [Total Commander](https://github.com/wincmd64/blog/wiki/TotalCmd)
+- [Total Commander](https://github.com/wincmd64/blog/wiki/TotalCmd)
 - [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro)
 
 Браузеры
