@@ -4,7 +4,7 @@
 
 💾 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA) ⚠⚠⚠ beta version
 
-_Installation_: unpack and run `INSTALL.bat` (as Admin)
+> Installation: unpack and run `INSTALL.bat` (as Admin)
 
 ### Contents
 
