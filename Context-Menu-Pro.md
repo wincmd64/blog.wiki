@@ -14,6 +14,6 @@ _Installation_: unpack and run `RUN_ME.bat`
 | mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | .mp3 .aac | |
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | .264 | |
 | HxD | [2.5](https://mh-nexus.de/en/hxd/) | .* | ✔ |
-| WinRAR | [7.01](https://www.rarlab.com/download.htm) | .rar .exe | |
+| WinRAR | [7.01](https://www.rarlab.com/download.htm) | .rar .exe | ✔ |
 | DBF Viewer Plus `x32` | [1.74](http://www.alexnolan.net/software/dbf.htm) | .dbf | |
 | TBWinPE `x32` | [1.38](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | .wim | |
