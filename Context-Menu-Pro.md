@@ -4,7 +4,7 @@
 
 💾 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
-_Installation_: unpack and run `RUN_ME.bat`
+_Installation_: unpack and run `INSTALL.bat` (as Admin)
 
 ### Contents
 
