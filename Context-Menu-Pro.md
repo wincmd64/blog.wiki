@@ -2,7 +2,7 @@
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-💾 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
+💾 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA) ⚠⚠⚠ beta version
 
 _Installation_: unpack and run `INSTALL.bat` (as Admin)
 
