@@ -2,7 +2,9 @@
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-💾 DOWNLOAD (work in progress...)
+💾 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
+
+_Installation_: unpack and run `RUN_ME.bat`
 
 ### Contents
 
