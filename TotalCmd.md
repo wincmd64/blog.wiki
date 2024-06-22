@@ -78,6 +78,7 @@
 | Ctrl+H | Turn hidden/system files on and off |
 | Ctrl+Shift+~ | Open command prompt window with administrator rights |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
+| (Ctrl+)Alt+V | Check a files status on VirusTotal |
 
 ❕ default behavior was changed
 
