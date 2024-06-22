@@ -8,7 +8,7 @@
 
 ### Contents
 
-| name | version | .ext | shift |
+| name | version | .ext | shift * |
 | :--- | ---: | :---: | :---: |
 | Delete empty folders | cmd | [dirs] | ✔ |
 | 1by1 `x32` | [2.09](https://mpesch3.de/1by1.html) | [dirs] | |
@@ -18,3 +18,5 @@
 | WinRAR | [7.01](https://www.rarlab.com/download.htm) | .rar .exe | ✔ |
 | DBF Viewer Plus `x32` | [1.74](http://www.alexnolan.net/software/dbf.htm) | .dbf | |
 | TBWinPE `x32` | [1.38](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | .wim | |
+
+** _to see these items you need to open the menu while holding the `Shift` key_
