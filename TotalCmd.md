@@ -5,8 +5,8 @@
 💾 [DOWNLOAD](https://mega.nz/folder/wVUwVIgR#rwtOcgpqH9IWEINOXPWvjA)
 
 ### Contents
-<details>
-  <summary>Plugins</summary>
+
+#### Plugins
   
 | name | version | packer| FS | lister | content |
 | :--- | ---: | :---: | :---: | :---: | :---: |
@@ -37,47 +37,19 @@
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
 | xPDFSearch | [1.42](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
 
-</details>
+#### Utils
 
-<details>
-  <summary>Utils</summary>
-
-| name | version | portable | hotkey | TCAS |
-| :---  | ---: | :---: | ---: | :---: |
-| TCASwitcher | [1.1.6](https://bursoft-portable.blogspot.com/p/tcaswitcher.html) | ✔ |  | 🟢 |
-| 7-Zip | [24.07](https://www.7-zip.org/) |  | Alt+F3 |  |
-| WinRAR | [7.01](https://www.rarlab.com/download.htm) | ✔ | Alt+F3 |  |
-| Notepad++ | [8.6.5](https://notepad-plus-plus.org/news/) | ✔ | F4 | ✔ |
-| HxD | [2.5](https://mh-nexus.de/en/hxd/) | ✔ | (in Lister) F4 |  |
-| WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) | ✔ | Alt+C |  |
-| SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |  | (Ctrl+)Alt+V |  |
-| LockHunter | [3.4](https://blog.crystalrich.com/category/lockhunter/) | ✔ | Alt+L |  |
-| DBF Viewer Plus `x32` | [1.74](http://www.alexnolan.net/software/dbf.htm) | ✔ | Alt+F3 |  |
-| mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | ✔ | Alt+F3 |  |
-| IrfanView | [4.67](https://www.irfanview.com/main_history.htm) | ✔ | Alt+F3 | ✔ |
-| MPC-HC | [2.2](https://github.com/clsid2/mpc-hc/releases) | ✔ | Alt+F3 | ✔ |
-| .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | ✔ | Alt+F3 | ✔ |
-| KeePass | [2.56](https://keepass.info/) | ✔ | Alt+F3 | ✔ |
-
-> Using internal associations switcher.
->
-> 🟢 Green button on a toolbar means that internal associations is ON (by default).
-In this case, the utils that are mentioned above overlap Windows associations. If you click on that button it become 🔴 red and TotalCmd will use OS associations.
-
-| name | version | portable |
-| :---  | ---: | :---: |
-| NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | ✔ |
-| Speedtest CLI | [1.2](https://www.speedtest.net/apps/cli) | ✔ |
-| HTTP Downloader | [1.0.6](https://erickutcher.github.io/#HTTP_Downloader) | ✔ |
-| Geek Uninstaller | [1.5.2](https://geekuninstaller.com/download) |  |
-| O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |  |
-| Bluetooth Ver Finder | [1.4](https://www.sordum.org/10772/bluetooth-version-finder-v1-4/) | ✔ |
-| RIOT | [24.1](https://riot-optimizer.com/download/) | ✔ |
-| 1by1 `x32` | [2.09](https://mpesch3.de/1by1.html) | ✔ |
-| WinCDEmu | [4.0](https://wincdemu.sysprogs.org/) | ✔ |
-| TBWinPE `x32` | [1.37](https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/) | ✔ |
-
-</details>
+| name | version |
+| :---  | ---: |
+| 7-Zip | [24.07](https://www.7-zip.org/) |
+| Rar CLI| [7.01](https://www.rarlab.com/download.htm) |
+| WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) |
+| SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |
+| IrfanView | [4.67](https://www.irfanview.com/main_history.htm) |
+| MPC-HC | [2.2](https://github.com/clsid2/mpc-hc/releases) |
+| NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) |
+| HTTP Downloader | [1.0.6](https://erickutcher.github.io/#HTTP_Downloader) |
+| O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |
 
 #### Config
 
@@ -127,14 +99,6 @@ In this case, the utils that are mentioned above overlap Windows associations. I
 </details>
 
 ### FAQ
-
-<details>
-  <summary>How can I backup my data before installing new version?</summary>
-
-It's not recommended to install new versions over the old one. But you can transfer your data manually.
-To do this, run `MakeBackup.bat` it TotalCmd root folder.
-
-</details>
 
 <details>
   <summary>Title says "NOT REGISTERED" ?</summary>
