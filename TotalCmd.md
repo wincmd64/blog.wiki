@@ -60,8 +60,8 @@
 | :---  | :--- |
 | Esc ❕ | Reread source window |
 | F2 ❕ | Rename files in the same directory |
-| F9 ❕ | Unpack files to subdir |
-| F10 ❕ | Unpack files to current dir |
+| F9 ❕ | Unpack files to current dir |
+| F10 ❕ | Unpack files to subdir |
 | F11  | Copy filenames to clipboard |
 | F12 | Copy names with full path |
 | Shift+F2 ❕ | Compare dirs, also mark subdirs not present in other dir |
@@ -93,8 +93,6 @@
 | empty space | directory hotlist |
 | .exe .bat .cmd .lnk | run as administrator |
 | .ps1 | PowerShell menu |
-| .iso .img ... | WinCDEmu menu |
-| .wim | TBWinPE menu |
 
 </details>
 
