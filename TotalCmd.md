@@ -111,7 +111,7 @@ Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 <details>
   <summary>How can I setup my editor on F4?</summary>
 
-Open `Configuration` > `Options` > `Edit/View`.
+Edit file `.\usercmd.ini` parameter `[em_EditSel]`.
 
 </details>
 
