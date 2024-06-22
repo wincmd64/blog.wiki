@@ -110,6 +110,13 @@ Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 </details>
 
 <details>
+  <summary>How can I setup my editor on F4?</summary>
+
+Open `Configuration` > `Options` > `Edit/View`.
+
+</details>
+
+<details>
   <summary>Windows Defender detects "virus" when downloading installer</summary>
 
 Wacatac.B!ml is a false positive. There are no viruses, pack is completely safe to use.
