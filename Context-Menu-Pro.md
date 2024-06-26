@@ -12,7 +12,7 @@
 | :--- | :---: | ---: | :---: |
 | Delete empty folders | cmd | [dirs] | ✔ |
 | Add folder to PATH | cmd | [dirs] | ✔ |
-| Add to Task Scheduler | cmd | .exe .cmd .bat | ✔ |
+| Add to Task Scheduler | cmd | .exe .cmd .bat .ps1 | ✔ |
 | 1by1 `x32` | [2.09](https://mpesch3.de/1by1.html) | [dirs] | |
 | mp3DirectCut `x32` | [2.36](https://mpesch3.de/) | .mp3 .aac | |
 | .264 Player `x32` | [2.0](https://camhi.pro/camhi-pro-for-pc/) | .264 | |
