@@ -27,10 +27,3 @@ user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 @import url(compact_extensions_panel.css);
 @import url(iconized_main_menu.css);
 ```
-
-## Расширения
-Кроме [общего списка](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров), так же будет полезны:
-
-[Link Properties Plus WE](https://addons.mozilla.org/firefox/addon/link-properties-plus/). В перовую очередь, чтобы иметь возможность узнать дату файла на сервере.
-
-[Translate Web Pages](https://addons.mozilla.org/firefox/addon/traduzir-paginas-web/). Онлайн-переводчик.
