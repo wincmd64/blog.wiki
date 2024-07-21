@@ -4,7 +4,7 @@ work in progress...
 
 В этой заметки я расскажу про свой метод настройки Терминала для комфортной работы.
 
-## Windows Terminal
+## Установка и настройка
 Терминал уже установлен по-умолчанию в Windows 11, а для "десятки" быстро установить его поможет [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко):
 
 `winget install Microsoft.WindowsTerminal`
@@ -26,3 +26,27 @@ work in progress...
 ```
 
 Более детально можно настроить и через файл `settings.json` (Ctrl+Shift+,). К примеру, чтобы задать цвета вкладок по-умолчанию ищем в файле раздел `"profiles"` и далее `"list"`. Для powershell я добавил `"tabColor": "#4682B4"`, а для CMD `"tabColor": "#A9A9A9"`.
+
+## Clink
+Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит. Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd` с таким содержанием:
+```
+DOSKEY 2ip=curl 2ip.ua
+DOSKEY pg=ping google.com -t
+DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
+DOSKEY ws=winget search $*
+DOSKEY wi=winget install $*
+DOSKEY ie=start "" mshta.exe vbscript:Execute("CreateObject(""""InternetExplorer.Application"""").Visible=true:Window.Close")
+```
+
+Думаю, большинство макросов в особом пояснении не нуждаются. Для макроса `tc` (передача текущего пути в новую вкладку TotalCmd) понятно, что `TOTALCMD64.EXE` должен находиться в `%PATH%` (про это поговорим далее). Кто не хочет прыгать между консолью и GUI можно передавать через [FAR](https://github.com/FarGroup/FarManager): `far .`
+
+## PowerShell
+
+Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Открываем его `notepad $PROFILE` (файл `PowerShell_profile.ps1`) и добавляем строку:
+
+`Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete`
+
+Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить (от админа): `Если Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
+
+## %PATH%
+
