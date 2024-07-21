@@ -49,7 +49,7 @@ cls
 
 ## %PATH%
 
-Чтобы посмотреть все пользовательские переменные в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через соотв. пункт в моем [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro).
+Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через соотв. пункт в моем [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro).
 
 Кроме TotalCmd и FAR там могут пригодится различные утилиты вроде [NirCmd](https://www.nirsoft.net/utils/nircmd.html) или [PsExec](https://learn.microsoft.com/sysinternals/downloads/psexec). А вот консольные утилиты установленные с помощью winget попадают в `%PATH%` автоматически. Парочка хороших примеров:
 
