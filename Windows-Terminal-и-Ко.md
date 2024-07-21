@@ -36,6 +36,7 @@ DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
 DOSKEY ws=winget search $*
 DOSKEY wi=winget install $*
 DOSKEY ie=start "" mshta.exe vbscript:Execute("CreateObject(""""InternetExplorer.Application"""").Visible=true:Window.Close")
+cls
 ```
 
 Думаю, большинство макросов в особом пояснении не нуждаются. Для макроса `tc` (передача текущего пути в новую вкладку TotalCmd) понятно, что `TOTALCMD64.EXE` должен находиться в `%PATH%` (про это поговорим далее). Кто не хочет прыгать между консолью и GUI можно передавать через [FAR](https://github.com/FarGroup/FarManager): `far .`
