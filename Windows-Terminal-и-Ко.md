@@ -43,11 +43,18 @@ cls
 
 ## PowerShell
 
-Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Открываем его `notepad $PROFILE` (файл `PowerShell_profile.ps1`) и добавляем строку:
+Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Далее, командой `notepad $PROFILE` открываем файл `PowerShell_profile.ps1` и добавляем строку:
 
 `Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete`
 
-Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить (от админа): `Если Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
+Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить (от админа): `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
 
 ## %PATH%
 
+Чтобы посмотреть все пользовательские переменные в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через соотв. пункт в моем [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro).
+
+Кроме TotalCmd и FAR там могут пригодится различные утилиты вроде [NirCmd](https://www.nirsoft.net/utils/nircmd.html) или [PsExec](https://learn.microsoft.com/sysinternals/downloads/psexec). Консольные утилиты установленные с помощью winget добавляются в `%PATH%` автоматически. Парочка хороших примеров:
+
+`winget install gerardog.gsudo` - то самое **sudo** для Windows.
+
+`winget install Ookla.Speedtest.CLI` - просто пишем **speedtest** в консоли и узнаем скорость нашего Интернет соединения.
