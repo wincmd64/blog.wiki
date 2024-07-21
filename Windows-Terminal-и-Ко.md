@@ -55,4 +55,4 @@ cls
 
 `winget install gerardog.gsudo` - то самое **sudo** для Windows.
 
-`winget install Ookla.Speedtest.CLI` - просто пишем **speedtest** в консоли и узнаем скорость нашего Интернет соединения.
+`winget install Ookla.Speedtest.CLI` - пишем **speedtest** в консоли и узнаем скорость нашего Интернет соединения.
