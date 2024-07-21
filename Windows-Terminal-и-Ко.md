@@ -3,7 +3,7 @@
 ![wt](https://github.com/user-attachments/assets/e8b82b0e-ac75-4a0a-9554-d73d4110bb33)
 
 ## Установка и настройка
-Терминал уже установлен по-умолчанию в Windows 11, а для "десятки" быстро установить его поможет [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко):
+Терминал уже установлен по-умолчанию в Windows 11, а для "десятки" добавим с помощью [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко):
 
 `winget install Microsoft.WindowsTerminal`
 
