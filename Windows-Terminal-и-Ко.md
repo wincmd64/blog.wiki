@@ -55,6 +55,6 @@ cls
 
 `winget install gerardog.gsudo` - то самое **sudo** для Windows.
 
-`winget install fastfetch` - инфо о системе. Гибок в кастомизации.
+`winget install fastfetch` - вывод системной информации. Гибок в кастомизации.
 
 `winget install Ookla.Speedtest.CLI` - пишем **speedtest** в консоли и узнаем скорость нашего Интернет соединения.
