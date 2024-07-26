@@ -38,7 +38,7 @@ DOSKEY pg=ping google.com -t
 DOSKEY ie=start "" mshta.exe vbscript:Execute("CreateObject(""""InternetExplorer.Application"""").Visible=true:Window.Close")
 :: ext
 DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
-DOSKEY ff=fastfetch
+DOSKEY ff=fastfetch $*
 cls
 ```
 
