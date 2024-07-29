@@ -58,7 +58,51 @@ DOSKEY ff=fastfetch $*
 
 ## Fastfetch
 
-`winget install fastfetch` - вывод системной информации. Гибок в кастомизации.
+Утилита [Fastfetch](https://github.com/fastfetch-cli/fastfetch) позволяет получить основную системную информацию прямо из консоли. Устанавливается командой `winget install fastfetch`. Одна из сильных сторон - гибкая кастомизация. К примеру, командой `fastfetch -c all.jsonc` можно посмотреть все [поддерживаемые модули](https://github.com/fastfetch-cli/fastfetch/wiki/Support+Status#available-modules). А с помощью `fastfetch -s <module> --format json` вывести все варианты по конкретному модулю. Еще детальнее можно настроить и формат вывода: `fastfetch -h <module>-format`.
+
+Вооружившись этой информацией мы теперь можем настроить свой шаблон по-умолчанию. Генерируем конфиг командой `fastfetch --gen-config`. Далее, [правим](https://github.com/fastfetch-cli/fastfetch/wiki/Configuration) его под свои задачи. У меня получилось примерно так:
+<details>
+  <summary>config.jsonc</summary>
+
+```
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+        "source": "windows"
+  },
+  "modules": [
+  "os",
+  {
+    "type": "kernel",
+    "format": "{5}"
+  },
+  {
+    "type": "title",
+    "key": "PC, user",
+    "format": "{2}, {1}"
+  },
+  "uptime",
+  "break",
+  "Host",
+  {
+    "type": "Bios",
+    "key": "Bios",
+    "format": "{3}, {5}"
+  },
+  "CPU",
+  "GPU",
+  "PhysicalMemory",
+  "PhysicalDisk",
+  "break",
+  "LocalIp",
+  "PublicIp",
+  "dns"
+  ]
+}
+```
+</details>
+
+С помощью Fastfetch мы можем также смотреть х-ики ПК в локальной сети. К примеру, расшарив папку `%localappdata%\Microsoft\WinGet\Packages\` с `fastfetch.exe` и добавив `PsExec` делаем что то вроде: `psexec -s \\%HostName% \\path\to\fastfetch.exe`
 
 ## %PATH%
 
