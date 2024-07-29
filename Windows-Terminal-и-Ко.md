@@ -30,7 +30,7 @@
 <details>
   <summary>clink_start.cmd</summary>
 
-```
+```batch
 @echo off
 :: winget
 DOSKEY ws=winget search $*
@@ -64,7 +64,7 @@ DOSKEY ff=fastfetch $*
 <details>
   <summary>config.jsonc</summary>
 
-```
+```json
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
@@ -102,13 +102,17 @@ DOSKEY ff=fastfetch $*
 ```
 </details>
 
-С помощью Fastfetch мы можем также смотреть х-ики ПК в локальной сети. К примеру, расшарив папку `%localappdata%\Microsoft\WinGet\Packages\` с `fastfetch.exe` и добавив `PsExec` делаем что то вроде: `psexec -s \\%HostName% \\path\to\fastfetch.exe`
+С помощью Fastfetch мы можем также смотреть х-ки ПК в локальной сети. К примеру, расшарив папку `%localappdata%\Microsoft\WinGet\Packages\` с `fastfetch.exe` и добавив `PsExec` делаем что то вроде: `psexec -s \\%HostName% \\path\to\fastfetch.exe`
 
 ## %PATH%
 
-Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через соотв. пункт в моем [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro).
+Утилиты установленные с помощью `winget` попадают в `%PATH%` автоматически. Ну а как быть с упомянутыми выше `TotalCmd`, `FAR`, [PsExec](https://learn.microsoft.com/sysinternals/downloads/psexec) и прочими [NirCmd](https://www.nirsoft.net/utils/nircmd.html)? 
 
-Кроме TotalCmd и FAR там могут пригодится различные утилиты вроде [NirCmd](https://www.nirsoft.net/utils/nircmd.html) или [PsExec](https://learn.microsoft.com/sysinternals/downloads/psexec). А вот консольные утилиты установленные с помощью winget попадают в `%PATH%` автоматически. Парочка хороших примеров:
+Для этого нам нужно добавить путь к нужным `.exe` в спец. переменную. Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через соотв. пункт в моем [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro).
+
+## Хочу еще!
+
+Нет предела совершенству 😎 Вот еще парочка хороших утилит:
 
 `winget install gerardog.gsudo` - то самое **sudo** для Windows.
 
