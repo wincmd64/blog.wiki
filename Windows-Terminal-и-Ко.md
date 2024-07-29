@@ -27,6 +27,9 @@
 
 ### Clink
 Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит. Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого, создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd` к примеру с таким содержанием:
+<details>
+  <summary>clink_start.cmd</summary>
+
 ```
 @echo off
 :: winget
@@ -41,6 +44,7 @@ DOSKEY ie=start "" mshta.exe vbscript:Execute("CreateObject(""""InternetExplorer
 DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
 DOSKEY ff=fastfetch $*
 ```
+</details>
 
 Думаю, большинство макросов в особом пояснении не нуждаются. Для макроса `tc` (передача текущего пути в новую вкладку TotalCmd) понятно, что `TOTALCMD64.EXE` должен находиться в `%PATH%` (про это поговорим далее). Кто не хочет прыгать между консолью и GUI можно передавать через [FAR](https://github.com/FarGroup/FarManager): `far .`
 
