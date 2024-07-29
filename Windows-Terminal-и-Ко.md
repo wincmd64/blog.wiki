@@ -25,7 +25,7 @@
 
 Более детально можно настроить и через файл `settings.json` (Ctrl+Shift+,). К примеру, чтобы задать цвета вкладок по-умолчанию ищем в файле раздел `"profiles"` и далее `"list"`. Для powershell я добавил `"tabColor": "#4682B4"`, а для CMD `"tabColor": "#A9A9A9"`.
 
-## Clink
+### Clink
 Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит. Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого, создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd` к примеру с таким содержанием:
 ```
 @echo off
@@ -44,13 +44,17 @@ DOSKEY ff=fastfetch $*
 
 Думаю, большинство макросов в особом пояснении не нуждаются. Для макроса `tc` (передача текущего пути в новую вкладку TotalCmd) понятно, что `TOTALCMD64.EXE` должен находиться в `%PATH%` (про это поговорим далее). Кто не хочет прыгать между консолью и GUI можно передавать через [FAR](https://github.com/FarGroup/FarManager): `far .`
 
-## PowerShell
+### PowerShell
 
 Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Далее, командой `notepad $PROFILE` открываем файл `PowerShell_profile.ps1` и добавляем строку:
 
 `Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete`
 
 Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить (от админа): `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
+
+## Fastfetch
+
+`winget install fastfetch` - вывод системной информации. Гибок в кастомизации.
 
 ## %PATH%
 
@@ -59,7 +63,5 @@ DOSKEY ff=fastfetch $*
 Кроме TotalCmd и FAR там могут пригодится различные утилиты вроде [NirCmd](https://www.nirsoft.net/utils/nircmd.html) или [PsExec](https://learn.microsoft.com/sysinternals/downloads/psexec). А вот консольные утилиты установленные с помощью winget попадают в `%PATH%` автоматически. Парочка хороших примеров:
 
 `winget install gerardog.gsudo` - то самое **sudo** для Windows.
-
-`winget install fastfetch` - вывод системной информации. Гибок в кастомизации.
 
 `winget install Ookla.Speedtest.CLI` - пишем **speedtest** в консоли и узнаем скорость нашего Интернет соединения.
