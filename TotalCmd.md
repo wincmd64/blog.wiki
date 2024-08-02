@@ -41,6 +41,7 @@
 
 | name | version |
 | :---  | ---: |
+| AkelPad | [4.9.9 β](https://akelpad.sourceforge.net/ru/download.php) |
 | 7-Zip | [24.07](https://www.7-zip.org/) |
 | Rar CLI| [7.01](https://www.rarlab.com/download.htm) |
 | WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) |
@@ -69,7 +70,8 @@
 | Alt+P | Conf: Color |
 | Alt+UP | Edit path field above file list |
 | Alt+С | File comparison with WinMerge |
-| Alt+G | Ping Google public DNS |
+| Alt+E | Open current dir in Explorer |
+| Alt+T | Ping clipboard |
 | Alt+R | Restart TotalCmd |
 | Alt+~ | Open PowerShell with administrator rights |
 | Ctrl+~ | Open command prompt window |
