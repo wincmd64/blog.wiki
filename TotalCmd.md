@@ -18,7 +18,7 @@
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | Code Viewer | [1.6](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [1.5.3](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
+| Imagine | [1.5.5](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
 | FlashPlayer | [1.2](https://totalcmd.net/plugring/TCFlashPlayer.html) |  |  | WLX |  |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
