@@ -97,7 +97,7 @@
 | file window | .ps1 - PowerShell menu |  |
 | buttonbar | open User.bar |  |
 | buttonbar | load DEFAULT.bar | Shift |
-| Active path panel | cd Desktop |  |
+| active path panel | cd Desktop |  |
 
 </details>
 
@@ -113,9 +113,13 @@ Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 </details>
 
 <details>
-  <summary>How can I setup my editor on F4?</summary>
+  <summary>What user settings can I backup before upgrading?</summary>
 
-Edit file `.\usercmd.ini` parameter `[em_EditSel]`.
+```
+\Buttonbar\USER.BAR
+\Temp\wincmd_DirMenu.ini
+\wcx_ftp.ini
+```
 
 </details>
 
