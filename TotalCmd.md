@@ -46,10 +46,9 @@
 | WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) |
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) |
-| MPC-HC | [2.2](https://github.com/clsid2/mpc-hc/releases) |
+| MPC-HC | [2.3.3](https://github.com/clsid2/mpc-hc/releases) |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) |
-| HTTP Downloader | [1.0.6](https://erickutcher.github.io/#HTTP_Downloader) |
-| O&O AppBuster `x32` | [1.1.1341](https://www.oo-software.com/en/ooappbuster) |
+| HTTP Downloader | [1.0.62](https://erickutcher.github.io/#HTTP_Downloader) |
 
 #### Config
 
