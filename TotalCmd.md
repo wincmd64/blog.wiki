@@ -15,8 +15,8 @@
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | Secure FTP | [3.05](https://www.ghisler.com/plugins.htm) |  | WFX |  |  |
-| CertView | [2.9.1](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
-| Code Viewer | [1.5](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
+| CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
+| Code Viewer | [1.6](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
 | Imagine | [1.5.3](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
 | FlashPlayer | [1.2](https://totalcmd.net/plugring/TCFlashPlayer.html) |  |  | WLX |  |
