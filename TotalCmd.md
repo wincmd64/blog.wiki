@@ -43,7 +43,7 @@
 | :---  | ---: |
 | 7-Zip | [24.07](https://www.7-zip.org/) |
 | Rar CLI| [7.01](https://www.rarlab.com/download.htm) |
-| WinMerge | [2.16.34](https://github.com/WinMerge/winmerge/releases/) |
+| WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) |
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) |
 | MPC-HC | [2.2](https://github.com/clsid2/mpc-hc/releases) |
