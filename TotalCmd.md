@@ -86,15 +86,18 @@
 </details>
 
 <details>
-  <summary>Actions for middle mouse button (wheel) in the file panel</summary>
+  <summary>Actions for middle mouse button (wheel)</summary>
 
-| type | action |
-| :---  | :--- |
-| folders | open in a new tab |
-| files | view in Lister |
-| empty space | directory hotlist |
-| .exe .bat .cmd .lnk | run as administrator |
-| .ps1 | PowerShell menu |
+| control | action | modifier |
+| :---  | :--- | :--- |
+| file window | folders - open in a new tab |  |
+| file window | files - view in Lister |  |
+| file window | empty space - directory hotlist |  |
+| file window | .exe .bat .cmd .lnk - run as admin |  |
+| file window | .ps1 - PowerShell menu |  |
+| buttonbar | open User.bar |  |
+| buttonbar | load DEFAULT.bar | Shift |
+| Active path panel | cd Desktop |  |
 
 </details>
 
