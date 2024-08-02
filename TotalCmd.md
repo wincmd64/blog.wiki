@@ -27,7 +27,7 @@
 | TCSumatraPDF | [1.11](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
-| Autorun (+ClockTC) | [2.2.10 β](https://totalcmd.net/plugring/autorun.html) |  |  |  | WDX |
+| Autorun | [2.2.12 β](https://totalcmd.net/plugring/autorun.html) |  |  |  | WDX |
 | ImageMetaData | [2.4](https://totalcmd.net/plugring/iptcwdx.html) |  |  |  | WDX |
 | TCMediaInfo | [1.0.7](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
