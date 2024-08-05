@@ -113,7 +113,7 @@ Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 </details>
 
 <details>
-  <summary>What user settings can I backup before upgrading?</summary>
+  <summary>What user settings can I backup before updating?</summary>
 
 ```
 \Buttonbar\USER.BAR
