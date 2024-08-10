@@ -71,28 +71,25 @@ DOSKEY ff=fastfetch $*
         "source": "windows"
   },
   "modules": [
+  "title",
+  "break",
   "os",
   {
     "type": "kernel",
     "format": "{5}"
   },
-  {
-    "type": "title",
-    "key": "PC, user",
-    "format": "{2}, {1}"
-  },
   "uptime",
   "break",
-  "Host",
   {
-    "type": "Bios",
-    "key": "Bios",
-    "format": "{3}, {5}"
+    "type": "bios",
+    "key": "PC",
+    "format": "{vendor}, {type}"
   },
   "CPU",
   "GPU",
   "PhysicalMemory",
   "PhysicalDisk",
+  "BluetoothRadio",
   "break",
   "LocalIp",
   "PublicIp",
