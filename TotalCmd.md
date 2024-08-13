@@ -128,4 +128,6 @@ Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 
 Wacatac.B!ml is a false positive. There are no viruses, pack is completely safe to use.
 
+[virustotal report](https://www.virustotal.com/gui/file/9fffc0910e317f738098bb8bf8d47b456bc2888f6f4a183d485dc7a81c3b1ff3/detection)
+
 </details>
