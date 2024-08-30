@@ -61,9 +61,15 @@ DOSKEY ff=fastfetch $*
 
 Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить (от админа): `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
 
-## Fastfetch
+## CLI из WinGet
+Теперь, давайте посмотрим, что еще полезного можно добавить из winget.
 
-Утилита [Fastfetch](https://github.com/fastfetch-cli/fastfetch) позволяет получить основную системную информацию прямо из консоли. Устанавливается командой `winget install fastfetch`. Одна из сильных сторон - гибкая кастомизация. К примеру, командой `fastfetch -c all.jsonc` можно посмотреть все [поддерживаемые модули](https://github.com/fastfetch-cli/fastfetch/wiki/Support+Status#available-modules). А с помощью `fastfetch -s <module> --format json` вывести все варианты по конкретному модулю. Еще детальнее можно настроить и формат вывода: `fastfetch -h <module>-format`.
+`winget install gerardog.gsudo` - то самое **sudo** для Windows.
+
+`winget install Ookla.Speedtest.CLI` - пишем **speedtest** в консоли и узнаем скорость нашего Интернет соединения.
+
+### Fastfetch
+`winget install fastfetch` - утилита [Fastfetch](https://github.com/fastfetch-cli/fastfetch) позволяет получить основную системную информацию прямо из консоли. Одна из сильных сторон - гибкая кастомизация. К примеру, командой `fastfetch -c all.jsonc` можно посмотреть все [поддерживаемые модули](https://github.com/fastfetch-cli/fastfetch/wiki/Support+Status#available-modules). А с помощью `fastfetch -s <module> --format json` вывести все варианты по конкретному модулю. Еще детальнее можно настроить и формат вывода: `fastfetch -h <module>-format`.
 
 Вооружившись этой информацией мы теперь можем настроить свой шаблон по-умолчанию. Генерируем конфиг командой `fastfetch --gen-config`. Далее, [правим](https://github.com/fastfetch-cli/fastfetch/wiki/Configuration) его под свои задачи. У меня получилось примерно так:
 <details>
@@ -111,11 +117,3 @@ DOSKEY ff=fastfetch $*
 Утилиты установленные с помощью `winget` попадают в `%PATH%` автоматически. Ну а как быть с упомянутыми выше `TotalCmd`, `FAR`, [PsExec](https://learn.microsoft.com/sysinternals/downloads/psexec) и прочими [NirCmd](https://www.nirsoft.net/utils/nircmd.html)? 
 
 Для этого нам нужно добавить путь(и) к `.exe` в спец. переменную. Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через `pathman` (из [Win2003 resource Kit](https://ss64.com/links/windows.html#kits)).
-
-## Хочу еще!
-
-Нет предела совершенству 😎 Вот еще парочка хороших утилит:
-
-`winget install gerardog.gsudo` - то самое **sudo** для Windows.
-
-`winget install Ookla.Speedtest.CLI` - пишем **speedtest** в консоли и узнаем скорость нашего Интернет соединения.
