@@ -114,6 +114,4 @@ DOSKEY ff=fastfetch $*
 
 ## %PATH%
 
-Утилиты установленные с помощью `winget` попадают в `%PATH%` автоматически. Ну а как быть с упомянутыми выше `TotalCmd`, `FAR`, [PsExec](https://learn.microsoft.com/sysinternals/downloads/psexec) и прочими [NirCmd](https://www.nirsoft.net/utils/nircmd.html)? 
-
-Для этого нам нужно добавить путь(и) к `.exe` в спец. переменную. Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через `pathman` (из [Win2003 resource Kit](https://ss64.com/links/windows.html#kits)).
+Утилиты установленные с помощью `winget` попадают в `%PATH%` автоматически. Ну а как быть с программами которых нет в репозитории (либо если целесообразнее держать часть в портативном / установленном виде)? Для этого нам нужно добавить путь(и) к `.exe` в спец. переменную. Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через `pathman` (из [Win2003 resource Kit](https://ss64.com/links/windows.html#kits)).
