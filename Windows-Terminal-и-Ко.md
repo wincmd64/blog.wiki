@@ -28,7 +28,7 @@
 Более детально можно настроить и через файл `settings.json` (Ctrl+Shift+,). К примеру, чтобы задать цвета вкладок по-умолчанию ищем в файле раздел `"profiles"` и далее `"list"`. Для powershell я добавил `"tabColor": "#4682B4"`, а для CMD `"tabColor": "#A9A9A9"`.
 
 ### Clink
-Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит. Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого, создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd` к примеру с таким содержанием:
+Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит. Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого, создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd`. У меня он выглядит так:
 <details>
   <summary>clink_start.cmd</summary>
 
@@ -42,6 +42,9 @@ DOSKEY wu=winget update $*
 DOSKEY 2ip=curl 2ip.ua
 DOSKEY pg=ping google.com -t
 DOSKEY ie=start "" mshta.exe vbscript:Execute("CreateObject(""""InternetExplorer.Application"""").Visible=true:Window.Close")
+:: add\show %path% -- https://ss64.com/links/windows.html#kits
+DOSKEY pa=pathman /au "%cd%"
+DOSKEY ps=For %%G in ("%path:;=" "%") do @echo:%%~G
 :: ext
 DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
 DOSKEY ff=fastfetch $*
@@ -107,7 +110,7 @@ DOSKEY ff=fastfetch $*
 
 Утилиты установленные с помощью `winget` попадают в `%PATH%` автоматически. Ну а как быть с упомянутыми выше `TotalCmd`, `FAR`, [PsExec](https://learn.microsoft.com/sysinternals/downloads/psexec) и прочими [NirCmd](https://www.nirsoft.net/utils/nircmd.html)? 
 
-Для этого нам нужно добавить путь к нужным `.exe` в спец. переменную. Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через соотв. пункт в моем [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro).
+Для этого нам нужно добавить путь(и) к `.exe` в спец. переменную. Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через `pathman` (из [Win2003 resource Kit](https://ss64.com/links/windows.html#kits)).
 
 ## Хочу еще!
 
