@@ -42,12 +42,16 @@ DOSKEY wu=winget update $*
 DOSKEY 2ip=curl 2ip.ua
 DOSKEY pg=ping google.com -t
 DOSKEY ie=start "" mshta.exe vbscript:Execute("CreateObject(""""InternetExplorer.Application"""").Visible=true:Window.Close")
-:: add\show %path% -- https://ss64.com/links/windows.html#kits
-DOSKEY pa=pathman /au "%cd%"
 DOSKEY ps=For %%G in ("%path:;=" "%") do @echo:%%~G
-:: ext
+:: === EXT ===
+:: add %path% -- https://ss64.com/links/windows.html#kits
+DOSKEY pa=pathman /au "%cd%"
+:: https://github.com/wincmd64/blog/wiki/TotalCmd
 DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
+:: winget install fastfetch
 DOSKEY ff=fastfetch $*
+:: https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/
+DOSKEY boot=TBWinPE.exe /bootwim boot.wim
 ```
 </details>
 
