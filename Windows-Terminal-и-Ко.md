@@ -28,7 +28,7 @@
 Более детально можно настроить и через файл `settings.json` (Ctrl+Shift+,). К примеру, чтобы задать цвета вкладок по-умолчанию ищем в файле раздел `"profiles"` и далее `"list"`. Для powershell я добавил `"tabColor": "#4682B4"`, а для CMD `"tabColor": "#A9A9A9"`.
 
 ### Clink
-Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит. Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого, создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd`. У меня он выглядит так:
+Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит (можно заодно и [Flex prompt](https://github.com/chrisant996/clink-flex-prompt) подкинуть). Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого, создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd`. У меня он выглядит так:
 <details>
   <summary>clink_start.cmd</summary>
 
@@ -45,11 +45,13 @@ DOSKEY ie=start "" mshta.exe vbscript:Execute("CreateObject(""""InternetExplorer
 DOSKEY ps=For %%G in ("%path:;=" "%") do @echo:%%~G
 :: === EXT ===
 :: add %path% -- https://ss64.com/links/windows.html#kits
-DOSKEY pa=pathman /au "%cd%"
+DOSKEY p+=pathman /au "%cd%"
 :: https://github.com/wincmd64/blog/wiki/TotalCmd
 DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
 :: winget install fastfetch
 DOSKEY ff=fastfetch $*
+:: https://github.com/chrisant996/dirx
+DOSKEY d=dirx -oge -A -Z --hyperlinks
 :: https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/
 DOSKEY boot=TBWinPE.exe /bootwim boot.wim
 ```
