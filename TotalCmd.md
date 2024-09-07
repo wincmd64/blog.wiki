@@ -124,10 +124,8 @@ Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 </details>
 
 <details>
-  <summary>Windows Defender detects "virus" when downloading installer</summary>
+  <summary>The icons are too small!</summary>
 
-Wacatac.B!ml is a false positive. There are no viruses, pack is completely safe to use.
-
-[virustotal report](https://www.virustotal.com/gui/file/9fffc0910e317f738098bb8bf8d47b456bc2888f6f4a183d485dc7a81c3b1ff3/detection)
+For a standard 15-inch laptop I sugest change `Icon size` value in `Configuration > Options > Icons` from `16x16` to `24x24`. Also change button bar appearence size from 24 to 32 and `small icons` value from 16 to 24.
 
 </details>
