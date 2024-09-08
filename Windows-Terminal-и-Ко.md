@@ -52,7 +52,7 @@ DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
 :: winget install fastfetch
 DOSKEY ff=fastfetch $*
 :: https://github.com/chrisant996/dirx
-DOSKEY d=dirx -oge -A -Z --hyperlinks
+DOSKEY d=dirx -oge -A -Z --icons=auto --hyperlinks
 :: https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/
 DOSKEY boot=TBWinPE.exe /bootwim boot.wim
 ```
