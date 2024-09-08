@@ -1,6 +1,6 @@
 В этой заметки я делюсь своим методом настройки Терминала для комфортной работы.
 
-![wt](https://github.com/user-attachments/assets/e8b82b0e-ac75-4a0a-9554-d73d4110bb33)
+![wt2](https://github.com/user-attachments/assets/0897e65c-2f46-4241-bfec-4072057fe291)
 
 ## Установка и настройка
 Терминал уже установлен по-умолчанию в Windows 11, а для "десятки" добавим с помощью [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко):
