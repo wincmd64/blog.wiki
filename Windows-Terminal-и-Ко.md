@@ -29,34 +29,7 @@
 Более детально можно настроить и через файл `settings.json` (Ctrl+Shift+,). К примеру, чтобы задать цвета вкладок по-умолчанию ищем в файле раздел `"profiles"` и далее `"list"`. Для powershell я добавил `"tabColor": "#4682B4"`, а для CMD `"tabColor": "#A9A9A9"`.
 
 ### Clink
-Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит (можно заодно и [Flex prompt](https://github.com/chrisant996/clink-flex-prompt) подкинуть). Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого, создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd`. У меня он выглядит так:
-<details>
-  <summary>clink_start.cmd</summary>
-
-```batch
-@echo off
-:: winget
-DOSKEY ws=winget search $*
-DOSKEY wi=winget install $*
-DOSKEY wu=winget update $*
-:: builtin 
-DOSKEY 2ip=curl 2ip.ua
-DOSKEY pg=ping google.com -t
-DOSKEY ie=start "" mshta.exe vbscript:Execute("CreateObject(""""InternetExplorer.Application"""").Visible=true:Window.Close")
-DOSKEY ps=For %%G in ("%path:;=" "%") do @echo:%%~G
-:: === EXT ===
-:: add %path% -- https://ss64.com/links/windows.html#kits
-DOSKEY p+=pathman /au "%cd%"
-:: https://github.com/wincmd64/blog/wiki/TotalCmd
-DOSKEY tc=TOTALCMD64.EXE /O /T "%cd%"
-:: winget install fastfetch
-DOSKEY ff=fastfetch $*
-:: https://github.com/chrisant996/dirx
-DOSKEY d=dirx -oge -A -Z --icons=auto --hyperlinks
-:: https://www.terabyteunlimited.com/ru/howto/tbwinpe_tutorial/
-DOSKEY boot=TBWinPE.exe /bootwim boot.wim
-```
-</details>
+Теперь расширим возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит (можно заодно и [Flex prompt](https://github.com/chrisant996/clink-flex-prompt) подкинуть). Также, я сразу подключаю свой файл с макросами для [doskey](https://ss64.com/nt/doskey.html). Для этого, создаем файл `%LOCALAPPDATA%\clink\clink_start.cmd`. У меня он выглядит так: [clink_start.cmd](https://gist.github.com/wincmd64/d3b1b4e9cb5d7cfcffceda3a1fe4b42b).
 
 Думаю, большинство макросов в особом пояснении не нуждаются. Для макроса `tc` (передача текущего пути в новую вкладку TotalCmd) понятно, что `TOTALCMD64.EXE` должен находиться в `%PATH%` (про это поговорим далее). Кто не хочет прыгать между консолью и GUI можно передавать через [FAR](https://github.com/FarGroup/FarManager): `far .`
 
