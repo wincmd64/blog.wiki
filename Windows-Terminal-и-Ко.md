@@ -37,10 +37,10 @@
 Думаю, большинство макросов в особом пояснении не нуждаются. Для макроса `tc` (передача текущего пути в новую вкладку TotalCmd) понятно, что `TOTALCMD64.EXE` должен находиться в `%PATH%` (про это поговорим далее). Кто не хочет прыгать между консолью и GUI можно передавать через [FAR](https://github.com/FarGroup/FarManager): `far .`
 
 ### PowerShell
-Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Далее, командой `notepad $PROFILE` открываем файл `PowerShell_profile.ps1` и добавляем строку:  
-`Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete`
+Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Далее, командой `notepad $PROFILE` открываем файл `PowerShell_profile.ps1` и добавляем строку: `Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete`
 
-Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить: `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
+Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить:  
+`Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
 
 ## CLI из WinGet
 Теперь, давайте посмотрим, что еще полезного можно добавить из winget.
