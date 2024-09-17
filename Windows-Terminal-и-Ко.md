@@ -3,8 +3,7 @@
 ![wt2](https://github.com/user-attachments/assets/0897e65c-2f46-4241-bfec-4072057fe291)
 
 ## Установка и настройка
-Терминал уже установлен по-умолчанию в Windows 11, а для "десятки" добавим с помощью [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко):
-
+Терминал уже установлен по-умолчанию в Windows 11, а для "десятки" добавим с помощью [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко):  
 `winget install Microsoft.WindowsTerminal`
 
 Далее, установим популярные шрифты [Nerd Fonts](https://www.nerdfonts.com): `winget install DEVCOM.JetBrainsMonoNerdFont`.
@@ -31,13 +30,14 @@
 Более детально можно настроить и через файл `settings.json` (Ctrl+Shift+,). К примеру, чтобы задать цвета вкладок по-умолчанию ищем в файле раздел `"profiles"` и далее `"list"`. Для powershell я добавил `"tabColor": "#4682B4"`, а для CMD `"tabColor": "#A9A9A9"`.
 
 ### CMD
-Начнем с подключения файла макросов [doskey](https://ss64.com/nt/doskey.html). У меня он выглядит примерно так: [doskey.cmd](https://gist.github.com/wincmd64/d3b1b4e9cb5d7cfcffceda3a1fe4b42b). Традиционно, это делается командой: `reg add "HKCU\Software\Microsoft\Command Processor" /v Autorun /d "doskey.cmd" /f`. Но можно поступить иначе, расширив возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит (можно заодно и [Flex prompt](https://github.com/chrisant996/clink-flex-prompt) подкинуть). В таком случае, правка реестра не требуется, а doskey-файл создадим в `%LOCALAPPDATA%\clink\clink_start.cmd`.
+Начнем с подключения файла макросов [doskey](https://ss64.com/nt/doskey.html). У меня он выглядит примерно так: [doskey.cmd](https://gist.github.com/wincmd64/d3b1b4e9cb5d7cfcffceda3a1fe4b42b). Традиционно, это делается командой:  
+`reg add "HKCU\Software\Microsoft\Command Processor" /v Autorun /d "doskey.cmd" /f`.  
+Но можно поступить иначе, расширив возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже добавит (можно заодно и [Flex prompt](https://github.com/chrisant996/clink-flex-prompt) подкинуть). В таком случае, правка реестра не требуется, а doskey-файл создадим в `%LOCALAPPDATA%\clink\clink_start.cmd`.
 
 Думаю, большинство макросов в особом пояснении не нуждаются. Для макроса `tc` (передача текущего пути в новую вкладку TotalCmd) понятно, что `TOTALCMD64.EXE` должен находиться в `%PATH%` (про это поговорим далее). Кто не хочет прыгать между консолью и GUI можно передавать через [FAR](https://github.com/FarGroup/FarManager): `far .`
 
 ### PowerShell
-Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Далее, командой `notepad $PROFILE` открываем файл `PowerShell_profile.ps1` и добавляем строку:
-
+Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Далее, командой `notepad $PROFILE` открываем файл `PowerShell_profile.ps1` и добавляем строку:  
 `Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete`
 
 Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить: `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
