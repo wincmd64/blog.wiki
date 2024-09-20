@@ -18,6 +18,7 @@ winget install Notepad++.Notepad++ clsid2.mpc-hc Microsoft.VCRedist.2015+.x64
 
 Ну а просто погулять по репозиторию и в наглядном виде поискать что-то полезное для себя поможет сайт [winstall.app](https://winstall.app)
 
+> [!NOTE]
 > Если команда `winget` не сработала, проверьте установлен ли [App Installer](https://apps.microsoft.com/detail/9nblggh4nns1).
 
 ## Сторонние менеджеры
