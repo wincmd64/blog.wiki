@@ -20,13 +20,9 @@
 ### Приложения
 Опять таки, приводить все подряд популярные приложения вроде мессенджеров и прочего, которые все и так знают и устанавливают с плей-маркета здесь нет смысла. Остановлюсь только на полезных и не столь популярных, по моему мнению.
 
-**SwiftKey** ([store](https://play.google.com/store/apps/details?id=com.touchtype.swiftkey)). Считайте личной прихотью, но я нахожу клавиатуру от Microsoft удобнее стандартной Gboard.
-
 **Cx Проводник** ([store](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer)). Отличный файловый менеджер. Наглядно отображает занятое пространство приложениями\файлами и помогает в очистке кэша.
 
 **Firefox** ([store](https://play.google.com/store/apps/details?id=org.mozilla.firefox)). В первую очередь, из-за возможности легко подключить `Дополнения` прямо в браузере в пару нажатий. К примеру, с `uBlock` и `Video background play` можно слушать youtube фоном без рекламы.
-
-**GetContact** ([4pda](https://4pda.to/forum/index.php?showtopic=891621&st=4060#entry120387000)). Я использую именно МОДом у которого "перекрыт кислород" ко многим разрешениям, а узнать кто звонил можно просто скопировав номер.
 
 **PictureThis** ([4pda](https://4pda.to/forum/index.php?showtopic=919618&st=320)). Забавное приложение, которое поможет быстро идентифицировать растение по фотке. Работает точнее чем Google Lens. Также есть варианты [Mushroom](https://4pda.to/forum/index.php?showtopic=1057859), [Bird](https://4pda.to/forum/index.php?showtopic=1059844), [Fish](https://4pda.to/forum/index.php?showtopic=1059818), [Coin](https://4pda.to/forum/index.php?showtopic=1060408) и [Rock](https://4pda.to/forum/index.php?showtopic=1060409).
 
