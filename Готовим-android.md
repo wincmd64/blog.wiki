@@ -23,10 +23,6 @@
 
 **PictureThis** ([4pda](https://4pda.to/forum/index.php?showtopic=919618&st=320)). Забавное приложение, которое поможет быстро идентифицировать растение по фотке. Работает точнее чем Google Lens. Также есть варианты [Mushroom](https://4pda.to/forum/index.php?showtopic=1057859), [Bird](https://4pda.to/forum/index.php?showtopic=1059844), [Fish](https://4pda.to/forum/index.php?showtopic=1059818), [Coin](https://4pda.to/forum/index.php?showtopic=1060408) и [Rock](https://4pda.to/forum/index.php?showtopic=1060409).
 
-**Smart Tools** ([4pda](https://4pda.to/forum/index.php?showtopic=209799&st=980)). Набор различных измерительных инструментов.
-
-**Tiny Scanner** ([4pda](https://4pda.to/forum/index.php?showtopic=625720&st=160)). Удобный сканнер с автоматическим распознаванием краев страниц.
-
 ## TV
 Для android-ТВ (или просто hdmi-стика) я использую не так много приложений, поэтому, приведу полный список.
 
