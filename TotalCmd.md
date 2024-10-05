@@ -95,7 +95,7 @@
 | buttonbar | open User.bar | wheel |  |
 | buttonbar | load DEFAULT.bar | wheel | shift |
 | active path panel | cd Desktop | wheel |  |
-| bottom panel (exit) | restart | RMB |  |
+| function key bar (exit) | restart TotalCmd | RMB |  |
 
 </details>
 
