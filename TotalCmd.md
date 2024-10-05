@@ -49,7 +49,7 @@
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) |
 | MPC-HC | [2.3.3](https://github.com/clsid2/mpc-hc/releases) |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) |
-| HTTP Downloader | [1.0.62](https://erickutcher.github.io/#HTTP_Downloader) |
+| HTTP Downloader | [1.0.65](https://github.com/erickutcher/httpdownloader/releases) |
 
 #### Config
 
