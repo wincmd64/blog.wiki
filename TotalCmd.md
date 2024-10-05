@@ -60,7 +60,7 @@
 
 | key | action |
 | :---  | :--- |
-| Esc | Clear cmd line or Reread source (Autorun) |
+| Esc | Clear cmd line or Reread source (Autorun plugin) |
 | F2 ❕ | Rename files in the same directory |
 | F9 ❕ | Unpack files to current dir |
 | F10 ❕ | Unpack files to subdir |
@@ -83,18 +83,19 @@
 </details>
 
 <details>
-  <summary>Actions for middle mouse button (wheel)</summary>
+  <summary>Actions with Autorun plugin</summary>
 
-| control | action | modifier |
-| :---  | :--- | :--- |
-| file window | folders - open in a new tab |  |
-| file window | files - view in Lister |  |
-| file window | empty space - directory hotlist |  |
-| file window | .exe .bat .cmd .lnk - run as admin |  |
-| file window | .ps1 - PowerShell menu |  |
-| buttonbar | open User.bar |  |
-| buttonbar | load DEFAULT.bar | Shift |
-| active path panel | cd Desktop |  |
+| control | action | key | modifier |
+| :---  | :--- | :--- | :--- |
+| file window | folders - open in a new tab | wheel |  |
+| file window | files - view in Lister | wheel |  |
+| file window | empty space - directory hotlist | wheel |  |
+| file window | .exe .bat .cmd .lnk - run as admin | wheel |  |
+| file window | .ps1 - PowerShell menu | wheel |  |
+| buttonbar | open User.bar | wheel |  |
+| buttonbar | load DEFAULT.bar | wheel | shift |
+| active path panel | cd Desktop | wheel |  |
+| bottom panel (exit) | restart | RMB |  |
 
 </details>
 
