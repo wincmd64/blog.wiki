@@ -17,6 +17,5 @@ Windows
 - [WinGet и Ко](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко)
 
 [Архив]
-- [Context Menu Pro](https://github.com/wincmd64/blog/wiki/Context-Menu-Pro)
 - [Покупаем ПК в 2023 году](https://github.com/wincmd64/blog/wiki/Покупаем-ПК-в-2023-году)
 - [Про Nintendo Switch](https://github.com/wincmd64/blog/wiki/Про-Nintendo-Switch)
