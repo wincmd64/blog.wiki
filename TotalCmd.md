@@ -23,11 +23,11 @@
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | XML Review | [3.7.3](https://totalcmd.net/plugring/xmlreview1.0.html) |  |  | WLX |  |
-| PE Viewer | [3.0.15](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
+| PE Viewer | [3.0.15.3](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.12](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
-| Autorun | [2.2.12 β](https://totalcmd.net/plugring/autorun.html) |  |  |  | WDX |
+| Autorun | [2.2.13 β](https://totalcmd.net/plugring/autorun.html) |  |  |  | WDX |
 | ImageMetaData | [2.4](https://totalcmd.net/plugring/iptcwdx.html) |  |  |  | WDX |
 | TCMediaInfo | [1.1](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
