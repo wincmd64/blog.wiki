@@ -42,12 +42,14 @@
 | name | version |
 | :---  | ---: |
 | AkelPad | [4.9.9 β](https://akelpad.sourceforge.net/ru/download.php) |
+| HxD | [2.5](https://mh-nexus.de/en/hxd) |
 | 7-Zip | [24.08](https://www.7-zip.org/) |
 | Rar CLI| [7.01](https://www.rarlab.com/download.htm) |
 | WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) |
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) |
 | MPC-HC | [2.3.5](https://github.com/clsid2/mpc-hc/releases) |
+| 1by1 | [2.10](https://mpesch3.de/1by1.html) |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) |
 | HTTP Downloader | [1.0.65](https://github.com/erickutcher/httpdownloader/releases) |
 
