@@ -60,7 +60,7 @@
 
 | key | action |
 | :---  | :--- |
-| Esc ❕ | Reread source window |
+| Esc | Clear cmd line or Reread source (Autorun) |
 | F2 ❕ | Rename files in the same directory |
 | F9 ❕ | Unpack files to current dir |
 | F10 ❕ | Unpack files to subdir |
@@ -70,16 +70,11 @@
 | Alt+1..4 | Switch to drive C: ... F: |
 | Alt+A | Change attributes |
 | Alt+P | Conf: Color |
-| Alt+UP | Edit path field above file list |
 | Alt+С | File comparison with WinMerge |
-| Alt+E | Open current dir in Explorer |
-| Alt+T | Ping clipboard |
-| Alt+R | Restart TotalCmd |
-| Alt+~ | Open PowerShell with administrator rights |
-| Ctrl+~ | Open command prompt window |
 | Ctrl+Num/ | Temporarily save selection |
 | Ctrl+H | Turn hidden/system files on and off |
-| Ctrl+Shift+~ | Open command prompt window with administrator rights |
+| Ctrl+~ | Open Terminal (cmd) |
+| Ctrl+Shift+~ | Open Terminal (PowerShell) |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 | (Ctrl+)Alt+V | Check a files status on VirusTotal |
 
@@ -111,17 +106,6 @@
 Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 
 А registered program VS unregistered have only ONE difference - a nag-screen at startup. Special plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
-
-</details>
-
-<details>
-  <summary>What user settings can I backup before updating?</summary>
-
-```
-\Buttonbar\USER.BAR
-\Temp\wincmd_DirMenu.ini
-\wcx_ftp.ini
-```
 
 </details>
 
