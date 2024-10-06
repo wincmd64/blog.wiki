@@ -66,39 +66,61 @@
   {
   "type": "version",
   "key": "fastfetch",
-  "keyColor": "green",
+  "keyColor": "red",
   "format": "{version}"
   },
   {
   "type": "title",
   "key": "Host",
-  "format": "{2}, {1}"
+  "format": "{2}, {1}",
+  "keyColor": "green"
   },
-  "os",
+  {
+    "type": "os",
+    "keyColor": "green"
+  },
   {
     "type": "kernel",
-    "format": "{5}"
+    "format": "{5}",
+    "keyColor": "green"
   },
-  "uptime",
-  "break",
+  {
+    "type": "uptime",
+    "keyColor": "green"
+  },
   {
     "type": "bios",
-    "key": "PC",
-    "format": "{vendor}, {type}"
+    "key": "BIOS",
+    "format": "{type}, {vendor}"
   },
   "TPM",
   "CPU",
   "GPU",
   "PhysicalMemory",
-  "PhysicalDisk",
-  "BluetoothRadio",
+  {
+    "type": "PhysicalDisk",
+    "temp": true
+  },
+  {
+    "type": "BluetoothRadio",
+    "keyColor": "cyan"
+  },
   {
     "type": "Display",
+    "keyColor": "cyan"
+  },
+  {
+    "type": "LocalIp",
     "keyColor": "yellow"
   },
-  "LocalIp",
-  "PublicIp",
-  "dns"
+  {
+    "type": "dns",
+    "keyColor": "yellow"
+  },
+  {
+    "type": "PublicIp",
+    "keyColor": "yellow"
+  }
   ]
 }
 ```
