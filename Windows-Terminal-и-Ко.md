@@ -63,8 +63,17 @@
         "source": "windows"
   },
   "modules": [
-  "title",
-  "break",
+  {
+  "type": "version",
+  "key": "fastfetch",
+  "keyColor": "green",
+  "format": "{version}"
+  },
+  {
+  "type": "title",
+  "key": "Host",
+  "format": "{2}, {1}"
+  },
   "os",
   {
     "type": "kernel",
@@ -77,12 +86,16 @@
     "key": "PC",
     "format": "{vendor}, {type}"
   },
+  "TPM",
   "CPU",
   "GPU",
   "PhysicalMemory",
   "PhysicalDisk",
   "BluetoothRadio",
-  "break",
+  {
+    "type": "Display",
+    "keyColor": "yellow"
+  },
   "LocalIp",
   "PublicIp",
   "dns"
