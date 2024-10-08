@@ -49,7 +49,7 @@
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |
 | IrfanView | [4.67](https://www.irfanview.com/main_history.htm) |
 | MPC-HC | [2.3.5](https://github.com/clsid2/mpc-hc/releases) |
-| 1by1 | [2.10](https://mpesch3.de/1by1.html) |
+| 1by1 `x32` | [2.10](https://mpesch3.de/1by1.html) |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) |
 | HTTP Downloader | [1.0.65](https://github.com/erickutcher/httpdownloader/releases) |
 
