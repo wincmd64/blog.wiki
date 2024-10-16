@@ -27,3 +27,6 @@ user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 @import url(compact_extensions_panel.css);
 @import url(iconized_main_menu.css);
 ```
+
+## Готовый вариант
+С моим вариантом настроек для Firefox ESR 128.x можно ознакомиться [здесь](https://github.com/wincmd64/blog/raw/refs/heads/main/firefox.zip). 
