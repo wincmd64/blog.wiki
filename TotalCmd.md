@@ -10,7 +10,7 @@
   
 | name | version | packer| FS | lister | content |
 | :--- | ---: | :---: | :---: | :---: | :---: |
-| Total7zip | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
+| Total7zip | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | ~~WCX~~ |  | WLX | WDX |
 | TCTorrent | [2.1.4](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
