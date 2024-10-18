@@ -1,4 +1,4 @@
-**Pre-configured Total Commander `x64` based on [11.03](https://www.ghisler.com/download.htm) version**. See [screenshot](https://ibb.co/PGggqpW).
+**Pre-configured Total Commander `x64` based on [11.50](https://www.ghisler.com/download.htm) version**. See [screenshot](https://ibb.co/PGggqpW).
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
@@ -18,7 +18,7 @@
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | Code Viewer | [1.6](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [1.5.5](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
+| Imagine | [1.6](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
 | FlashPlayer | [1.2](https://totalcmd.net/plugring/TCFlashPlayer.html) |  |  | WLX |  |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
@@ -27,7 +27,7 @@
 | TCSumatraPDF | [1.12](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
-| Autorun | [2.2.13 β](https://totalcmd.net/plugring/autorun.html) |  |  |  | WDX |
+| Autorun | [2.2.14.1 β](https://totalcmd.net/plugring/autorun.html) |  |  |  | WDX |
 | ImageMetaData | [2.4](https://totalcmd.net/plugring/iptcwdx.html) |  |  |  | WDX |
 | TCMediaInfo | [1.1](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
