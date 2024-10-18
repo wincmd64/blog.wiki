@@ -66,7 +66,7 @@
 | F10 ❕ | Unpack files to subdir |
 | F11  | Copy filenames to clipboard |
 | F12 | Copy names with full path |
-| Shift+F2 ❕ | Compare dirs, also mark subdirs not present in other dir |
+| Shift+F2 ❕ | Compare dirs with subdirs (param 2) |
 | Alt+1..4 | Switch to drive C: ... F: |
 | Alt+A | Change attributes |
 | Alt+P | Conf: Color |
@@ -94,7 +94,7 @@
 | file window | .ps1 - PowerShell menu | wheel |  |
 | buttonbar | open User.bar | wheel |  |
 | buttonbar | load DEFAULT.bar | wheel | shift |
-| active path panel | cd Desktop | wheel |  |
+| active path panel | cd Downloads | wheel |  |
 | function key bar (exit) | restart TotalCmd | RMB |  |
 
 </details>
