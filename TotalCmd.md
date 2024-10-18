@@ -43,7 +43,6 @@
 | :---  | ---: |
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) |
 | HxD | [2.5](https://mh-nexus.de/en/hxd) |
-| 7-Zip | [24.08](https://www.7-zip.org/) |
 | Rar CLI| [7.01](https://www.rarlab.com/download.htm) |
 | WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) |
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |
