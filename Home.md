@@ -1,9 +1,6 @@
 
 Мои сборки
 - [Total Commander](https://github.com/wincmd64/blog/wiki/TotalCmd)
-
-Браузеры
-- [Топ полезных расширений для браузеров](https://github.com/wincmd64/blog/wiki/Топ-полезных-расширений-для-браузеров)
 - [Готовим Firefox](https://github.com/wincmd64/blog/wiki/Готовим-Firefox)
 
 Кибербезопасность
