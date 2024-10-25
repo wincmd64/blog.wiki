@@ -1,7 +1,7 @@
 Популярный бесплатный (для персонального использования) чешский антивирус. [Шустрый](https://www.av-comparatives.org/tests/performance-test-april-2024/) и [эффективный](https://www.av-comparatives.org/latest-tests/). После установки, в ОЗУ займет 8 процессов на ~300 мб. Со временем работы потребление памяти не возрастает.
 
 ## Установка
-[На выбор](https://forum.avast.com/index.php?board=2.0) онлайн и офлайн инсталлятор по желанию. Перед установкой, жмем `Настройка` и смело отключаем все, кроме `Защита от файлов`.
+[На выбор](https://community.avast.com/c/avast-free-antivirus-premium-security/6) онлайн и офлайн инсталлятор по желанию. Перед установкой, жмем `Настройка` и смело отключаем все, кроме `Защита от файлов`.
 
 ![Avast Free Antivirus(1)](https://github.com/wincmd64/blog/assets/104612222/136c77fc-dd10-435a-9b49-b7c5f6ec14ac)
 
