@@ -16,14 +16,13 @@
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | Secure FTP | [3.05](https://www.ghisler.com/plugins.htm) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
-| Code Viewer | [1.6](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
+| Code Viewer | [1.7](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
 | Imagine | [1.6](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | |
 | FlashPlayer | [1.2](https://totalcmd.net/plugring/TCFlashPlayer.html) |  |  | WLX |  |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
-| XML Review | [3.7.3](https://totalcmd.net/plugring/xmlreview1.0.html) |  |  | WLX |  |
-| PE Viewer | [3.0.15.3](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
+| PE Viewer | [3.0.16](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.12](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
@@ -47,7 +46,7 @@
 | WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) |
 | SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |
 | IrfanView | [4.70](https://www.irfanview.com/main_history.htm) |
-| MPC-HC | [2.3.5](https://github.com/clsid2/mpc-hc/releases) |
+| MPC-HC | [2.3.7](https://github.com/clsid2/mpc-hc/releases) |
 | 1by1 `x32` | [2.10](https://mpesch3.de/1by1.html) |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) |
 | HTTP Downloader | [1.0.65](https://github.com/erickutcher/httpdownloader/releases) |
