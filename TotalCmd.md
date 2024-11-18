@@ -104,7 +104,7 @@
 
 Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 
-А registered program VS unregistered have only ONE difference - a nag-screen at startup. Special plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
+А registered program VS unregistered have only ONE difference - a nag-screen at startup. Special sub-plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
 
 </details>
 
@@ -133,7 +133,7 @@ In `.\Total Commander 64\Plugins\Autorun\autorun.cfg` file you can uncomment lin
 <details>
   <summary>Using aliases</summary>
 
-In TotalCmd command line you can use `#` and `ps` aliases ( `*#` \ `*ps` as admin). Examples:  
+In TotalCmd command line alias `#` and `ps` can be used ( `*#` \ `*ps` as admin). Examples:  
 `# del *unin* TcUsbRun.exe CGLPT64.SYS TOTALCMD64.EXE.MANIFEST KEYBOARD.TXT`  
 `ps pass.ps1 10`
 
