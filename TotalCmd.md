@@ -118,7 +118,7 @@ For a standard 15-inch laptop I sugest change `Icon size` value in `Configuratio
 ### Tips 💡
 
 <details>
-  <summary>Adding additional Autorun (wdx-plugin) config files</summary>
+  <summary>Adding config files to Autorun wdx-plugin</summary>
 
 In `.\Total Commander 64\Plugins\Autorun\autorun.cfg` file you can uncomment lines starting with `Pragma Include` to add additional functionality for you needs:
 ```ini
@@ -131,7 +131,7 @@ In `.\Total Commander 64\Plugins\Autorun\autorun.cfg` file you can uncomment lin
 </details>
 
 <details>
-  <summary>Using [Alias]</summary>
+  <summary>Using aliases</summary>
 
 In TotalCmd command line you can use `#` and `ps` aliases ( `*#` \ `*ps` as admin). Examples:  
 `# del *unin* TcUsbRun.exe CGLPT64.SYS TOTALCMD64.EXE.MANIFEST KEYBOARD.TXT`  
