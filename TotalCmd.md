@@ -38,18 +38,18 @@
 
 #### Utils
 
-| name | version |
-| :---  | ---: |
-| AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) |
-| HxD | [2.5](https://mh-nexus.de/en/hxd) |
-| Rar CLI| [7.01](https://www.rarlab.com/download.htm) |
-| WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) |
-| SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) |
-| IrfanView | [4.70](https://www.irfanview.com/main_history.htm) |
-| MPC-HC | [2.3.7](https://github.com/clsid2/mpc-hc/releases) |
-| 1by1 `x32` | [2.10](https://mpesch3.de/1by1.html) |
-| NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) |
-| HTTP Downloader | [1.0.65](https://github.com/erickutcher/httpdownloader/releases) |
+| name | version | description |
+| :---  | ---: | :--- |
+| AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
+| HxD | [2.5](https://mh-nexus.de/en/hxd) | Hex Editor. To run it, press F4 in Lister (as internal, no plugins ) |
+| Rar CLI| [7.01](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
+| WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
+| SigCheck | [2.90](https://learn.microsoft.com/sysinternals/downloads/sigcheck) | Checks a files status on VirusTotal.com |
+| IrfanView | [4.70](https://www.irfanview.com/main_history.htm) | Image viewer. Internally associated, run by Enter or double-click |
+| MPC-HC | [2.3.7](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated, run by Enter or double-click |
+| 1by1 `x32` | [2.10](https://mpesch3.de/1by1.html) | Music player (run from Directory hotlist) |
+| HTTP Downloader | [1.0.65](https://github.com/erickutcher/httpdownloader/releases) | Tiny download manager |
+| NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
 #### Config
 
