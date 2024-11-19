@@ -28,24 +28,16 @@
 
 Более детально можно настроить и через файл `settings.json` (Ctrl+Shift+,). К примеру, чтобы задать цвета вкладок по-умолчанию ищем в файле раздел `"profiles"` и далее `"list"`. Для powershell я добавил `"tabColor": "#4682B4"`, а для CMD `"tabColor": "#A9A9A9"`.
 
-### CMD
-Начнем с подключения файла макросов [doskey](https://ss64.com/nt/doskey.html). У меня он выглядит примерно так: [doskey.cmd](https://gist.github.com/wincmd64/d3b1b4e9cb5d7cfcffceda3a1fe4b42b). Традиционно, это делается командой:  
-`reg add "HKCU\Software\Microsoft\Command Processor" /v Autorun /d "doskey.cmd" /f`.  
-Но можно поступить иначе, расширив возможности ком.строки установкой [Clink](https://github.com/chrisant996/clink): `winget install clink`. Делается это, в первую очередь, ради возможности авто-завершения команд, хотя и других полезных плюх тоже [добавит](https://github.com/chrisant996/clink?tab=readme-ov-file#feature-highlights). В таком случае, правка реестра не требуется, а doskey-файл создадим в `%LOCALAPPDATA%\clink\clink_start.cmd`.
-
-> [!NOTE]
-> Думаю, бОльшая часть в [моем файле макросов](https://gist.github.com/wincmd64/d3b1b4e9cb5d7cfcffceda3a1fe4b42b) в особом пояснении не нуждается, да и откомментировал вроде как подробно. Для работы секции `:: EXT` вроде макроса `tc` (передача текущего пути в новую вкладку TotalCmd) сами `.exe` должны находиться в `%PATH%` (про это поговорим далее).
-
-### PowerShell
-Авто-завершение по **Tab** можно добавить и для PowerShell. Для этого, понадобится создать файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Далее, командой `notepad $PROFILE` открываем файл `PowerShell_profile.ps1` и добавляем строку: `Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete`
-
-Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить:  
+### Авто-завершения команд
+Это довольно удобная возможность упрощающая рутинный ввод команд.  
+Для **CMD** установим `winget install clink`, который кроме авто-завершения добавит еще ряд [полезностей](https://github.com/chrisant996/clink?tab=readme-ov-file#feature-highlights).  
+Для **PowerShell** (расширенное) авто-завершение по **Tab** можно добавить создав файл профиля (если еще не делали) командой `New-Item -Path $PROFILE -Type File -Force`. Далее, командой `notepad $PROFILE` открываем файл `PowerShell_profile.ps1` и добавляем строку: `Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete`. Перезапускам консоль и можно пользоваться. Если ругается, то понадобится также выполнить:  
 `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`.
 
 ## CLI из WinGet
 Теперь, давайте посмотрим, что еще полезного можно добавить из winget.
 
-`winget install gerardog.gsudo` - то самое **sudo** для Windows.
+`winget install gerardog.gsudo` - то самое **sudo** для Windows 10 (для Windows 11 24H2 есть из коробки: `sudo config --enable normal`).
 
 `winget install Ookla.Speedtest.CLI` - пишем **speedtest** в консоли и узнаем скорость нашего Интернет соединения.
 
