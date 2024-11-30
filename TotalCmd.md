@@ -49,7 +49,7 @@
 | MPC-HC | [2.3.7](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated, run by Enter or double-click |
 | 1by1 `x32` | [2.10](https://mpesch3.de/1by1.html) | Music player (run from Directory hotlist) |
 | HTTP Downloader | [1.0.65](https://github.com/erickutcher/httpdownloader/releases) | Tiny download manager |
-| TeraByte WinPE `x32` | [1.41](https://www.terabyteunlimited.com/howto/tbwinpe_tutorial) | Boot .wim files via context menu |
+| TeraByte WinPE `x32` | [1.41](https://www.terabyteunlimited.com/howto/tbwinpe_tutorial) | Boot .wim files via internal context menu entry |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
 #### Config
