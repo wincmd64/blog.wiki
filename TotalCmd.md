@@ -22,7 +22,7 @@
 | FlashPlayer | [1.2](https://totalcmd.net/plugring/TCFlashPlayer.html) |  |  | WLX |  |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
-| PE Viewer | [3.0.16](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
+| PE Viewer | [3.0.16.1](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.12](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
@@ -34,7 +34,7 @@
 | TrID_Identifier | [1.0](https://totalcmd.net/plugring/trid_identifier.html) |  |  |  | WDX |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
-| xPDFSearch | [1.42](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
+| xPDFSearch | [1.43](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
 
 #### Utils
 
