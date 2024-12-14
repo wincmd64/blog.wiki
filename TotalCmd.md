@@ -47,8 +47,8 @@
 | 1by1 `x32` | [2.10](https://mpesch3.de/1by1.html) | Music player (run from Directory hotlist) |
 | HTTP Downloader | [1.0.65](https://github.com/erickutcher/httpdownloader/releases) | Tiny download manager |
 | TeraByte WinPE `x32` | [1.41](https://www.terabyteunlimited.com/howto/tbwinpe_tutorial) | Boot .wim files via internal context menu entry |
-| Inno Setup Unpacker | [1.77](https://www.nirsoft.net/utils/nircmd.html) | Can be used to unpack installers from Start menu |
-| NirCmd | [2.87](https://www.rathlev-home.de/index-e.html?tools/prog-e.html#unpack) | Used in various buttons and commands |
+| Inno Setup Unpacker | [1.77](https://www.rathlev-home.de/index-e.html?tools/prog-e.html#unpack) | Can be used to unpack installers from Start menu |
+| NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
 #### Config
 
