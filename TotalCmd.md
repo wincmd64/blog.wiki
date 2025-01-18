@@ -1,4 +1,4 @@
-**Pre-configured Total Commander `x64` based on [11.50](https://www.ghisler.com/download.htm) version**. See [screenshot](https://ibb.co/PGggqpW).
+**Pre-configured Total Commander `x64` based on [11.51](https://www.ghisler.com/download.htm) version**. See [screenshot](https://ibb.co/PGggqpW).
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
@@ -17,7 +17,7 @@
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | Code Viewer | [1.7](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [1.7.2](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| Imagine | [1.7.3](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.17](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
@@ -31,7 +31,7 @@
 | TrID_Identifier | [1.0](https://totalcmd.net/plugring/trid_identifier.html) |  |  |  | WDX |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
-| xPDFSearch | [1.44](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
+| xPDFSearch | [1.45](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
 
 #### Utils
 
