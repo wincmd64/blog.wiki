@@ -42,7 +42,7 @@
 | WinMerge | [2.16.42.1](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
 | IrfanView | [4.70](https://www.irfanview.com/main_history.htm) | Image viewer. Internally associated, run by Enter or double-click |
 | MPC-HC | [2.3.8](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated, run by Enter or double-click |
-| 1by1 `x32` | [2.10](https://mpesch3.de/1by1.html) | Music player (run from Directory hotlist) |
+| 1by1 `x32` | [2.10](https://mpesch3.de/1by1.html) | Directory player |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
 #### Config
