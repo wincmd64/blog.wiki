@@ -68,7 +68,6 @@
 | Ctrl+~ | Open Terminal (cmd) |
 | Ctrl+Shift+~ | Open Terminal (PowerShell) |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
-| (Ctrl+)Alt+V | Check a files status on VirusTotal |
 
 ❕ default behavior was changed
 
