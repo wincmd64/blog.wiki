@@ -2,7 +2,7 @@
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-💾 [DOWNLOAD](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/17763566/totalcmd_1151_wincmd64pack.exe.html)
 
 ### Contents
 
