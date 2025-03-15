@@ -2,7 +2,7 @@
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/17763566/totalcmd_1151_wincmd64pack.exe.html)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/17856219/totalcmd_1151_wincmd64pack_mar25.exe.html)
 
 ### Contents
 
@@ -84,8 +84,9 @@
 | file window | .exe .bat .cmd .lnk - run as admin | wheel |  |
 | file window | .ps1 - PowerShell menu | wheel |  |
 | buttonbar | open User.bar | wheel |  |
-| buttonbar | load DEFAULT.bar | wheel | shift |
+| buttonbar | load DEFAULT.bar | wheel |  |
 | active path panel | cd Downloads | wheel |  |
+| active path panel | cd Desktop | wheel | shift |
 | function key bar (exit) | restart TotalCmd | RMB |  |
 
 </details>
