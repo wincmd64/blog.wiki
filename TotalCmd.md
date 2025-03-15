@@ -84,7 +84,7 @@
 | file window | .exe .bat .cmd .lnk - run as admin | wheel |  |
 | file window | .ps1 - PowerShell menu | wheel |  |
 | buttonbar | open User.bar | wheel |  |
-| buttonbar | load DEFAULT.bar | wheel |  |
+| buttonbar | load Default \ User.bar | wheel |  |
 | active path panel | cd Downloads | wheel |  |
 | active path panel | cd Desktop | wheel | shift |
 | function key bar (exit) | restart TotalCmd | RMB |  |
