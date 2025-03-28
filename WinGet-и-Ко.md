@@ -8,7 +8,7 @@
 Notepad++    Notepad++.Notepad++  8.6.4                 winget
 Notepad Next dail8859.NotepadNext 0.7    Tag: notepad++ winget
 ```
-Теперь устанавливаем подставляя значение из колонки `ИД`: `winget install Notepad++.Notepad++`. В колонке `Источник` также может быть и msstore.
+Теперь устанавливаем подставляя значение из колонки `ИД`: `winget install Notepad++.Notepad++`. В колонке `Источник` также может быть и msstore. Соотв. команда будет `winget install 9NBLGGH1ZBKW --accept-package-agreements` (установка [Динамической темы](https://apps.microsoft.com/detail/9nblggh1zbkw)).
 
 Таким образом, Вы можете сформировать список нужного Вам софта и установить все одной командой. В примере: Notepad++, медиа плеер MPC-HC и библиотеки VC Redist:
 ```
