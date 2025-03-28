@@ -8,7 +8,7 @@
 Notepad++    Notepad++.Notepad++  8.6.4                 winget
 Notepad Next dail8859.NotepadNext 0.7    Tag: notepad++ winget
 ```
-Теперь устанавливаем подставляя значение из колонки `ИД`: `winget install Notepad++.Notepad++`. В колонке `Источник` также может быть и msstore. Соотв. можно подставлять `ИД` по [такому же принципу](https://t.me/wincmd64/154).
+Теперь устанавливаем подставляя значение из колонки `ИД`: `winget install Notepad++.Notepad++`. В колонке `Источник` также может быть и msstore.
 
 Таким образом, Вы можете сформировать список нужного Вам софта и установить все одной командой. В примере: Notepad++, медиа плеер MPC-HC и библиотеки VC Redist:
 ```
@@ -19,7 +19,7 @@ winget install Notepad++.Notepad++ clsid2.mpc-hc Microsoft.VCRedist.2015+.x64
 Ну а просто погулять по репозиторию и в наглядном виде поискать что-то полезное для себя поможет сайт [winstall.app](https://winstall.app)
 
 > [!NOTE]
-> Если команда `winget` не сработала, проверьте установлен ли [App Installer](https://apps.microsoft.com/detail/9nblggh4nns1).
+> Если команда `winget` не сработала, проверьте установлен ли [App Installer](https://apps.microsoft.com/detail/9nblggh4nns1). Для LTSC-версии предварительно потребуется установить MS Store командой `wsreset -i`.
 
 ## Сторонние менеджеры
 Не winget-ом едины! К примеру, установить [chocolatey](https://chocolatey.org) можно [одной командой](https://chocolatey.org/install). Далее все почти тоже самое. Есть и `search` и `install`: `choco install googlechrome`.
