@@ -119,7 +119,3 @@
 </details>
 
 С помощью Fastfetch мы можем также смотреть х-ки ПК в локальной сети. К примеру, расшарив папку `%localappdata%\Microsoft\WinGet\Packages\` с `fastfetch.exe` и добавив `PsExec` делаем что то вроде: `psexec -s \\%HostName% \\path\to\fastfetch.exe`
-
-## %PATH%
-
-Утилиты установленные с помощью `winget` попадают в `%PATH%` автоматически. Ну а как быть с программами которых нет в репозитории (либо если целесообразнее держать часть в портативном / установленном виде)? Для этого нам нужно добавить путь(и) к `.exe` в спец. переменную. Чтобы посмотреть все пользовательские пути в `%PATH%` выполните команду `rundll32.exe sysdm.cpl,EditEnvironmentVariables`. Быстро добавить нужную папку туда удобно через `pathman` (из [Win2003 resource Kit](https://archive.org/download/microsoft-windows-server-2003-resource-kit-tools-english/en_windows_server_2003_reskit.exe)).
