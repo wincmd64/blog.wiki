@@ -29,4 +29,4 @@ user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 ```
 
 ## Готовый вариант
-С моим вариантом настроек для Firefox ESR 128.x можно ознакомиться [здесь](https://github.com/wincmd64/blog/raw/refs/heads/main/firefox.zip). Лучше всего смотрится с темой [Activist – Balanced](https://addons.mozilla.org/firefox/addon/activist-balanced_/).
+С моим вариантом настроек для Firefox ESR 128.x можно ознакомиться [здесь](https://github.com/wincmd64/blog/tree/main/firefox). Лучше всего смотрится с темой [Activist – Balanced](https://addons.mozilla.org/firefox/addon/activist-balanced_/).
