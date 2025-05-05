@@ -39,7 +39,7 @@
 | :---  | ---: | :--- |
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
 | Rar CLI| [7.11](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
-| WinMerge | [2.16.46](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
+| WinMerge | [2.16.48](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
 | IrfanView | [4.70](https://www.irfanview.com/main_history.htm) | Image viewer. Internally associated, run by Enter or double-click |
 | MPC-HC | [2.4](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated, run by Enter or double-click |
 | 1by1 `x32` | [2.11](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
@@ -63,7 +63,6 @@
 | Alt+A | Change attributes |
 | Alt+P | Conf: Color |
 | Alt+С | File comparison with WinMerge |
-| Ctrl+Num/ | Temporarily save selection |
 | Ctrl+H | Turn hidden/system files on and off |
 | Ctrl+~ | Open Terminal (cmd) |
 | Ctrl+Shift+~ | Open Terminal (PowerShell) |
@@ -126,8 +125,8 @@ In `.\Total Commander 64\Plugins\Autorun\autorun.cfg` file you can uncomment lin
 <details>
   <summary>Using aliases</summary>
 
-In TotalCmd command line alias `#` and `ps` can be used ( `*#` \ `*ps` as admin). Examples:  
+In TotalCmd command line alias `#` and `$` can be used ( `*#` \ `*$` as admin). Examples:  
 `# del *unin* TcUsbRun.exe CGLPT64.SYS TOTALCMD64.EXE.MANIFEST KEYBOARD.TXT`  
-`ps pass.ps1 10`
+`$ pass.ps1 10`
 
 </details>
