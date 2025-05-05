@@ -85,7 +85,9 @@
 | buttonbar | load Default \ User.bar | wheel |  |
 | active path panel | cd Downloads | wheel |  |
 | active path panel | cd Desktop | wheel | shift |
-| function key bar (exit) | restart TotalCmd | RMB |  |
+| key bar (Delete) | cd Recycle bin | wheel |  |
+| key bar (Exit) | restart TotalCmd | RMB |  |
+| key bar (Exit) | restart TotalCmd as admin | RMB | shift |
 
 </details>
 
