@@ -41,7 +41,7 @@
 | Rar CLI| [7.11](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | WinMerge | [2.16.48](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
 | IrfanView | [4.70](https://www.irfanview.com/main_history.htm) | Image viewer. Internally associated, run by Enter or double-click |
-| MPC-HC | [2.4](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated, run by Enter or double-click |
+| MPC-HC | [2.4.2](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated, run by Enter or double-click |
 | 1by1 `x32` | [2.11](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
