@@ -1,4 +1,4 @@
-**Pre-configured Total Commander `x64` based on [11.51](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/FGxnyvt/TC.gif).
+**Pre-configured Total Commander `x64` based on [11.55](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/FGxnyvt/TC.gif).
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
@@ -58,7 +58,7 @@
 | F10 ❕ | Unpack files to subdir |
 | F11  | Copy filenames to clipboard |
 | F12 | Copy names with full path |
-| Shift+F2 ❕ | Compare dirs with subdirs (param 2) |
+| Shift+F2 ❕ | Compare dirs with subdirs |
 | Alt+1..4 | Switch to drive C: ... F: |
 | Alt+A | Change attributes |
 | Alt+P | Conf: Color |
