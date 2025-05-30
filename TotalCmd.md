@@ -2,7 +2,7 @@
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18081465/totalcmd_1155rc1_wincmd64pack.exe.html) (57 mb)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18158052/totalcmd_1155rc4_wincmd64pack.exe.html) (58 mb)
 
 ### Contents
 
@@ -24,7 +24,7 @@
 | TCSumatraPDF | [1.16](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
-| Autorun | [2.2.18.1 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
+| Autorun | [2.2.19 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
 | TCMediaInfo | [1.1](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
