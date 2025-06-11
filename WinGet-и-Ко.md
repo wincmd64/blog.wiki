@@ -27,4 +27,6 @@ winget install Notepad++.Notepad++ clsid2.mpc-hc Microsoft.VCRedist.2015+.x64
 Также, можно использовать [scoop](https://scoop.sh/) с очень похожем функционалом.
 
 ## А через GUI?
-Если вместо консоли хотите использовать графический интерфейс - то в этом поможет [UniGetUI](https://github.com/marticliment/UniGetUI). Причем, он умеет искать и устанавливать ПО сразу со всех перечисленных выше репозиториях и даже больше!
+Если вместо консоли хотите использовать графический интерфейс - есть насколько вариантов. К примеру, такое умеет модуль [Палитра команд](https://learn.microsoft.com/windows/powertoys/command-palette/overview) в PowerToys.
+
+Еще вариант - [UniGetUI](https://github.com/marticliment/UniGetUI). Причем, он не ограничен одним лишь `winget` и поддерживает работу сразу с десятком других репозиториев!
