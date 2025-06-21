@@ -136,7 +136,7 @@ In TotalCmd command line alias `#` and `$` can be used ( `*#` \ `*$` as admin). 
 </details>
 
 <details>
-  <summary>Special version</summary>
+  <summary>Lite version</summary>
 
 For those users who do not need third-party plugins and utilities, there is a special version based on [wincmd.ini](https://gist.github.com/wincmd64/045612b82a03c79633fa21b6b2987fb4) only. The script below will automatically download the latest TotalCmd x64 and apply the portable config.
 ```batch
