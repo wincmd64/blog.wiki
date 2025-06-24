@@ -131,7 +131,7 @@ In `.\Total Commander 64\Plugins\Autorun\autorun.cfg` file you can uncomment lin
 
 In TotalCmd command line alias `#` and `$` can be used ( `*#` \ `*$` as admin). Examples:  
 `# del *unin* TcUsbRun.exe CGLPT64.SYS TOTALCMD64.EXE.MANIFEST KEYBOARD.TXT`  
-`$ pass.ps1 10`
+`$ .\pass.ps1 10`
 
 </details>
 
