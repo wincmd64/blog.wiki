@@ -65,7 +65,8 @@
 | Alt+С | File comparison with WinMerge |
 | Ctrl+H | Turn hidden/system files on and off |
 | Ctrl+~ | Open Terminal (cmd) |
-| Ctrl+Shift+~ | Open Terminal (PowerShell) |
+| Ctrl+Shift+~ | Open Terminal (cmd as admin) |
+| Alt+~ | Open Terminal (PowerShell) |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 | Ctrl+Alt+Shift+7 | Pack to 7z selected items |
 | Ctrl+Alt+Shift+Z | Pack to zip selected items |
