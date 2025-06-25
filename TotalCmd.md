@@ -17,10 +17,10 @@
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | Code Viewer | [1.7](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [2.0](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| Imagine | [2.0.1](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
-| PE Viewer | [3.0.17.3](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
+| PE Viewer | [3.0.17.5](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.16](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
@@ -38,7 +38,7 @@
 | name | version | description |
 | :---  | ---: | :--- |
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
-| Rar CLI| [7.11](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
+| Rar CLI| [7.12](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | WinMerge | [2.16.48](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
 | IrfanView | [4.70](https://www.irfanview.com/main_history.htm) | Image viewer. Internally associated, run by Enter or double-click |
 | MPC-HC | [2.4.2](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated, run by Enter or double-click |
