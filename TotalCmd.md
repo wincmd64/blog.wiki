@@ -1,4 +1,4 @@
-**Pre-configured Total Commander `x64` based on [11.55](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/FGxnyvt/TC.gif).
+**Pre-configured Total Commander `x64` based on [11.55](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
