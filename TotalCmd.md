@@ -143,12 +143,13 @@ For those users who do not need third-party plugins and utilities, there is a sp
 ```batch
 @echo off & echo. & echo  Download latest TotalCmd x64 and apply portable config? & echo. & pause
 SET __COMPAT_LAYER=RunAsInvoker
-for /f tokens^=1-3^ delims^=^" %%i in ('curl.exe -s "https://www.ghisler.com/download.htm" ^| FINDSTR /IRC:"href=.*tcmd[0-9]*x64\.exe"') do (
-  if not exist "%%~nxj" curl.exe "%%j" -OR#
-  if exist "%%~nxj" (start /wait "" "%%~nxj" /I0".\"RSHG0 "%~dp0totalcmd") else (echo. & echo  error & pause & exit)
+for /f tokens^=1-3^ delims^=^" %%i in ('curl.exe --ssl-no-revoke -s "https://www.ghisler.com/download.htm" ^| FINDSTR /IRC:"href=.*tcmd[0-9]*x64\.exe"') do (
+  if not exist "%%~nxj" curl.exe --ssl-no-revoke "%%j" -OR#
+  if exist "%%~nxj" (start /wait "" "%%~nxj" /I0".\"RSHG0 "%~dp0totalcmd") else (color 4 & echo. & echo  Something is wrong. & echo. & pause & exit)
   del "%%~nxj"
 )
-curl.exe -s -L "https://gist.githubusercontent.com/wincmd64/045612b82a03c79633fa21b6b2987fb4/raw/20a78c67a0b7cbe0f7c5b062fb4c04aa667c4b57/wincmd.ini" -o "%~dp0totalcmd\wincmd.ini"
+curl.exe --ssl-no-revoke -s -L "https://gist.githubusercontent.com/wincmd64/045612b82a03c79633fa21b6b2987fb4/raw/20a78c67a0b7cbe0f7c5b062fb4c04aa667c4b57/wincmd.ini" -o "%~dp0totalcmd\wincmd.ini"
+if errorlevel 1 (color 4 & echo. & echo  Something is wrong. & echo. & pause & exit)
 color 27 & echo. & echo  Run 'Total Commander 64 bit' link from Desktop & echo. & pause
 ```
 
