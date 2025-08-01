@@ -15,13 +15,14 @@
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
-| Code Viewer | [1.7](https://totalcmd.net/plugring/CodeViewer.html) |  |  | WLX |  |
+| TC AkelPad | [1.17](https://totalcmd.net/plugring/TCAkelPad.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
 | Imagine | [2.0.2](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.17.6](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.16](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
+| Edge Viewer | [1.0.9](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | Autorun | [2.2.19.1 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
