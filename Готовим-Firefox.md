@@ -1,9 +1,9 @@
-В этой заметке поговорим про методы установки и настройки браузера [Mozilla Firefox](https://www.mozilla.org/firefox/all/).
+В этой заметке поговорим про методы установки и настройки браузера [Mozilla Firefox](https://firefox.com/download/all).
 
 ## Установка
 > Стабильные версии браузера выпускают в редакциях Latest (стандартная) и [ESR](https://support.mozilla.org/kb/perehod-na-firefox-extended-support-release-esr-dl) (нацелена на корпоративное использование). Какую выбрать - решать Вам, я лично остановился на ESR.
 
-Кроме [страницы загрузки](https://www.mozilla.org/ru/firefox/all/), скачать браузер можно по прямой [постоянной](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt) ссылке либо через [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко).
+Кроме [страницы загрузки](https://firefox.com/download/all), скачать браузер можно по прямой [постоянной](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt) ссылке либо через [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко).
 
 **Портативно** (ну почти): сам браузер можно не устанавливать, а просто распаковать - назначить по-умолчанию и авто обновление при этом, будут работать. При первом запуске используйте [ключ](https://wiki.mozilla.org/Firefox/CommandLineOptions#-P_.22profile_name.22) `-p` 
 чтобы указать свой путь к папке профиля.
