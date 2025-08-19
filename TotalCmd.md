@@ -2,7 +2,7 @@
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18418574/totalcmd_1155_wincmd64pack_jul25.exe.html) (60 mb)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18492576/totalcmd_1156_wincmd64pack.exe.html) (60 mb)
 
 ### Contents
 
@@ -10,7 +10,7 @@
   
 | name | version | packer| FS | lister | content |
 | :--- | ---: | :---: | :---: | :---: | :---: |
-| Total7zip [25.0](https://www.7-zip.org) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
+| Total7zip | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
@@ -25,6 +25,7 @@
 | Edge Viewer | [1.0.9](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
+| uLister | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
 | Autorun | [2.2.19.1 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
 | TCMediaInfo | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
@@ -39,7 +40,8 @@
 | name | version | description |
 | :---  | ---: | :--- |
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
-| Rar CLI| [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
+| 7-Zip | [25.01](https://www.7-zip.org) | File archiver. [PortableApps](https://portableapps.com/apps/utilities/7-zip_portable) build |
+| Rar CLI | [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | WinMerge | [2.16.50](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
 | MPC-HC | [2.5.2](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
 | 1by1 `x32` | [2.12](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
