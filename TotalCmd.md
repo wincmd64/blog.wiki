@@ -1,8 +1,8 @@
-**Pre-configured Total Commander `x64` based on [11.55](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
+**Pre-configured Total Commander `x64` based on [11.56](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
 🔔 Check updates at [t.me/wincmd64](https://t.me/wincmd64)
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18418574/totalcmd_1155_wincmd64pack_jul25.exe.html) (50 mb)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18418574/totalcmd_1155_wincmd64pack_jul25.exe.html) (60 mb)
 
 ### Contents
 
@@ -15,10 +15,10 @@
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
-| TC AkelPad | [1.18](https://totalcmd.net/plugring/TCAkelPad.html) |  |  | WLX |  |
+| TC AkelPad | [1.20](https://totalcmd.net/plugring/TCAkelPad.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [2.0.2](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
-| ICLView | [25.03.23](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
+| Imagine | [2.1.1](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.17.6](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.16](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
@@ -41,8 +41,8 @@
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
 | Rar CLI| [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | WinMerge | [2.16.50](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
-| MPC-HC | [2.5.1](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
-| 1by1 `x32` | [2.11](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
+| MPC-HC | [2.5.2](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
+| 1by1 `x32` | [2.12](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
 #### Config
