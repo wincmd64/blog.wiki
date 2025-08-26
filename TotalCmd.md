@@ -151,7 +151,7 @@ for /f tokens^=1-3^ delims^=^" %%i in ('curl.exe --ssl-no-revoke -s "https://www
   if exist "%%~nxj" (start /wait "" "%%~nxj" /I0".\"RSHG0 "%~dp0totalcmd") else (color 4 & echo. & echo  Download failed. & echo. & pause & exit)
   del "%%~nxj"
 )
-curl.exe --ssl-no-revoke -s -L "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/other/wincmd_portable.ini" -o "%~dp0totalcmd\wincmd.ini"
+curl.exe --ssl-no-revoke -s -L "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -o "%~dp0totalcmd\wincmd.ini"
 if errorlevel 1 (color 4 & echo. & echo  Something went wrong. & echo. & pause & exit)
 color 27 & echo. & echo  Run 'Total Commander 64 bit' link from Desktop & echo. & pause
 ```
