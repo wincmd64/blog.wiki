@@ -141,7 +141,7 @@ In TotalCmd command line alias `#` and `$` can be used ( `*#` \ `*$` as admin). 
 <details>
   <summary>Lite version</summary>
 
-For those users who do not need third-party plugins and utilities, there is a special version based on [wincmd.ini](https://gist.github.com/wincmd64/045612b82a03c79633fa21b6b2987fb4) only. The script below will automatically download the latest TotalCmd x64 and apply the portable config.
+For those users who do not need third-party plugins and utilities, there is a special version based on [wincmd.ini](https://gist.github.com/wincmd64/045612b82a03c79633fa21b6b2987fb4) only. The `.bat` script below will automatically download the latest TotalCmd x64 and apply the portable config.
 ```batch
 @echo off
 SET __COMPAT_LAYER=RunAsInvoker
@@ -152,7 +152,7 @@ for /f tokens^=1-3^ delims^=^" %%i in ('curl.exe --ssl-no-revoke -s "https://www
   del "%%~nxj"
 )
 curl.exe --ssl-no-revoke -s -L "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -o "%~dp0totalcmd\wincmd.ini"
-if errorlevel 1 (color 4 & echo. & echo  Something went wrong. & echo. & pause & exit)
+if errorlevel 1 (color 4 & echo. & echo  Config download failed. & echo. & pause & exit)
 color 27 & echo. & echo  Run 'Total Commander 64 bit' link from Desktop & echo. & pause
 ```
 
