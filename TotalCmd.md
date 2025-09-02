@@ -149,14 +149,14 @@ for /f tokens^=1-3^ delims^=^" %%i in ('curl.exe --ssl-no-revoke -s "https://www
     set "file=%%~nxj"
     set "url=%%j"
 )
-if not defined file (color 4 & echo. & echo  ERROR: No download link found. & echo. & pause & exit)
+if not defined file (color C & echo. & echo  ERROR: No download link found. & echo. & pause & exit)
 echo. & echo  - download %url% & echo  - unpack to "%~dp0totalcmd" & echo  - apply portable config & echo. & pause
 if not exist "%~dp0%file%" curl.exe --ssl-no-revoke "%url%" -OR#
-if exist "%~dp0%file%" (start /wait "" "%~dp0%file%" /I0".\"RSHG0 "%~dp0totalcmd") else (color 4 & echo. & echo  ERROR: %file% download failed. & echo. & pause & exit)
+if exist "%~dp0%file%" (start /wait "" "%~dp0%file%" /I0".\"RSHG0 "%~dp0totalcmd") else (color C & echo. & echo  ERROR: %file% download failed. & echo. & pause & exit)
 del "%~dp0%file%"
 curl.exe --ssl-no-revoke "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -#o "%~dp0totalcmd\wincmd.ini"
-if errorlevel 1 (color 4 & echo. & echo  ERROR: config download failed. & echo. & pause & exit)
-color 27 & echo. & echo  Run 'Total Commander 64 bit' link from Desktop & echo. & pause
+if errorlevel 1 (color C & echo. & echo  ERROR: config download failed. & echo. & pause & exit)
+color A & echo. & echo  Run 'Total Commander 64 bit' link from Desktop & echo. & pause
 ```
 
 </details>
