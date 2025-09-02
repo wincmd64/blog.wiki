@@ -146,13 +146,16 @@ For those users who do not need third-party plugins and utilities, there is a sp
 @echo off
 SET __COMPAT_LAYER=RunAsInvoker
 for /f tokens^=1-3^ delims^=^" %%i in ('curl.exe --ssl-no-revoke -s "https://www.ghisler.com/download.htm" ^| FINDSTR /IRC:"href=.*tcmd[0-9]*x64\.exe"') do (
-  echo. & echo  - download %%~nxj & echo  - unpack to "%~dp0totalcmd" & echo  - apply portable config & echo. & pause
-  if not exist "%%~nxj" curl.exe --ssl-no-revoke "%%j" -OR#
-  if exist "%%~nxj" (start /wait "" "%%~nxj" /I0".\"RSHG0 "%~dp0totalcmd") else (color 4 & echo. & echo  Download failed. & echo. & pause & exit)
-  del "%%~nxj"
+    set "file=%%~nxj"
+    set "url=%%j"
 )
-curl.exe --ssl-no-revoke -s -L "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -o "%~dp0totalcmd\wincmd.ini"
-if errorlevel 1 (color 4 & echo. & echo  Config download failed. & echo. & pause & exit)
+if not defined file (color 4 & echo. & echo  ERROR: No download link found. & echo. & pause & exit)
+echo. & echo  - download %url% & echo  - unpack to "%~dp0totalcmd" & echo  - apply portable config & echo. & pause
+if not exist "%~dp0%file%" curl.exe --ssl-no-revoke "%url%" -OR#
+if exist "%~dp0%file%" (start /wait "" "%~dp0%file%" /I0".\"RSHG0 "%~dp0totalcmd") else (color 4 & echo. & echo  ERROR: %file% download failed. & echo. & pause & exit)
+del "%~dp0%file%"
+curl.exe --ssl-no-revoke "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -#o "%~dp0totalcmd\wincmd.ini"
+if errorlevel 1 (color 4 & echo. & echo  ERROR: config download failed. & echo. & pause & exit)
 color 27 & echo. & echo  Run 'Total Commander 64 bit' link from Desktop & echo. & pause
 ```
 
