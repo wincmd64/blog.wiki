@@ -10,7 +10,7 @@
 
 ## Установка через флешку
 > [!NOTE]
-> Перед тем как загрузится с флешки, Вы должны [выяснить](https://www.disk-image.com/faq-bootmenu.htm) какая клавиша открывает boot menu на вашем ПК.
+> Перед тем как загрузиться с флешки, Вы должны [выяснить](https://www.disk-image.com/faq-bootmenu.htm) какая клавиша открывает boot menu на вашем ПК.
 
 Самый простой способ - официальный [Media Creation Tool](https://microsoft.com/software-download/). Автоматом качает образ и делает флешку загрузочной.
 
