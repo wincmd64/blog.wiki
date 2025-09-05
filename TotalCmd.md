@@ -153,7 +153,7 @@ if not defined file (color C & echo. & echo  ERROR: No download link found. & ec
 echo. & echo  - download %url% & echo  - unpack to "%~dp0totalcmd" & echo  - apply portable config & echo. & pause
 if not exist "%~dp0%file%" curl.exe --ssl-no-revoke "%url%" -OR#
 if exist "%~dp0%file%" ("%~dp0%file%" /I0".\"RSHG0 "%~dp0totalcmd") else (color C & echo. & echo  ERROR: %file% download failed. & echo. & pause & exit)
-del "%~dp0%file%"
+if exist "%~dp0totalcmd" (del "%~dp0%file%") else (color C & echo. & echo  ERROR: %file% unpack failed. & echo. & pause & exit)
 curl.exe --ssl-no-revoke "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -#o "%~dp0totalcmd\wincmd.ini"
 if errorlevel 1 (color C & echo. & echo  ERROR: config download failed. & echo. & pause & exit)
 color A & echo. & echo  Run 'Total Commander 64 bit' link from Desktop & echo. & pause
