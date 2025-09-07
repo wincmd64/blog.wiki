@@ -156,7 +156,7 @@ if exist "%~dp0%file%" ("%~dp0%file%" /I0".\"RSHG0 "%~dp0totalcmd") else (color 
 if exist "%~dp0totalcmd" (del "%~dp0%file%") else (color C & echo. & echo  ERROR: %file% unpack failed. & echo. & pause & exit)
 curl.exe --ssl-no-revoke "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -#o "%~dp0totalcmd\wincmd.ini"
 if errorlevel 1 (color C & echo. & echo  ERROR: config download failed. & echo. & pause & exit)
-color A & echo. & echo  Run 'Total Commander 64 bit' link from Desktop & echo. & pause
+color A & echo. & echo  DONE. Desktop shortcut created. & echo. & pause
 ```
 
 </details>
