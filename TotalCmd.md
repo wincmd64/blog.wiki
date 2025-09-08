@@ -132,7 +132,6 @@ In Total Commander command line, the aliases `#` and `$` can be used to run exte
 For those users who do not need third-party plugins and utilities, there is a special version based on [wincmd.ini](https://gist.github.com/wincmd64/045612b82a03c79633fa21b6b2987fb4) only. The `.bat` script below will automatically download the latest TotalCmd x64 and apply the portable config.
 ```batch
 @echo off
-SET __COMPAT_LAYER=RunAsInvoker
 for /f tokens^=1-3^ delims^=^" %%i in ('curl.exe --ssl-no-revoke -s "https://www.ghisler.com/download.htm" ^| FINDSTR /IRC:"href=.*tcmd[0-9]*x64\.exe"') do (
     set "file=%%~nxj"
     set "url=%%j"
@@ -140,8 +139,8 @@ for /f tokens^=1-3^ delims^=^" %%i in ('curl.exe --ssl-no-revoke -s "https://www
 if not defined file (color C & echo. & echo  ERROR: No download link found. & echo. & pause & exit)
 echo. & echo  - download %url% & echo  - unpack to "%~dp0totalcmd" & echo  - apply portable config & echo. & pause
 if not exist "%~dp0%file%" curl.exe --ssl-no-revoke "%url%" -OR#
-if exist "%~dp0%file%" ("%~dp0%file%" /I0".\"RSHG0 "%~dp0totalcmd") else (color C & echo. & echo  ERROR: %file% download failed. & echo. & pause & exit)
-if exist "%~dp0totalcmd" (del "%~dp0%file%") else (color C & echo. & echo  ERROR: %file% unpack failed. & echo. & pause & exit)
+if exist "%~dp0%file%" (md "%~dp0totalcmd" & tar -xf "%~dp0%file%" -C "%~dp0totalcmd" 2>nul) else (color C & echo. & echo  ERROR: %file% download failed. & echo. & pause & exit)
+if exist "%~dp0totalcmd\TOTALCMD64.EXE" (del "%~dp0%file%") else (color C & echo. & echo  ERROR: %file% unpack failed. & echo. & pause & exit)
 curl.exe --ssl-no-revoke "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -#o "%~dp0totalcmd\wincmd.ini"
 if errorlevel 1 (color C & echo. & echo  ERROR: config download failed. & echo. & pause & exit)
 color A & echo. & echo  DONE. Desktop shortcut created. & echo. & pause
