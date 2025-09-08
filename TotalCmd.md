@@ -119,7 +119,7 @@ For a standard 15-inch laptop I sugest change `Icon size` value in `Configuratio
 <details>
   <summary>Using aliases</summary>
 
-In Total Commander command line, the aliases `#` and `$` can be used to run external commands:
+In Total Commander command line, the aliases `#` and `$` (`*#` and `*$` as admin) can be used to run external commands:
 `#` passes the command to CMD, while `$` executes it via PowerShell. Examples:  
 `# del *unin* TcUsbRun.exe CGLPT64.SYS TOTALCMD64.EXE.MANIFEST KEYBOARD.TXT`  
 `$ .\pass.ps1 10`
