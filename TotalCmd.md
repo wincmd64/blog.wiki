@@ -143,7 +143,7 @@ if exist "%~dp0%file%" (md "%~dp0totalcmd" & tar -xf "%~dp0%file%" -C "%~dp0tota
 if exist "%~dp0totalcmd\TOTALCMD64.EXE" (del "%~dp0%file%") else (color C & echo. & echo  ERROR: %file% unpack failed. & echo. & pause & exit)
 curl.exe --ssl-no-revoke "https://raw.githubusercontent.com/wincmd64/blog/refs/heads/main/wincmd_portable.ini" -#o "%~dp0totalcmd\wincmd.ini"
 if errorlevel 1 (color C & echo. & echo  ERROR: config download failed. & echo. & pause & exit)
-color A & echo. & echo  DONE. Desktop shortcut created. & echo. & pause
+color A & echo. & echo  DONE. You may start "%~dp0totalcmd\TOTALCMD64.EXE". & echo. & pause
 ```
 
 </details>
