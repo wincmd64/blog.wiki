@@ -117,6 +117,19 @@ For a standard 15-inch laptop I sugest change `Icon size` value in `Configuratio
 ### Tips 💡
 
 <details>
+  <summary>Adding config files to Autorun wdx-plugin</summary>
+
+In `.\Total Commander 64\Plugins\Autorun\autorun.cfg` file you can uncomment lines starting with `Pragma Include` to add additional functionality for you needs:
+```ini
+# Lister size\pos = TotalCmd window
+# Pragma Include Lister.aucfg
+
+# (Date - CPU usage - Mem - Net speed) in TotalCmd window title
+# Pragma Include ClockTC.aucfg
+```
+</details>
+
+<details>
   <summary>Using aliases</summary>
 
 In Total Commander command line, the aliases `#` and `$` (`*#` and `*$` as admin) can be used to run external commands:
