@@ -62,7 +62,7 @@
 | Shift+F2 ❕ | Compare dirs with subdirs |
 | Alt+1..4 | Switch to drive C: ... F: |
 | Alt+A | Change attributes |
-| Alt+P | Conf: Color |
+| Alt+P | Add current folder to `%PATH%` |
 | Alt+С | File comparison with WinMerge |
 | Ctrl+H | Turn hidden/system files on and off |
 | Ctrl+~ | Open Terminal (cmd) |
@@ -71,6 +71,7 @@
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 | Ctrl+Alt+Shift+7 | Pack to 7z selected items |
 | Ctrl+Alt+Shift+Z | Pack to zip selected items |
+| Ctrl+Alt+Shift+S | Adds executable files to the scheduler for startup as an admin without UAC prompt |
 
 ❕ default behavior was changed
 
@@ -82,8 +83,8 @@
 | control | action | key | modifier |
 | :---  | :--- | :--- | :--- |
 | file window | folders - open in a new tab | wheel |  |
-| file window | files - view in Lister | wheel |  |
-| file window | empty space - directory hotlist | wheel |  |
+| file window | files - quick view | wheel |  |
+| file window | empty space - hide quick view | wheel |  |
 | file window | .exe .bat .cmd .lnk - run as admin | wheel |  |
 | file window | .ps1 - PowerShell menu | wheel |  |
 | buttonbar | load Default \ User.bar | wheel |  |
