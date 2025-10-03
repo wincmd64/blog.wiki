@@ -1,8 +1,8 @@
 **Pre-configured Total Commander `x64` based on [11.56](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-🔔 Last update: _2025.08.19_
+🔔 Last update: _2025.10.03_
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18492576/totalcmd_1156_wincmd64pack.exe.html) (60 mb)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18662054/totalcmd_1156_wincmd64pack.exe.html) (61 mb)
 
 ### Contents
 
@@ -15,9 +15,8 @@
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
-| TC AkelPad | [1.20](https://totalcmd.net/plugring/TCAkelPad.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [2.1.1](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| Imagine | [2.2.2](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.17.6](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
@@ -26,7 +25,7 @@
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | uLister | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
-| Autorun | [2.2.19.1 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
+| Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
 | TCMediaInfo | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
@@ -43,7 +42,7 @@
 | 7-Zip | [25.01](https://www.7-zip.org) | File archiver. [PortableApps](https://portableapps.com/apps/utilities/7-zip_portable) build |
 | Rar CLI | [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | WinMerge | [2.16.50](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
-| MPC-HC | [2.5.2](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
+| MPC-HC | [2.5.4](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
 | 1by1 `x32` | [2.12](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
