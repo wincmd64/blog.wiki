@@ -9,5 +9,4 @@ Set-PSReadLineKeyHandler -Chord "Ctrl+RightArrow" -Function ForwardWord
 ```
 *  и разрешим его загрузку: `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`
 
-**Результат:** пишем _w_ → жмем _Ctrl+right_ → слово завершается подставляя _winget_. Ну или пишем _Get-b_ → `Tab` → нам предложат варианты вроде _Get-BitLockerVolume_. Вывод всей истории тоже можно - вот официальный [пример по F7](https://github.com/PowerShell/PSReadLine/blob/master/PSReadLine/SamplePSReadLineProfile.ps1). Подключить файлом можно скачав рядом и добавив:  
-`. "$PSScriptRoot\SamplePSReadLineProfile.ps1"`
+**Результат:** пишем _w_ → жмем _Ctrl+right_ → слово завершается подставляя _winget_. Ну или пишем _Get-b_ → `Tab` → нам предложат варианты вроде _Get-BitLockerVolume_. Вывод всей истории тоже можно - вот официальный [пример по F7](https://github.com/PowerShell/PSReadLine/blob/master/PSReadLine/SamplePSReadLineProfile.ps1). Подключить файлом можно скачав рядом и добавив: `. "$PSScriptRoot\SamplePSReadLineProfile.ps1"`
