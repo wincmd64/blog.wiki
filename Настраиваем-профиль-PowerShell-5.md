@@ -2,7 +2,7 @@
 
 Глобальная история хранится в `%APPDATA%\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt`. Но навигация "из коробки" - только стрелки вверх/вниз и F8. Чтобы исправить ситуацию:
 * обновим модуль [PSReadLine](https://github.com/PowerShell/PSReadLine): `powershell.exe Install-Module PSReadLine -Scope CurrentUser -Force -Confirm:$false`
-* в папке `%UserProfile%\Documents\WindowsPowerShell` создадим файл профиля `Microsoft.PowerShell_profile.ps1` с таким содержанием:
+* в папке `%UserProfile%\Documents\WindowsPowerShell` создадим файл профиля `Microsoft.PowerShell_profile.ps1` с таким содержанием (можно сразу `notepad $PROFILE`):
 ```powershell
 Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete 
 Set-PSReadLineKeyHandler -Chord "Ctrl+RightArrow" -Function ForwardWord
