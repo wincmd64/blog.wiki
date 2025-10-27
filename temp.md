@@ -51,3 +51,6 @@ SetTimer((*) => (FileGetTime(A_ScriptFullPath) != lastTime && Reload()), 1000)
 ```autohotkey
 ^PrintScreen::Run '"X:\PathTo\IrfanView\i_view64.exe" /capture=4 /clipcopy /silent'
 ```
+
+## Итог
+Рассказывать можно еще долго. Я рекомендую посмотреть базовый [туториал](https://www.autohotkey.com/docs/v2/Tutorial.htm) и просто начать добавлять ф-л под свои задачи. Со временем, работу за ПК без `AutoHotkey` будет сложно представить 👍
