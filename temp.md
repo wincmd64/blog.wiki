@@ -13,6 +13,35 @@
 #Include LayoutSwitcher.ahk
 ```
 
-На [NewTab.ahk](https://www.reddit.com/r/AutoHotkey/comments/1fvsm2y/force_windows_11_to_open_file_explorer_in_new_tab/) я наткнулся на [просторах редита](https://www.reddit.com/r/AutoHotkey/). Сохраняем рядом с `AutoHotkey64.ahk` и теперь при нажатии `Win+E` будет создаваться новая вкладка в Проводнике вместо нового окна.
+На [NewTab.ahk](https://www.reddit.com/r/AutoHotkey/comments/1fvsm2y/force_windows_11_to_open_file_explorer_in_new_tab/) (нейминг произвольный) я наткнулся на [просторах редита](https://www.reddit.com/r/AutoHotkey/). Сохраняем рядом с `AutoHotkey64.ahk` и теперь при нажатии `Win+E` будет создаваться новая вкладка в Проводнике вместо нового окна.
 
 [LayoutSwitcher.ahk](https://github.com/wincmd64/scripts/blob/main/LayoutSwitcher.ahk) уже моего авторства. Умеет переключать раскладку клавиатуры по гор.клавишам, причем очень легко кастомизировать под себя.
+
+Окей, перед тем начать экспериментировать самим добавим немного удобства:
+```autohotkey
+^!+e::Run('"X:\PathToEditor\AkelPad.exe" "' A_ScriptFullPath '"')
+^!+r::Reload
+```
+Чтобы каждый раз не тянуться к менюшке в трее сделаем, чтобы по `Ctrl+Alt+Shift+E` открывался наш скрипт в нужном редакторе и по `Ctrl+Alt+Shift+R` перезагружать скрипт.
+
+Последнее можно сделать автоматом:
+```autohotkey
+lastTime := FileGetTime(A_ScriptFullPath)
+SetTimer((*) => (FileGetTime(A_ScriptFullPath) != lastTime && Reload()), 1000)
+```
+
+## Hotstring
+Я бы порекомендовал начать с [Hotstrings](https://www.autohotkey.com/docs/v2/Hotstrings.htm) - просто для понимания и довольно забавно на поиграться. Пишем где угодно (к примеру, авторизация на сайте) `@@` и тут же подставится наша почта.
+```autohotkey
+:t*:@@::MyMail@gmail.com
+```
+Играть можно как угодно под Ваши потребности:
+```autohotkey
+:t*:-0-::¯\_(ツ)_/¯
+::ip.::ipconfig
+:o:ff.::fastfetch.exe -c ff.jsonc
+:*:]d::
+{
+    Send FormatTime(, "yyyy.MM.dd")
+}
+```
