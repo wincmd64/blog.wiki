@@ -45,3 +45,9 @@ SetTimer((*) => (FileGetTime(A_ScriptFullPath) != lastTime && Reload()), 1000)
     Send FormatTime(, "yyyy.MM.dd")
 }
 ```
+
+## Hotkeys
+Дальше нужно немного почитать [хелп](https://www.autohotkey.com/docs/v2/Hotkeys.htm) и запомнить что `!` это `Alt`, а `^` - это `Ctrl` и т.д. Идей - масса. К примеру, `PrintScreen` в Win11 хорош, но для случаев когда нужен расширенный редактор можно по `Ctrl+PrintScreen` добавить [IrfanView](https://www.irfanview.com)
+```autohotkey
+^PrintScreen::Run '"X:\PathTo\IrfanView\i_view64.exe" /capture=4 /clipcopy /silent'
+```
