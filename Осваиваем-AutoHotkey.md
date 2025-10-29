@@ -42,8 +42,7 @@ SetTimer((*) => (FileGetTime(A_ScriptFullPath) != lastTime && Reload()), 1000)
 ::pse.::{
     SendInput("psexec \\" A_Clipboard " -s cmd"  )
 }
-:*:]d::
-{
+:*:]d::{
     Send FormatTime(, "yyyy.MM.dd")
 }
 ```
