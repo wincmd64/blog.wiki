@@ -38,7 +38,10 @@ SetTimer((*) => (FileGetTime(A_ScriptFullPath) != lastTime && Reload()), 1000)
 ```autohotkey
 :t*:-0-::¯\_(ツ)_/¯
 ::ip.::ipconfig
-:o:ff.::fastfetch.exe -c ff.jsonc
+:to:ff.::fastfetch.exe -c ff.jsonc
+::pse.::{
+    SendInput("psexec \\" A_Clipboard " -s cmd"  )
+}
 :*:]d::
 {
     Send FormatTime(, "yyyy.MM.dd")
