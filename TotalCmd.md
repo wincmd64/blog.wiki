@@ -1,7 +1,5 @@
 **Pre-configured Total Commander `x64` based on [11.56](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-🔔 Updated: _2025.11.02_
-
 💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18760283/totalcmd_1156_wincmd64pack.exe.html) (61 mb)
 
 ### Contents
