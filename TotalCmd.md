@@ -2,7 +2,7 @@
 
 🔔 Last update: _2025.11.02_
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18662054/totalcmd_1156_wincmd64pack.exe.html) (61 mb)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18760283/totalcmd_1156_wincmd64pack.exe.html) (61 mb)
 
 ### Contents
 
