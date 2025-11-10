@@ -23,7 +23,8 @@
 
 ## FAQ
 ### Windows 11. Мой компьютер не соответствует системным требованиям. 
-Обойти ограничения помогут уже упомянутые выше **Ventoy** или **Rufus**. 
+Обойти ограничения помогут уже упомянутые выше **Ventoy** или **Rufus**.  
+Также, можно обновиться до Windows 11 вообще ничего не переустанавливая с помощью [FlyOOBE](https://github.com/builtbybel/FlyOOBE).
 
 ### Windows 11. При первом запуске требует учетку M$. Как создать локальную?
 Нажмите `Shift+F10` и пропишите `start ms-cxh:localonly`. Альтернативным решением будет использование "файла ответов" [autounattend.xml](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/update-windows-settings-and-scripts-create-your-own-answer-file-sxs?view=windows-11), который кроме `BYPASSNRO` имеет еще целый ряд возможностей по автоматизации процесса установки. Генерировать такой `.xml` удобно на сайте [unattend-generator](https://schneegans.de/windows/unattend-generator/). После настройки и скачивания поместите файл в корень загрузочной флешки (либо в корень диска `D:` в случае установки без флешки).
