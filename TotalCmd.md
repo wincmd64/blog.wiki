@@ -64,16 +64,18 @@
 | Shift+F2 ❕ | Compare dirs with subdirs |
 | Alt+1..4 | Switch to drive C: ... F: |
 | Alt+A | Change attributes |
-| Alt+P | Add current folder to `%PATH%` |
+| Alt+P | Open configuration window |
 | Alt+С | File comparison with WinMerge |
 | Ctrl+H | Turn hidden/system files on and off |
 | Ctrl+~ | Open Terminal (cmd) |
 | Ctrl+Shift+~ | Open Terminal (cmd as admin) |
 | Alt+~ | Open Terminal (PowerShell) |
+| Ctrl+Alt+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` |
+| Ctrl+Alt+Shift+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` -Recurse |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 | Ctrl+Alt+Shift+7 | Pack to 7z selected items |
 | Ctrl+Alt+Shift+Z | Pack to zip selected items |
-| Ctrl+Alt+Shift+S | Adds executable files to the scheduler for startup as an admin without UAC prompt |
+| Ctrl+Alt+Shift+S | [schtasks.ps1](https://github.com/wincmd64/scripts/blob/main/schtasks.ps1) `%P%N` |
 
 ❕ default behavior was changed
 
