@@ -53,12 +53,18 @@ SetTimer((*) => (FileGetTime(A_ScriptFullPath) != lastTime && Reload()), 1000)
 ^PrintScreen::Run '"X:\PathTo\IrfanView\i_view64.exe" /capture=4 /clipcopy /silent'
 ```
 
-Ну или еще как пример, по `Ctrl+Shift+V` вставить текст без форматирования (актуально для Win10): 
+Ну или еще как пример, управление громкостью с помощью `Ctrl` и колеса мыши.
 ```autohotkey
-^+v::
-{
-    A_Clipboard := A_Clipboard
-    send "^v"
+Ctrl & WheelUp:: {
+    Loop 2
+    Send "{Volume_Up}"
+}
+Ctrl & WheelDown:: {
+    Loop 2
+    Send "{Volume_Down}"
+}
+Ctrl & MButton:: {
+    Send "{Volume_Mute}"
 }
 ```
 
