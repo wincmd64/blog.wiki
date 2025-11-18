@@ -53,17 +53,17 @@ SetTimer((*) => (FileGetTime(A_ScriptFullPath) != lastTime && Reload()), 1000)
 ^PrintScreen::Run '"X:\PathTo\IrfanView\i_view64.exe" /capture=4 /clipcopy /silent'
 ```
 
-Ну или еще как пример, управление громкостью с помощью `Ctrl` и колеса мыши.
+Ну или еще как пример, управление громкостью с помощью `Shift` и колеса мыши.
 ```autohotkey
-Ctrl & WheelUp:: {
++WheelUp:: {
     Loop 2
     Send "{Volume_Up}"
 }
-Ctrl & WheelDown:: {
++WheelDown:: {
     Loop 2
     Send "{Volume_Down}"
 }
-Ctrl & MButton:: {
++MButton:: {
     Send "{Volume_Mute}"
 }
 ```
