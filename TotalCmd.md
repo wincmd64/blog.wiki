@@ -1,6 +1,6 @@
 **Pre-configured Total Commander `x64` based on [11.56](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18760283/totalcmd_1156_wincmd64pack.exe.html) (61 mb)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18811854/totalcmd_1156_wincmd64pack.exe.html) (62 mb)
 
 ### Contents
 
@@ -12,12 +12,14 @@
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
+| Secure FTP | [3.10 β9](https://www.ghisler.ch/board/viewtopic.php?t=19994) |  | WFX |  |  |
+| Cloud | [2.92](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
 | Imagine | [2.3](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
-| PE Viewer | [3.0.17.6](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
+| PE Viewer | [3.0.17.8](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Edge Viewer | [1.0.9](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
 | Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
@@ -40,9 +42,10 @@
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
 | 7-Zip | [25.01](https://www.7-zip.org) | File archiver. [PortableApps](https://portableapps.com/apps/utilities/7-zip_portable) build |
 | Rar CLI | [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
+| RED+ | [25.0.1](https://github.com/BookOfBeasts/Remove-Empty-Directories-Plus) | Remove empty directories |
 | WinMerge | [2.16.52](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
 | MPC-HC | [2.5.5](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
-| 1by1 `x32` | [2.12](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
+| 1by1 `x32` | [2.13](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
 #### Config
