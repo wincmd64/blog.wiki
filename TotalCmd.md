@@ -1,6 +1,7 @@
 **Pre-configured Total Commander `x64` based on [11.56](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) | [upload.ee](https://www.upload.ee/files/18811854/totalcmd_1156_wincmd64pack.exe.html) (62 mb)
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/iyrfx3k2) (62 mb)  
+📋 SHA256: `D4CC44C7703CFB2274E99E0F2234CA8725D0DC0C2E7693DED01BBFA81A494717`
 
 ### Contents
 
