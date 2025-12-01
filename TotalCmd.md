@@ -70,7 +70,8 @@
 | Ctrl+~ | Open Terminal (cmd) |
 | Ctrl+Shift+~ | Open Terminal (cmd as admin) |
 | Alt+~ | Open Terminal (PowerShell) |
-| Ctrl+Alt+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` |
+| Ctrl+Shift+E | Removes empty files and dirs |
+| Ctrl+Shift+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` |
 | Ctrl+Alt+Shift+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` -Recurse |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 | Ctrl+Alt+Shift+7 | Pack to 7z selected items |
