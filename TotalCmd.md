@@ -147,6 +147,6 @@ In Total Commander command line, the aliases `#` and `$` (`*#` and `*$` as admin
 <details>
   <summary>Lite version</summary>
 
-For those users who do not need third-party plugins and utilities, there is a special version based on [wincmd.ini](https://gist.github.com/wincmd64/045612b82a03c79633fa21b6b2987fb4) only. This [script](https://github.com/wincmd64/scripts/blob/main/TCdownloader.bat) will automatically download the latest TotalCmd x64 and apply the portable config.
+For those users who do not need third-party plugins and utilities, there is a special version based on [wincmd.ini](https://github.com/wincmd64/blog/blob/main/wincmd.ini) only. This [script](https://github.com/wincmd64/scripts/blob/main/TCdownloader.bat) will automatically download the latest TotalCmd x64 and apply the portable config.
 
 </details>
