@@ -1,7 +1,7 @@
 **Pre-configured Total Commander `x64` based on [11.56](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/S8eLCBRE) (62 mb)  
-📋 SHA256: `59B299078CD5EA60F9B54388C724D113B9A299ABE62A7E0548F2FCA8829E485E`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/8Uxup8Pu) (61 mb)  
+📋 MD5: `C830994C622AC44C908A4A010794BC3E`
 
 ### Contents
 
@@ -22,8 +22,7 @@
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
-| Edge Viewer | [1.0.9](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
-| Markdown Viewer | [2.5](https://totalcmd.net/plugring/markdownviewer.html) |  |  | WLX |  |
+| Edge Viewer | [260102](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | uLister | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
@@ -31,10 +30,9 @@
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
-| TrID_Identifier | [1.0](https://totalcmd.net/plugring/trid_identifier.html) |  |  |  | WDX |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
-| xPDFSearch | [1.45](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
+| xPDFSearch | [1.46](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
 
 #### Utils
 
@@ -44,7 +42,7 @@
 | 7-Zip | [25.01](https://www.7-zip.org) | File archiver. [PortableApps](https://portableapps.com/apps/utilities/7-zip_portable) build |
 | Rar CLI | [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | WinMerge | [2.16.52](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
-| MPC-HC | [2.5.5](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
+| MPC-HC | [2.5.6](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
 | 1by1 `x32` | [2.13](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
