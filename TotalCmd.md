@@ -85,14 +85,15 @@
 
 | control | action | key | modifier |
 | :---  | :--- | :--- | :--- |
+| windows title | show/hide InfoHeader | LMB | shift  |
+| buttonbar | load Default \ User.bar | wheel |  |
+| active path panel | cd Downloads | wheel |  |
+| active path panel | cd Desktop | wheel | shift |
 | file window | folders - open in a new tab | wheel |  |
 | file window | files - quick view | wheel |  |
 | file window | empty space - hide quick view | wheel |  |
 | file window | .exe .bat .cmd .lnk - run as admin | wheel |  |
 | file window | .ps1 - PowerShell menu | wheel |  |
-| buttonbar | load Default \ User.bar | wheel |  |
-| active path panel | cd Downloads | wheel |  |
-| active path panel | cd Desktop | wheel | shift |
 | key bar (Delete) | cd Recycle bin | wheel |  |
 | key bar (Exit) | restart TotalCmd | RMB |  |
 | key bar (Exit) | restart TotalCmd as admin | RMB | shift |
@@ -125,10 +126,7 @@ For a standard 15-inch laptop I sugest change `Icon size` value in `Configuratio
 In `.\Total Commander 64\Plugins\Autorun\autorun.cfg` file you can uncomment lines starting with `Pragma Include` to add additional functionality for you needs:
 ```ini
 # Lister size\pos = TotalCmd window
-# Pragma Include Lister.aucfg
-
-# (Date - CPU usage - Mem - Net speed) in TotalCmd window title
-# Pragma Include ClockTC.aucfg
+Pragma Include Lister.aucfg
 ```
 </details>
 
