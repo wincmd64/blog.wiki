@@ -55,17 +55,9 @@ SetTimer((*) => (FileGetTime(A_ScriptFullPath) != lastTime && Reload()), 1000)
 
 Ну или еще как пример, управление громкостью с помощью `Shift` и колеса мыши.
 ```autohotkey
-+WheelUp:: {
-    Loop 2
-    Send "{Volume_Up}"
-}
-+WheelDown:: {
-    Loop 2
-    Send "{Volume_Down}"
-}
-+MButton:: {
-    Send "{Volume_Mute}"
-}
++WheelUp::Send "{Volume_Up 2}"
++WheelDown::Send "{Volume_Down 2}"
++MButton::Send "{Volume_Mute}"
 ```
 
 ## Итог
