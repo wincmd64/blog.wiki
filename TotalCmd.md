@@ -26,7 +26,7 @@
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | uLister | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
-| TCMediaInfo | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) ([26.01](https://mediaarea.net/download/binary/mediainfo/26.01/MediaInfo_CLI_26.01_Windows_i386.zip)) |  |  | WLX | WDX |
+| TCMediaInfo | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) ([26.01](https://mediaarea.net/ru/MediaInfo/Download/Windows)) |  |  | WLX | WDX |
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
