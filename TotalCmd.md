@@ -1,7 +1,7 @@
 **Pre-configured Total Commander `x64` based on [11.56](https://www.ghisler.com/download.htm) version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
 💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/JUzCgPuy) (52 mb)  
-📋 MD5: `C830994C622AC44C908A4A010794BC3E`
+📋 MD5: `E75F1A27669DB4A81A5165CA7E114398`
 
 ### Contents
 
