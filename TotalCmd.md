@@ -26,7 +26,7 @@
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | uLister | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
-| TCMediaInfo | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) ([26.01](https://mediaarea.net/ru/MediaInfo/Download/Windows)) |  |  | WLX | WDX |
+| TCMediaInfo [26.01](https://mediaarea.net/ru/MediaInfo/Download/Windows) | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
@@ -42,7 +42,7 @@
 | 7-Zip | [25.01](https://www.7-zip.org) | File archiver. [PortableApps](https://portableapps.com/apps/utilities/7-zip_portable) build |
 | Rar CLI | [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | WinMerge | [2.16.52](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
-| MPC-HC | [2.5.6](https://github.com/clsid2/mpc-hc/releases) | Video player. Internally associated |
+| LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters/releases/tag/0.81) | DirectShow filters used in Lister |
 | 1by1 `x32` | [2.13](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
