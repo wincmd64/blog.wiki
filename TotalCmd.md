@@ -22,7 +22,7 @@
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
-| Edge Viewer | [260102](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
+| Edge Viewer | [260116](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | uLister | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
@@ -41,7 +41,7 @@
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
 | 7-Zip | [25.01](https://www.7-zip.org) | File archiver. [PortableApps](https://portableapps.com/apps/utilities/7-zip_portable) build |
 | Rar CLI | [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
-| WinMerge | [2.16.52](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
+| WinMerge | [2.16.54](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
 | LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters/releases/tag/0.81) | DirectShow filters used in Lister |
 | 1by1 `x32` | [2.13](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
