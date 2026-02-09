@@ -103,11 +103,13 @@
 ### FAQ
 
 <details>
-  <summary>Title says "NOT REGISTERED" ?</summary>
+  <summary>Title says "NOT REGISTERED"?</summary>
 
 Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 
 А registered program VS unregistered have only ONE difference - a nag-screen at startup. Special sub-plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
+
+Users from Ukraine can use demo version [free of charge](https://www.ghisler.com/resellers.htm).
 
 </details>
 
@@ -118,20 +120,8 @@ For a standard 15-inch laptop I sugest change `Icon size` value in `Configuratio
 
 </details>
 
-### Tips 💡
-
 <details>
-  <summary>Adding config files to Autorun wdx-plugin</summary>
-
-In `.\Total Commander 64\Plugins\Autorun\autorun.cfg` file you can uncomment lines starting with `Pragma Include` to add additional functionality for you needs:
-```ini
-# Lister size\pos = TotalCmd window
-Pragma Include Lister.aucfg
-```
-</details>
-
-<details>
-  <summary>Using aliases</summary>
+  <summary>How to use aliases?</summary>
 
 In Total Commander command line, the aliases `#` and `$` (`*#` and `*$` as admin) can be used to run external commands:
 `#` passes the command to CMD, while `$` executes it via PowerShell. Examples:  
