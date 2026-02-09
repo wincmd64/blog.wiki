@@ -17,7 +17,7 @@
 | Cloud | [2.92](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [2.3](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| Imagine | [2.4.1](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
@@ -40,8 +40,7 @@
 | :---  | ---: | :--- |
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
 | 7-Zip | [25.01](https://www.7-zip.org) | File archiver. [PortableApps](https://portableapps.com/apps/utilities/7-zip_portable) build |
-| Rar CLI | [7.13](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
-| WinMerge | [2.16.54](https://github.com/WinMerge/winmerge/releases/) | Press `Alt+C` to compare 2 selected files |
+| Rar CLI | [7.20](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters/releases/tag/0.81) | DirectShow filters used in Lister |
 | 1by1 `x32` | [2.13](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
@@ -54,6 +53,7 @@
 | key | action |
 | :---  | :--- |
 | Esc | Clear cmd line or Reread source (Autorun plugin) |
+| Alt+[ | Sync Lister position (Autorun plugin) |
 | F2 ❕ | Rename files in the same directory |
 | F9 ❕ | Unpack files to current dir |
 | F10 ❕ | Unpack files to subdir |
@@ -63,7 +63,7 @@
 | Alt+1..4 | Switch to drive C: ... F: |
 | Alt+A | Change attributes |
 | Alt+P | Open configuration window |
-| Alt+С | File comparison with WinMerge |
+| Alt+С | File comparison with WinMerge (auto-download) |
 | Ctrl+H | Turn hidden/system files on and off |
 | Ctrl+~ | Open Terminal (cmd) |
 | Ctrl+Shift+~ | Open Terminal (cmd as admin) |
@@ -81,7 +81,7 @@
 </details>
 
 <details>
-  <summary>Actions with Autorun plugin</summary>
+  <summary>Mouse actions with Autorun plugin</summary>
 
 | control | action | key | modifier |
 | :---  | :--- | :--- | :--- |
