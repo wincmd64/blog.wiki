@@ -9,7 +9,7 @@
   
 | name | version | packer| FS | lister | content |
 | :--- | ---: | :---: | :---: | :---: | :---: |
-| Total7zip | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
+| Total7zip [25.01](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
@@ -39,7 +39,6 @@
 | name | version | description |
 | :---  | ---: | :--- |
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
-| 7-Zip | [25.01](https://www.7-zip.org) | File archiver. [PortableApps](https://portableapps.com/apps/utilities/7-zip_portable) build |
 | Rar CLI | [7.20](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters/releases/tag/0.81) | DirectShow filters used in Lister |
 | 1by1 `x32` | [2.13](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
