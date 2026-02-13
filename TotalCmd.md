@@ -24,7 +24,7 @@
 | TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Edge Viewer | [260116](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
-| uLister | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
+| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
 | TCMediaInfo [26.01](https://mediaarea.net/ru/MediaInfo/Download/Windows) | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
