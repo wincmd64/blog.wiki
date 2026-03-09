@@ -1,7 +1,7 @@
 **Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.56` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/EYAmLVaW) (50 mb)  
-📋 MD5: `A97EDE8420925BF6809B36345F5057D7`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/67ZBkzvg) (50 mb)  
+📋 MD5: `C5EC13D38C64CC0C93EEEBB42E68B4BD`
 
 ### Contents
 
@@ -9,7 +9,7 @@
   
 | name | version | packer| FS | lister | content |
 | :--- | ---: | :---: | :---: | :---: | :---: |
-| Total7zip [25.01](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
+| Total7zip [26.00](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
@@ -17,12 +17,12 @@
 | Cloud | [2.92](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [2.4.1](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| Imagine | [2.5.3](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
-| Edge Viewer | [260116](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
+| Edge Viewer | [1.1](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.0.3](https://github.com/avogelba/uLister) |  |  | WLX |  |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
@@ -41,7 +41,7 @@
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
 | Rar CLI | [7.20](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters/releases/tag/0.81) | DirectShow filters used in Lister |
-| 1by1 `x32` | [2.13](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
+| 1by1 `x32` | [2.14](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
 #### Config
