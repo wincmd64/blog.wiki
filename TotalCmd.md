@@ -69,6 +69,7 @@
 | Ctrl+Shift+E | Removes empty files and dirs |
 | Ctrl+Shift+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` |
 | Ctrl+Alt+Shift+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` -Recurse |
+| Ctrl+Alt+Shift+F7 | Make directories in opposite panel with same name as marked files/folders |
 | Ctrl+Alt+Shift+Enter | Run as admin file under cursor |
 | Ctrl+Alt+Shift+7 | Pack to 7z selected items |
 | Ctrl+Alt+Shift+Z | Pack to zip selected items |
@@ -86,7 +87,7 @@
 | windows title | show/hide InfoHeader | LMB | shift  |
 | buttonbar | load Default \ User.bar | wheel |  |
 | active path panel | cd Downloads | wheel |  |
-| active path panel | cd Desktop | wheel | shift |
+| active path panel | cd Desktop | wheel | ctrl |
 | file window | folders - open in a new tab | wheel |  |
 | file window | files - quick view | wheel |  |
 | file window | empty space - hide quick view | wheel |  |
@@ -105,7 +106,7 @@
 
 Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 
-А registered program VS unregistered have only ONE difference - a nag-screen at startup. Special sub-plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
+А registered program VS unregistered have only ONE difference - a nag-screen at startup. Autorun.wdx plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
 
 Users from Ukraine can use demo version [free of charge](https://www.ghisler.com/resellers.htm).
 ***
