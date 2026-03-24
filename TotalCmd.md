@@ -13,7 +13,7 @@
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
-| Secure FTP | [3.10 β9](https://www.ghisler.ch/board/viewtopic.php?t=19994) |  | WFX |  |  |
+| Secure FTP | [3.10 β10](https://www.ghisler.ch/board/viewtopic.php?t=19994) |  | WFX |  |  |
 | Cloud | [2.92](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
@@ -41,7 +41,6 @@
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
 | Rar CLI | [7.20](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters/releases/tag/0.81) | DirectShow filters used in Lister |
-| 1by1 `x32` | [2.14](https://mpesch3.de/1by1.html) | Audio player. Opens in the current directory. |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 
 #### Config
@@ -109,6 +108,7 @@ Yes, it's true. TotalCmd itself is not patched and does not contain a .key file.
 А registered program VS unregistered have only ONE difference - a nag-screen at startup. Special sub-plugin hide it. The ability to use license keys is retained. If you purchased the program, place the .key file in the root of TotalCmd and use the it legally.
 
 Users from Ukraine can use demo version [free of charge](https://www.ghisler.com/resellers.htm).
+***
 
 </details>
 
@@ -116,6 +116,7 @@ Users from Ukraine can use demo version [free of charge](https://www.ghisler.com
   <summary>The icons are too small!</summary>
 
 For a standard 15-inch laptop I sugest change `Icon size` value in `Configuration > Options > Icons` from `16x16` to `24x24`. Also change button bar appearence size from 24 to 32 and `small icons` value from 16 to 24.
+***
 
 </details>
 
@@ -126,6 +127,7 @@ In Total Commander command line, the aliases `#` and `$` (`*#` and `*$` as admin
 `#` passes the command to CMD, while `$` executes it via PowerShell. Examples:  
 `# del *unin* TcUsbRun.exe CGLPT64.SYS TOTALCMD64.EXE.MANIFEST KEYBOARD.TXT`  
 `$ .\pass.ps1 10`
+***
 
 </details>
 
