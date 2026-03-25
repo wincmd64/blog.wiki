@@ -1,7 +1,7 @@
-**Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.56` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
+**Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.57` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/67ZBkzvg) (50 mb)  
-📋 MD5: `C5EC13D38C64CC0C93EEEBB42E68B4BD`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/9RQgv1vQ) (50 mb)  
+📋 MD5: `45E60D57FA3C60D7BADE65EFB1CA1884`
 
 ### Contents
 
