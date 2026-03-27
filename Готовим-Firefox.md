@@ -5,7 +5,7 @@
 
 Кроме [страницы загрузки](https://firefox.com/download/all), скачать браузер можно по прямой [постоянной](https://ftp.mozilla.org/pub/firefox/releases/latest-esr/README.txt) ссылке либо через [winget](https://github.com/wincmd64/blog/wiki/WinGet-и-Ко).
 
-**Портативно** (ну почти): сам браузер можно не устанавливать, а просто [распаковать](https://github.com/wincmd64/scripts/blob/main/updaters/firefoxUPD.bat) - назначить по-умолчанию и авто обновление при этом, будут работать. При первом запуске используйте [ключ](https://wiki.mozilla.org/Firefox/CommandLineOptions#-P_.22profile_name.22) `-p` 
+**Портативно** (ну почти): сам браузер можно не устанавливать, а просто [распаковать](https://github.com/wincmd64/scripts/blob/main/firefoxESR.bat) - назначить по-умолчанию и авто обновление при этом, будут работать. При первом запуске используйте [ключ](https://wiki.mozilla.org/Firefox/CommandLineOptions#-P_.22profile_name.22) `-p` 
 чтобы указать свой путь к папке профиля.
 
 ## Настройка
