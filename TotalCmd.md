@@ -1,7 +1,7 @@
 **Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.57` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/Ezv8bWmA) (50 mb)  
-📋 MD5: `1D521AC9ABB9A25B40F9779AD677E847`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/CWkfZZqb) (51 mb)  
+📋 MD5: `D63D4952101AF2B02556E778263A8E0B`
 
 ### Contents
 
@@ -11,21 +11,21 @@
 | :--- | ---: | :---: | :---: | :---: | :---: |
 | Total7zip [26.00](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
-| Glimpse | [1.1.0.1](https://github.com/pozitronik/glimpse) | WCX | | | |
+| Glimpse | [1.1.0.2](https://github.com/pozitronik/glimpse) | WCX | | | |
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | Secure FTP | [3.10 β10](https://www.ghisler.ch/board/viewtopic.php?t=19994) |  | WFX |  |  |
 | Cloud | [2.92](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | csvtab | [1.0.7](https://totalcmd.net/plugring/csvtab.html) |  |  | WLX |  |
-| Imagine | [2.5.3](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| Imagine | [2.5.4](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | Edge Viewer | [1.1](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
-| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.0.5](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
+| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.0.7](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
 | TCMediaInfo [26.01](https://mediaarea.net/ru/MediaInfo/Download/Windows) | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
