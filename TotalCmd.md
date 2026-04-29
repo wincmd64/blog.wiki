@@ -13,7 +13,7 @@
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | Glimpse | [1.1.1.4](https://github.com/pozitronik/glimpse) | WCX | | | |
 | DiskDir Extended | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
-| GitHubFS | [2026.04.26](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
+| GitHubFS | [2026.04.26](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | Secure FTP | [3.10 β10](https://www.ghisler.ch/board/viewtopic.php?t=19994) |  | WFX |  |  |
 | Cloud | [2.92](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
