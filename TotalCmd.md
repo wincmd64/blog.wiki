@@ -7,7 +7,7 @@
 
 #### Plugins
   
-| name | version | packer| FS | lister | content |
+| △ name | version | packer| FS | lister | content |
 | :--- | ---: | :---: | :---: | :---: | :---: |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
