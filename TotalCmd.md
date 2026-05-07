@@ -55,6 +55,7 @@
 | :---  | :--- |
 | Esc | Clear cmd line or Reread source (Autorun plugin) |
 | Alt+[ | Sync Lister position (Autorun plugin) |
+| Ctrl+Alt+Shift+N | Notebook mode (Autorun plugin) |
 | F2 ❕ | Rename files in the same directory |
 | F9 ❕ | Unpack files to current dir |
 | F10 ❕ | Unpack files to subdir |
