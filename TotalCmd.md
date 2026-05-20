@@ -1,7 +1,7 @@
-**Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.57` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
+**Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.57a` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/6iETyziZ) (51 mb)  
-📋 MD5: `829A3B22C24A0038B7C2B29C640DBD93`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/cg43DnHQ) (51 mb)  
+📋 MD5: `CD34E93078EC98C02B6BEF2613287EDE`
 
 ### Contents
 
@@ -18,21 +18,21 @@
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
-| GitHubFS | [1.1](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
-| Glimpse | [1.1.2](https://github.com/pozitronik/glimpse) | WCX | | | |
+| GitHubFS | [1.1.6](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
+| Glimpse | [1.1.4](https://github.com/pozitronik/glimpse) | WCX | | | |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
-| Imagine | [2.5.5](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| Imagine | [2.5.6](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
 | Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
 | Secure FTP | [3.10 β10](https://www.ghisler.ch/board/viewtopic.php?t=19994) |  | WFX |  |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
-| TCMediaInfo [26.01](https://mediaarea.net/ru/MediaInfo/Download/Windows) | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
+| TCMediaInfo [26.05](https://mediaarea.net/ru/MediaInfo/Download/Windows) | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
 | TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | Total7zip [26.01](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
-| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.0.7](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
+| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.1](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
 | xPDFSearch | [1.47](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
 
