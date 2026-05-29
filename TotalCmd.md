@@ -1,7 +1,7 @@
-**Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.57a` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
+**Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.58` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/cg43DnHQ) (51 mb)  
-📋 MD5: `CD34E93078EC98C02B6BEF2613287EDE`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/sCeoNqTn) (56 mb)  
+📋 MD5: `EABDE73391B439E37BE2370A02A346AD`
 
 ### Contents
 
@@ -18,7 +18,7 @@
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
-| GitHubFS | [1.1.6](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
+| GitHubFS | [1.1.7](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
 | Glimpse | [1.1.4](https://github.com/pozitronik/glimpse) | WCX | | | |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | Imagine | [2.5.6](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
@@ -32,7 +32,7 @@
 | TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | Total7zip [26.01](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
-| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.1](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
+| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.3](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
 | xPDFSearch | [1.47](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
 
