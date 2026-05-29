@@ -45,6 +45,7 @@
 | LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters) | DirectShow filters used in Lister |
 | ShadowCopyView | [1.16](https://www.nirsoft.net/utils/shadow_copy_view.html) | Lists the snapshots of your hard drive |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
+| eGet | [1.7.2](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
 
 #### Config
 
@@ -67,9 +68,10 @@
 | Alt+P | Open configuration window |
 | Alt+С | File comparison with WinMerge (auto-download) |
 | Ctrl+H | Turn hidden/system files on and off |
-| Ctrl+~ | Open Terminal (cmd) |
-| Ctrl+Shift+~ | Open Terminal (cmd as admin) |
-| Alt+~ | Open Terminal (PowerShell) |
+| Ctrl+~ | Open CMD |
+| Ctrl+Shift+~ | Open CMD as admin |
+| Alt+~ | Open PowerShell |
+| Alt+Shift+~ | Open PowerShell as admin |
 | Ctrl+Shift+E | Removes empty files and dirs |
 | Ctrl+Shift+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` |
 | Ctrl+Alt+Shift+P | [pathman.ps1](https://github.com/wincmd64/scripts/blob/main/pathman.ps1) `%P` -Recurse |
