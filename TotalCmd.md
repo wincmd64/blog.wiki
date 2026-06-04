@@ -1,7 +1,7 @@
 **Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.58` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/sCeoNqTn) (56 mb)  
-📋 MD5: `EABDE73391B439E37BE2370A02A346AD`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/gRMCufNC) (57 mb)  
+📋 MD5: `F8EC9306278C84708175DA004B4FFA8F`
 
 ### Contents
 
@@ -19,9 +19,9 @@
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
 | GitHubFS | [1.1.7](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
-| Glimpse | [1.1.4](https://github.com/pozitronik/glimpse) | WCX | | | |
+| Glimpse | [1.1.5.2](https://github.com/pozitronik/glimpse) | WCX | | | |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
-| Imagine | [2.5.6](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| Imagine | [2.5.7](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
@@ -45,7 +45,7 @@
 | LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters) | DirectShow filters used in Lister |
 | ShadowCopyView | [1.16](https://www.nirsoft.net/utils/shadow_copy_view.html) | Lists the snapshots of your hard drive |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
-| eGet | [1.7.2](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
+| eGet | [1.7.5](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
 
 #### Config
 
