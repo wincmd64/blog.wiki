@@ -1,7 +1,7 @@
 **Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.58` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/gRMCufNC) (57 mb)  
-📋 MD5: `F8EC9306278C84708175DA004B4FFA8F`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/nvMYa41h) (57 mb)  
+📋 MD5: `B4792C3D1EF607CADBEAEB2B08118939`
 
 ### Contents
 
@@ -18,7 +18,7 @@
 | EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
 | EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
 | EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
-| GitHubFS | [1.1.7](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
+| GitHubFS | [1.1.9](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
 | Glimpse | [1.1.5.2](https://github.com/pozitronik/glimpse) | WCX | | | |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | Imagine | [2.5.7](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
@@ -29,10 +29,10 @@
 | Secure FTP | [3.10 β10](https://www.ghisler.ch/board/viewtopic.php?t=19994) |  | WFX |  |  |
 | sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
 | TCMediaInfo [26.05](https://mediaarea.net/ru/MediaInfo/Download/Windows) | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
-| TCSumatraPDF | [1.20](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
+| TCSumatraPDF | [1.21](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | Total7zip [26.01](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
-| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.0.3](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
+| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.1](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
 | xPDFSearch | [1.47](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
 
@@ -45,7 +45,7 @@
 | LAVFilters | [0.81](https://github.com/Nevcairiel/LAVFilters) | DirectShow filters used in Lister |
 | ShadowCopyView | [1.16](https://www.nirsoft.net/utils/shadow_copy_view.html) | Lists the snapshots of your hard drive |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
-| eGet | [1.7.5](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
+| eGet | [1.7.7](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
 
 #### Config
 
