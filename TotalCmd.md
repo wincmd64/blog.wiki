@@ -1,7 +1,7 @@
 **Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.58` _x64_ version**. See [screenshot](https://i.ibb.co/cKSbZ6xF/tc.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/x5qwc4Pw) (57 mb)  
-📋 MD5: `401B3728C84821BF6AB73D5BBC1BA348`
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/BDhJzWou) (57 mb)  
+📋 MD5: `e2e230c4cf851e46dacfe7ca1a84d521`
 
 ### Contents
 
@@ -22,6 +22,7 @@
 | Glimpse | [1.1.5.2](https://github.com/pozitronik/glimpse) | WCX | | | |
 | ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
 | Imagine | [2.5.7](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
+| LogViewer | [1.2.5](https://github.com/adoeller/tc-logviewer) |  |  | WLX |  |
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
@@ -32,8 +33,9 @@
 | TCSumatraPDF | [1.21](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
 | TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
 | Total7zip [26.01](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
-| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.1](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
+| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.2](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
 | Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
+| VCFLister | [2.1](https://github.com/chuikoff/VCFLister) |  |  | WLX |  |
 | xPDFSearch | [1.47](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
 
 #### Utils
@@ -45,7 +47,7 @@
 | LAVFilters | [0.82](https://github.com/Nevcairiel/LAVFilters) | DirectShow filters used in Lister |
 | ShadowCopyView | [1.16](https://www.nirsoft.net/utils/shadow_copy_view.html) | Lists the snapshots of your hard drive |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
-| eGet | [1.7.8](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
+| eGet | [1.8](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
 
 #### Config
 
