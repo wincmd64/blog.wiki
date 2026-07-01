@@ -46,6 +46,7 @@
 | Rar CLI | [7.23](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
 | LAVFilters | [0.82](https://github.com/Nevcairiel/LAVFilters) | DirectShow filters used in Lister |
 | ShadowCopyView | [1.16](https://www.nirsoft.net/utils/shadow_copy_view.html) | Lists the snapshots of your hard drive |
+| 1by1 | [2.16](https://mpesch3.de/1by1.html) | Directory player |
 | NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
 | eGet | [1.8.3](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
 
