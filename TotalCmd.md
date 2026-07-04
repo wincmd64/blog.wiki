@@ -9,34 +9,34 @@
   
 | △ name | packer| FS | lister | content |
 | :--- | :---: | :---: | :---: | :---: |
-| Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
-| CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
-| Cloud | [2.92](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
-| csvtab ext. | [2.0.7](https://github.com/adoeller/tc-csvtab2) |  |  | WLX |  |
-| DiskDir ext. | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
-| Edge Viewer | [1.1](https://github.com/rg-software/wlx-edge-viewer) |  |  | WLX |  |
-| EMLView | [1.2.7.3](https://totalcmd.net/plugring/eml_view.html) |  |  | WLX |  |
-| EmptyCheck | [1.0](https://totalcmd.net/plugring/emptycheck.html) |  |  |  | WDX |
-| EncInfo | [1.2.1](https://totalcmd.net/plugring/EncInfo.html) |  |  |  | WDX |
-| GitHubFS | [1.2.1](https://github.com/adoeller/tc-githubfs) |  | WFX |  |  |
-| Glimpse | [1.1.5.2](https://github.com/pozitronik/glimpse) | WCX | | | |
-| ICLView | [31.7.25](https://totalcmd.net/plugring/iclview.html) |  |  | WLX |  |
-| Imagine | [2.5.7](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
-| LogViewer | [1.2.5](https://github.com/adoeller/tc-logviewer) |  |  | WLX |  |
-| NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
-| Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
-| PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
-| Registry | [5.2](https://totalcmd.net/plugring/registry.html) |  | WFX |  |  |
-| Secure FTP | [3.10 β10](https://www.ghisler.ch/board/viewtopic.php?t=19994) |  | WFX |  |  |
-| sqlite | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |  |  | WLX |  |
-| TCMediaInfo [26.05](https://mediaarea.net/ru/MediaInfo/Download/Windows) | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |  |  | WLX | WDX |
-| TCSumatraPDF | [1.21](https://totalcmd.net/plugring/wlx_TCSumatraPDF.html) |  |  | WLX |  |
-| TCTorrent | [2.2](https://totalcmd.net/plugring/tctorrent.html) | WCX |  | WLX |  |
-| Total7zip [26.02](https://portableapps.com/apps/utilities/7-zip_portable) | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) | WCX |  | WLX | WDX |
-| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) | [4.2](https://github.com/evgen0xb/uLister) |  |  | WLX |  |
-| Unicode/Locked Test | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |  |  |  | WDX |
-| VCFLister | [2.1](https://github.com/chuikoff/VCFLister) |  |  | WLX |  |
-| xPDFSearch | [1.47](https://github.com/tgotic/xPDFSearch) |  |  |  | WDX |
+| Autorun |  |  |  | WDX |
+| CertView |  |  | WLX |  |
+| Cloud |  | WFX |  |  |
+| csvtab ext. |  |  | WLX |  |
+| DiskDir ext. | WCX | | | |
+| Edge Viewer |  |  | WLX |  |
+| EMLView |  |  | WLX |  |
+| EmptyCheck |  |  |  | WDX |
+| EncInfo |  |  |  | WDX |
+| GitHubFS |  | WFX |  |  |
+| Glimpse | WCX | | | |
+| ICLView |  |  | WLX |  |
+| Imagine | WCX |  | WLX | WDX |
+| LogViewer |  |  | WLX |  |
+| NTLinks |  |  |  | WDX |
+| Permissions |  |  |  | WDX |
+| PE Viewer |  |  | WLX |  |
+| Registry |  | WFX |  |  |
+| Secure FTP |  | WFX |  |  |
+| sqlite |  |  | WLX |  |
+| TCMediaInfo |  |  | WLX | WDX |
+| TCSumatraPDF  |  |  | WLX |  |
+| TCTorrent  | WCX |  | WLX |  |
+| Total7zip  | WCX |  | WLX | WDX |
+| uLister |  |  | WLX |  |
+| Unicode/Locked Test |  |  |  | WDX |
+| VCFLister |  |  | WLX |  |
+| xPDFSearch |  |  |  | WDX |
 
 #### Utils
 
