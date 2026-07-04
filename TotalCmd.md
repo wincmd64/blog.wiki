@@ -7,8 +7,8 @@
 
 #### Plugins
   
-| △ name | version | packer| FS | lister | content |
-| :--- | ---: | :---: | :---: | :---: | :---: |
+| △ name | packer| FS | lister | content |
+| :--- | :---: | :---: | :---: | :---: |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
 | Cloud | [2.92](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
@@ -40,15 +40,15 @@
 
 #### Utils
 
-| name | version | description |
-| :---  | ---: | :--- |
-| AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
-| Rar CLI | [7.23](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
-| LAVFilters | [0.82](https://github.com/Nevcairiel/LAVFilters) | DirectShow filters used in Lister |
-| ShadowCopyView | [1.16](https://www.nirsoft.net/utils/shadow_copy_view.html) | Lists the snapshots of your hard drive |
-| 1by1 | [2.16](https://mpesch3.de/1by1.html) | Directory player |
-| NirCmd | [2.87](https://www.nirsoft.net/utils/nircmd.html) | Used in various buttons and commands |
-| eGet | [1.8.3](https://github.com/inherelab/eget) | Used with `$ get.ps1` alias |
+| name | description |
+| :---  | :--- |
+| AkelPad | Default F4-editor with additional plugins |
+| Rar CLI | Ability to pack and modify .rar archives |
+| LAVFilters | DirectShow filters used in Lister |
+| ShadowCopyView | Lists the snapshots of your hard drive |
+| 1by1 | Directory player |
+| NirCmd | Used in various buttons and commands |
+| eGet | Used with `$ get.ps1` alias |
 
 #### Config
 
