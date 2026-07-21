@@ -55,7 +55,7 @@ attach vdisk
 ## А я люблю Windows 10 и хочу сидеть на ней до последнего!
 
 <details>
-  <summary>Можно юзать "десятку" в плоть до января 2032 года и при этом, получать обновления безопасности.</summary>
+  <summary>Можно юзать "десятку" вплоть до января 2032 года и при этом, получать обновления безопасности.</summary>
 
 Для этого, устанавливаем [Enterprise LTSC 2021](https://massgrave.dev/windows_ltsc_links), а после вводим [ключик](https://massgrave.dev/windows10_eol#clean-install-windows-10-iot-enterprise-ltsc-2021), который сменит редакцию на [IoT](https://learn.microsoft.com/en-us/lifecycle/products/windows-10-iot-enterprise-ltsc-2021).
 
