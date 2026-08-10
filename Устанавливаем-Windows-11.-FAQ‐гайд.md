@@ -2,7 +2,7 @@
 > Перед тем, как что-то (пере)устанавливать, стоит позаботится о сохранности данных. Проверьте\сделайте бекап перед выполнением операций описанных ниже.
 
 ## Где скачать iso-образ системы?
-Скачать оригинальные iso-образы можно на сайте [massgrave.dev](https://massgrave.dev/genuine-installation-media.html) либо [трекере](https://nnmclub.to/forum/viewforum.php?f=504).
+Скачать [оригинальные](https://massgrave.dev/genuine-installation-media#verify-authenticity-of-files) iso-образы можно на сайте [massgrave.dev](https://massgrave.dev/genuine-installation-media.html) либо [трекере](https://nnmclub.to/forum/viewforum.php?f=504).
 
 ## Как переустановить систему без флешки?
 Извлекаем из iso-образа папку `sources\` в корень (это важно), например, диска `D:`. Далее, выполняем в этой папке команду: _[TBWinPE.exe](https://www.terabyteunlimited.com/downloads/wp/tbwinpe.zip) /bootwim boot.wim_ ([автоматический](https://github.com/wincmd64/scripts/blob/main/TBWinPE_CM.bat) вариант), после чего ПК загрузится в этот образ. Причем, если отменить установку, то никаких загрузочных записей не останется и ПК вернется к основному загрузчику (полезно для liveCD). Если же в процессе установки диск `C:` был отформатирован, а не удален, то после установки сменить загрузчик можно будет в `msconfig`.
