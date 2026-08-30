@@ -11,7 +11,6 @@
 | :--- | ---: | :---: | :---: | :---: | :---: |
 | Autorun | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |  |  |  | WDX |
 | CertView | [2.9.2](https://totalcmd.net/plugring/CertView.html) |  |  | WLX |  |
-| ClipHist | [0.1.1](https://totalcmd.net/plugring/ClipHistWFX.html) |  | WFX |  |  |
 | Cloud | [2.93](https://www.ghisler.com/cloudplugin.htm) |  | WFX |  |  |
 | csvtab ext. | [2.0.10](https://github.com/adoeller/tc-csvtab2) |  |  | WLX |  |
 | DiskDir ext. | [1.68](https://totalcmd.net/plugring/diskdir_extended.html) | WCX | | | |
@@ -24,7 +23,6 @@
 | Imagine | [2.6.5](https://www.nyam.pe.kr/dev/imagine/#download) | WCX |  | WLX | WDX |
 | Json Tab | [2.0.19](https://github.com/adoeller/tc-jsontab2) |  |  | WLX |  |
 | LogViewer | [1.2.6](https://github.com/adoeller/tc-logviewer) |  |  | WLX |  |
-| Mobile Devices | [0.9.26](https://totalcmd.net/plugring/MobileDevices.html) |  | WFX |  |  |
 | NTLinks | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |  |  |  | WDX |
 | Permissions | [1.11](https://totalcmd.net/plugring/permissions.html) |  |  |  | WDX |
 | PE Viewer | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |  |  | WLX |  |
