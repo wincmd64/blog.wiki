@@ -1,4 +1,4 @@
-По состоянию на октябрь 2026 года [актуальными](https://en.wikipedia.org/wiki/Microsoft_Office#History_of_releases) являются всего два варианта: классический Office **2024** и сервис Microsoft **365**.
+По состоянию на октябрь 2026 года [актуальными](https://en.wikipedia.org/wiki/Microsoft_Office#History_of_releases) являются два варианта установки: классический Office **2024** и сервис Microsoft **365**.
 
 👉 Скачать оригинальный установщик нужной версии (и активировать одной волшебной командой, если что) можно на сайте [massgrave.dev](https://massgrave.dev/genuine-installation-media#download-office).
 
