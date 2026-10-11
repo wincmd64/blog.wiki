@@ -14,7 +14,7 @@
 
 На [NewTab.ahk](https://www.reddit.com/r/AutoHotkey/comments/1fvsm2y/force_windows_11_to_open_file_explorer_in_new_tab/) (нейминг произвольный) я наткнулся на [просторах редита](https://www.reddit.com/r/AutoHotkey/). Сохраняем рядом с `AutoHotkey64.ahk` и теперь при нажатии `Win+E` будет создаваться новая вкладка в Проводнике вместо нового окна.
 
-[LayoutSwitcher.ahk](https://github.com/wincmd64/scripts/blob/main/LayoutSwitcher.ahk) уже моего авторства. Умеет переключать раскладку клавиатуры по гор.клавишам, причем очень легко кастомизировать под себя.
+[LayoutSwitcher.ahk](https://github.com/wincmd64/scripts/blob/main/AutoHotkey2_AI/LayoutSwitcher.ahk) уже моего авторства. Умеет переключать раскладку клавиатуры по гор.клавишам, причем очень легко кастомизировать под себя.
 
 Окей, перед тем как начать экспериментировать самим добавим немного удобства:
 ```autohotkey
