@@ -6,4 +6,4 @@
 После запуска команды (от админа) `setup.exe /configure my.xml` начнется онлайн-установка по вашему сценарию.
 
 И это тоже можно автоматизировать до пары кликов 😎  
-В моем [officeDL.bat](https://github.com/wincmd64/scripts/blob/main/officeDL.bat) `setup.exe` загружается автоматом и применяет Ваш XML. Если своего конфига нет, скрипт предложит воспользоваться встроенным.
+В моем [officeDL.bat](https://github.com/wincmd64/scripts/blob/main/wrappers/OfficeDeploymentTool.bat) `setup.exe` загружается автоматом и применяет Ваш XML. Если своего конфига нет, скрипт предложит воспользоваться встроенным.
