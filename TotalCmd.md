@@ -1,47 +1,52 @@
 **Pre-configured [Total Commander](https://www.ghisler.com/) file manager based on `11.58.1` _x64_ version**. See [screenshot](https://i.ibb.co/Z6KpJgZB/tc1158.gif).
 
-💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/GaaZL5c5) `53 M`  
-📋 MD5: `6406c4821eb2b814bd5fe844ac44cf2e`  
+💾 DOWNLOAD: [mega.nz](https://mega.nz/folder/gNkjCZKK#cDXs5yVmS_NCDrWMmlfemA) or [pixeldrain.com](https://pixeldrain.com/u/AtiPus2Y) `53 M`  
+📋 MD5: `3ccfb2f6fb92e0f5dc9281ac489bdffb`  
 
 ### Contents
 
-Updated: `2026.11.07`
+Updated: `2026.12.01`
 
 #### Plugins
   
-| name | version |
+| name | notes |
 | :--- | :--- |
+| Plugin Manager `EXE` |  |
 | Autorun `WDX` | [2.2.21 β](https://total.darkhost.ru/wiki/doku.php?id=en:autorun) |
-| csvtab ext. `WLX` | [2.1](https://github.com/adoeller/tc-csvtab2) `2026` |
-| DiskDirWT `WCX` | [1.2](https://github.com/mikinko/DiskDirWT) `2026` |
-| eBookInfo `WDX` | [1.0.4](https://totalcmd.net/plugins/eBookInfoWdx) |
-| Edge Viewer `WLX` | [1.2.11](https://github.com/rg-software/wlx-edge-viewer) `2026` |
-| EmptyCheck `WDX` | [1.0](https://totalcmd.net/plugring/emptycheck.html) |
-| eReader `WLX` | [1.8](https://totalcmd.net/plugins/ereader) `2026` |
-| EvtList `WFX` | [0.7.8](https://github.com/Native2904/EvtList) `2026` |
-| GitHubFS `WFX` | [1.3.8](https://github.com/adoeller/tc-githubfs) `2026` |
-| Glimpse `WCX` | [1.1.5.4](https://github.com/pozitronik/glimpse) `2026` |
-| ICLView `WLX` | [31.7.25](https://totalcmd.net/plugring/iclview.html) |
-| Image2PDF `WCX` | [2.3](https://totalcmd.net/plugins/image2pdf) `2026` |
-| Imagine `WCX` `WLX` `WDX` | [2.8](https://www.nyam.pe.kr/dev/imagine/#download) `2026` |
-| Json Tab `WLX` | [2.1.2](https://github.com/adoeller/tc-jsontab2) `2026` |
-| NTLinks `WDX` | [1.6.1.294](https://totalcmd.net/plugring/ntlinks.html) |
-| Permissions `WDX` | [1.11](https://totalcmd.net/plugring/permissions.html) |
-| PE Viewer `WLX` | [3.0.18](https://totalcmd.net/plugring/PEViewer3.html) |
-| Registry `WFX` | [5.2](https://totalcmd.net/plugring/registry.html) |
-| Secure FTP `WFX` | [3.10](https://www.ghisler.ch/board/viewtopic.php?t=19994) `2026` |
-| sqlite `WLX` | [1.1.4](https://totalcmd.net/plugring/sqlite-wlx.html) |
-| Synta `WLX` | [1.10](https://totalcmd.net/plugins/synta) `2026` |
-| TCMediaInfo [26.10](https://mediaarea.net/ru/MediaInfo/Download/Windows) `WLX` `WDX` | [1.2](https://totalcmd.net/plugring/tcmediainfo.html) |
-| TC WinDjView `WLX` | [1.6](https://totalcmd.net/plugins/TCWinDjView) `2026` |
-| Text Line `WDX` | [2.0.10](https://github.com/adoeller/tc-textline/) `2026` |
-| Total7zip [26.06](https://portableapps.com/apps/utilities/7-zip_portable) `WCX` `WLX` `WDX` | [0.8.5.6](https://totalcmd.net/plugring/Total7zip.html) |
-| TotalObserver `WCX` | [1.2](https://totalcmd.net/plugring/totalobserver.html) |
-| uLister [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) `WLX` | [4.5](https://github.com/evgen0xb/uLister) `2026` |
-| Unicode/Locked Test `WDX` | [1.2.3](http://totalcmd.net/plugring/UnicodeTest.html) |
-| VisualSpace `WLX` | [2.31](https://totalcmd.net/plugring/13954.html) `2026` |
-| VSCopy `WFX` | [1.18](https://github.com/Native2904/VSCopy) `2026` |
-| xPDFSearch `WDX` | [1.47.1](https://github.com/tgotic/xPDFSearch) `2026` |
+| csvtab ext. `WLX` |  |
+| DiskDirWT `WCX` |  |
+| DiskInfo `WLX` |  |
+| eBookInfo `WDX` |  |
+| Edge Viewer `WLX` |  |
+| EmptyCheck `WDX` |  |
+| eReader `WLX` |  |
+| EvtList `WFX` |  |
+| GitHubFS `WFX` |  |
+| Glimpse `WCX` |  |
+| ICLView `WLX` |  |
+| Image2PDF `WCX` | |
+| Imagine `WCX` `WLX` `WDX` | [2.8.2](https://www.nyam.pe.kr/dev/imagine/#download) |
+| Json Tab `WLX` |  |
+| Mediares `WLX` |  |
+| NTLinks `WDX` |  |
+| PCInfo `WFX` |  |
+| Permissions `WDX` |  |
+| PE Viewer `WLX` |  |
+| Registry `WFX` |  |
+| Secure FTP `WFX` |  |
+| sqlite `WLX` |  |
+| Synta `WLX` |  |
+| TCMediaInfo `WLX` `WDX` | MediaInfo.dll [26.10](https://mediaarea.net/ru/MediaInfo/Download/Windows) |
+| TC WinDjView `WLX` |  |
+| Total7zip `WCX` `WLX` `WDX` | 7-Zip [26.06](https://portableapps.com/apps/utilities/7-zip_portable) |
+| TotalObserver `WCX` |  |
+| uLister `WLX` | [4.5](https://github.com/evgen0xb/uLister) OIT [8.5.8](https://docs.oracle.com/en/middleware/standalone/outsidein/index.html) |
+| Unicode/Locked Test `WDX` |  |
+| VSCopy `WFX` |  |
+| Text Line `WDX` |  |
+| xPDFSearch `WDX` |  |
+
+
 
 #### Utils
 
@@ -49,7 +54,6 @@ Updated: `2026.11.07`
 | :---  | ---: | :--- |
 | AkelPad | [4.9.9](https://akelpad.sourceforge.net/ru/download.php) | Default F4-editor with additional plugins |
 | Rar CLI | [7.23](https://www.rarlab.com/download.htm) | Ability to pack and modify .rar archives |
-| LAVFilters | [0.83](https://github.com/Nevcairiel/LAVFilters) | DirectShow filters used in Lister |
 | 1by1 | [2.17](https://mpesch3.de/1by1.html) | Audio player |
 | LockHunter | [3.4.3](https://lockhunter.com) | File unlocker |
 
