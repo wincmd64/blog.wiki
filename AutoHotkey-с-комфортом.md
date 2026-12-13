@@ -48,7 +48,7 @@
 ```
 Что это дает? Если что-то пойдет не так - скрипт зависнет в бесконечном цикле, начнет сыпать окнами с ошибками или "залипнет" клавиша - нажатие `Ctrl+Alt+Shift+End` завершит все запущенные процессы AutoHotkey.
 
-Далее можно подключать [другие скрипты](https://github.com/wincmd64/scripts) с помощью [#Include](https://www.autohotkey.com/docs/v2/lib/_Include.htm), вроде:
+Далее можно подключать [другие скрипты](https://github.com/wincmd64/ahk-scripts) с помощью [#Include](https://www.autohotkey.com/docs/v2/lib/_Include.htm), вроде:
 ```autohotkey
 #Include *i LayoutSwitcher.ahk
 #Include *i TaskbarClock.ahk
